@@ -1,0 +1,1089 @@
+{
+ "polestar-2": {
+  "nom": "Polestar 2",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     224,
+     422
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Polestar_2",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB2",
+      "valeur": [
+       272.0,
+       476.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Polestar_2",
+      "valeur": [
+       272.0,
+       408.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Polestar_2",
+      "valeur": [
+       177.0,
+       476.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_2",
+      "valeur": [
+       224.0,
+       476.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       299.0,
+       476.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       109.0,
+       267.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     330,
+     740
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Polestar_2",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB2",
+      "valeur": [
+       490.0,
+       740.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Polestar_2",
+      "valeur": [
+       490.0,
+       740.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_2",
+      "valeur": [
+       330.0,
+       740.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     205
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Polestar_2",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_2",
+      "valeur": [
+       160.0,
+       205.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.2,
+     6.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Polestar_2",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Polestar_2",
+      "valeur": [
+       4.4,
+       4.4
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_2",
+      "valeur": [
+       4.5,
+       7.4
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     2108,
+     2173
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Polestar_2",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1913.0,
+       2098.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Polestar_2",
+      "valeur": [
+       230.0,
+       230.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_2",
+      "valeur": [
+       51500.0,
+       51500.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_2",
+      "valeur": [
+       270.0,
+       270.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_2",
+      "valeur": [
+       230.0,
+       230.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       17224,
+       17224
+      ]
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Électrique",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Électrique": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "polestar-1": {
+  "nom": "Polestar 1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     600
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Polestar_1",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       326.0,
+       326.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       99.0,
+       296.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     1000
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Polestar_1",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_1",
+      "valeur": [
+       150.0,
+       150.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Polestar_1",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     4.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Polestar_1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_1",
+      "valeur": [
+       4.2,
+       4.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     2345
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Polestar_1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Polestar_1",
+      "valeur": [
+       2350.0,
+       2350.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Polestar_1",
+      "valeur": [
+       2345.0,
+       2345.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2320.0,
+       2320.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2500,
+    "source_carte": "https://fr.wikipedia.org/wiki/Polestar_1",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Polestar_1",
+      "valeur": [
+       1500.0,
+       1500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Polestar_1",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Polestar_1",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_1",
+      "valeur": [
+       1500.0,
+       1500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_1",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       34,
+       34
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     2.0,
+     2.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Polestar_1",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.97,
+       1.97
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.97,
+       1.97
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Hybride",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Hybride": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "polestar-3": {
+  "nom": "Polestar 3",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     489,
+     517
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Polestar_3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Polestar_3",
+      "valeur": [
+       483.0,
+       517.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_3",
+      "valeur": [
+       299.0,
+       680.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       299.0,
+       679.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       145.0,
+       325.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       517.0,
+       680.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     840,
+     910
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Polestar_3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Polestar_3",
+      "valeur": [
+       840.0,
+       910.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_3",
+      "valeur": [
+       480.0,
+       910.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     210
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Polestar_3",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_3",
+      "valeur": [
+       180.0,
+       230.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.7,
+     5.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Polestar_3",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_3",
+      "valeur": [
+       3.9,
+       7.8
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     2584,
+     2670
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Polestar_3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Polestar_3",
+      "valeur": [
+       2584.0,
+       2584.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2290.0,
+       2560.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       527,
+       527
+      ]
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Électrique",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Électrique": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "polestar-4": {
+  "nom": "Polestar 4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     276
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Polestar_4",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB4",
+      "valeur": [
+       272.0,
+       544.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Polestar_4",
+      "valeur": [
+       272.0,
+       544.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_4",
+      "valeur": [
+       272.0,
+       544.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       272.0,
+       543.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       94.0,
+       200.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       544.0,
+       544.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     343
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Polestar_4",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB4",
+      "valeur": [
+       343.0,
+       686.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Polestar_4",
+      "valeur": [
+       343.0,
+       686.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_4",
+      "valeur": [
+       343.0,
+       686.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Polestar_4",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     3.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Polestar_4",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_4",
+      "valeur": [
+       3.8,
+       7.3
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     2232,
+     2351
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Polestar_4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Polestar_4",
+      "valeur": [
+       2232.0,
+       2351.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Polestar_4",
+      "valeur": [
+       2230.0,
+       2375.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2205.0,
+       2350.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2444,
+       2444
+      ]
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Électrique",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Électrique": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "polestar-5": {
+  "nom": "Polestar 5",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     748,
+     884
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Polestar_5",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       385.0,
+       385.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       884.0,
+       884.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     812,
+     1015
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Polestar_5",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Polestar_5",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     3.2,
+     3.9
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Polestar_5",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     2462,
+     2503
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Polestar_5",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2475.0,
+       2475.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Électrique",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Électrique": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "polestar-6": {
+  "nom": "Polestar 6",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Polestar_6",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Polestar_6",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "polestar-precept": {
+  "nom": "Polestar Precept",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

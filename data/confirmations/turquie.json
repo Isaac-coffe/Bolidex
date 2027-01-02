@@ -1,0 +1,583 @@
+{
+ "anadol-anadol": {
+  "nom": "Anadol Anadol",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Anadol",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     828
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Anadol",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Anadol",
+      "valeur": [
+       35668.0,
+       35668.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Anadol",
+      "valeur": [
+       1013.0,
+       1013.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Anadol",
+      "valeur": [
+       203.0,
+       203.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "devrim-devrim": {
+  "nom": "Devrim Devrim",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     50,
+     70
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Devrim",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Devrim",
+      "valeur": [
+       50.0,
+       60.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1250
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Devrim_(automobile)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Devrim",
+      "valeur": [
+       1250.0,
+       1250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 4,
+    "source_carte": "https://en.wikipedia.org/wiki/Devrim_(automobile)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Devrim_(automobile)",
+      "valeur": [
+       4.0,
+       4.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Devrim_(automobile)",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "tofas-124": {
+  "nom": "Tofaş 124",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Tofa%C5%9F_124",
+      "valeur": [
+       65.0,
+       65.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Tofa%C5%9F_124",
+      "valeur": [
+       170.0,
+       170.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     950
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Tofa%C5%9F_124",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 134867,
+    "source_carte": "https://fr.wikipedia.org/wiki/Tofa%C5%9F_124",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Tofa%C5%9F_124",
+      "valeur": [
+       888608.0,
+       888608.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Tofa%C5%9F_124",
+      "valeur": [
+       35000.0,
+       35000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "tofas-sahin": {
+  "nom": "Tofaş Şahin",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Tofa%C5%9F_%C5%9Eahin",
+      "valeur": [
+       70.0,
+       75.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     960
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Tofa%C5%9F_%C5%9Eahin",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Tofa%C5%9F_131",
+      "valeur": [
+       965.0,
+       985.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1257651,
+    "source_carte": "https://fr.wikipedia.org/wiki/Tofa%C5%9F_131",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Tofa%C5%9F_%C5%9Eahin",
+      "valeur": [
+       820.0,
+       820.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Tofa%C5%9F_131",
+      "valeur": [
+       1349559.0,
+       1349559.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Tofa%C5%9F_131",
+      "valeur": [
+       5000.0,
+       5000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "togg-t10f": {
+  "nom": "Togg T10F",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     435
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Togg_T10F",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     700
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Togg_T10F",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": [
+     4.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Togg_T10F",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Togg_T10F",
+      "valeur": [
+       30000.0,
+       30000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "togg-t10x": {
+  "nom": "Togg T10X",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     435
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Togg_T10X",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Togg_T10X",
+      "valeur": [
+       218.0,
+       435.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Togg_T10X",
+      "valeur": [
+       218.0,
+       218.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%83%E3%82%B0%E3%83%BBT10X",
+      "valeur": [
+       218.0,
+       218.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Togg_T10X",
+      "valeur": [
+       160.0,
+       160.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     700
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Togg_T10X",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Togg_T10X",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%83%E3%82%B0%E3%83%BBT10X",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Togg_T10X",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     185
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Togg_T10X",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Togg_T10X",
+      "valeur": [
+       185.0,
+       185.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%83%E3%82%B0%E3%83%BBT10X",
+      "valeur": [
+       185.0,
+       185.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Togg_T10X",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Togg_T10X",
+      "valeur": [
+       7.4,
+       7.8
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%83%E3%82%B0%E3%83%BBT10X",
+      "valeur": [
+       7.4,
+       7.8
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Togg_T10X",
+      "valeur": [
+       7.4,
+       7.8
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1949,
+     2126
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Togg_T10X",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Togg_T10X",
+      "valeur": [
+       1949.0,
+       2126.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Togg_T10X",
+      "valeur": [
+       1949.0,
+       2126.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

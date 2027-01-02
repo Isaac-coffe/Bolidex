@@ -1,0 +1,795 @@
+{
+ "adler-trumpf": {
+  "nom": "Adler Trumpf",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     32,
+     33
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Trumpf",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Adler_Trumpf",
+      "valeur": [
+       32.0,
+       32.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Adler_Trumpf",
+      "valeur": [
+       32.0,
+       32.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     95,
+     115
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Trumpf",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Adler_Trumpf",
+      "valeur": [
+       95.0,
+       102.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Adler_Trumpf",
+      "valeur": [
+       95.0,
+       102.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     950,
+     1140
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Trumpf",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 18600,
+    "source_carte": "https://en.wikipedia.org/wiki/Adler_Trumpf",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Adler_Trumpf",
+      "valeur": [
+       18600.0,
+       18600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Adler_Trumpf",
+      "valeur": [
+       18600.0,
+       18600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Adler_Trumpf",
+      "valeur": [
+       7003.0,
+       7003.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Adler_Trumpf",
+      "valeur": [
+       18600.0,
+       18600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Adler_Trumpf",
+      "valeur": [
+       7003.0,
+       7003.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "adler-25l": {
+  "nom": "Adler 2,5 l",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     125,
+     150
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_2%2C5_Liter",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1250,
+     1400
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_2%2C5_Liter",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 5295,
+    "source_carte": "https://en.wikipedia.org/wiki/Adler_2.5-litre",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "adler-2litres": {
+  "nom": "Adler 2 litres",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Adler_2_Liter",
+      "valeur": [
+       45.0,
+       45.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     110
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_2_Liter",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Adler_2_Liter",
+      "valeur": [
+       109.0,
+       110.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1100,
+     1140
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_2_Liter",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 7470,
+    "source_carte": "https://en.wikipedia.org/wiki/Adler_2_Liter",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Adler_2_Liter",
+      "valeur": [
+       7470.0,
+       7470.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "adler-8hp": {
+  "nom": "Adler 8 HP",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Adler_8_HP",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Adler_8_HP",
+      "valeur": [
+       8.0,
+       8.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     40
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Adler_8_HP",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     600
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Adler_8_HP",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "adler-diplomat": {
+  "nom": "Adler Diplomat",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     60,
+     65
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Diplomat",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Adler_Diplomat",
+      "valeur": [
+       60.0,
+       60.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     100,
+     105
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Diplomat",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1480,
+     1710
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Diplomat",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 3205,
+    "source_carte": "https://en.wikipedia.org/wiki/Adler_Diplomat",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Adler_Diplomat",
+      "valeur": [
+       4300.0,
+       4300.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Adler_Diplomat",
+      "valeur": [
+       3205.0,
+       3205.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "adler-favorit": {
+  "nom": "Adler Favorit",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Adler_Favorit",
+      "valeur": [
+       35.0,
+       40.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     80,
+     90
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Favorit",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1260,
+     1360
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Favorit",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 13959,
+    "source_carte": "https://en.wikipedia.org/wiki/Adler_Favorit",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Adler_Favorit",
+      "valeur": [
+       274.0,
+       274.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "adler-primus": {
+  "nom": "Adler Primus",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     32,
+     33
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Primus",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Adler_Primus",
+      "valeur": [
+       32.0,
+       32.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     90,
+     100
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Primus",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Adler_Primus",
+      "valeur": [
+       90.0,
+       101.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     990,
+     1030
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Primus",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 6713,
+    "source_carte": "https://en.wikipedia.org/wiki/Adler_Primus",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "adler-standard6": {
+  "nom": "Adler Standard 6",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     85,
+     100
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Standard_6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1190,
+     1430
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Standard_6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 21249,
+    "source_carte": "https://en.wikipedia.org/wiki/Adler_Standard_6",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Adler_Standard_6",
+      "valeur": [
+       10600.0,
+       10600.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Adler_Standard_6",
+      "valeur": [
+       10600.0,
+       10600.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Adler_Standard_6",
+      "valeur": [
+       13959.0,
+       13959.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Adler_Standard_6",
+      "valeur": [
+       10681.0,
+       10681.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Adler_Standard_6",
+      "valeur": [
+       4135.0,
+       4135.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "adler-trumpfjunior": {
+  "nom": "Adler Trumpf Junior",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Adler_Trumpf_Junior",
+      "valeur": [
+       25.0,
+       25.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     88,
+     110
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Trumpf_Junior",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Adler_Trumpf_Junior",
+      "valeur": [
+       90.0,
+       90.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     750,
+     820
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Adler_Trumpf_Junior",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 24013,
+    "source_carte": "https://fr.wikipedia.org/wiki/Adler_Trumpf_Junior",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Adler_Trumpf_Junior",
+      "valeur": [
+       24013.0,
+       24013.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Adler_Trumpf_Junior",
+      "valeur": [
+       23013.0,
+       23013.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Adler_Trumpf_Junior",
+      "valeur": [
+       24013.0,
+       24013.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Adler_Trumpf_Junior",
+      "valeur": [
+       78827.0,
+       78827.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "adler-visavis": {
+  "nom": "Adler Vis-à-vis",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Adler_vis-%C3%A0-vis",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Adler_vis-%C3%A0-vis",
+      "valeur": [
+       4.0,
+       4.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     30
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Adler_vis-%C3%A0-vis",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     415
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Adler_vis-%C3%A0-vis",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

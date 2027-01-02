@@ -1,0 +1,3220 @@
+{
+ "tvr-280i": {
+  "nom": "TVR 280i",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     102,
+     162
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/TVR_Tasmin",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       145.0,
+       193.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     220
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tasmin",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       152.0,
+       220.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     213
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tasmin",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       213.0,
+       265.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       176.0,
+       208.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tasmin",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       9.0,
+       9.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1202
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tasmin",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       971.0,
+       1074.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1167,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tasmin",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       6.0,
+       6.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       1167.0,
+       1167.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       897.0,
+       897.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       1167.0,
+       1167.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       61.0,
+       61.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Tasmin",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "tvr-3000": {
+  "nom": "TVR 3000",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     894,
+     1021
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_M_series",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_3000",
+      "valeur": [
+       2500.0,
+       2500.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_M-Serie",
+      "valeur": [
+       2466.0,
+       2466.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_M-Serie",
+      "valeur": [
+       947.0,
+       947.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_M-Serie",
+      "valeur": [
+       654.0,
+       654.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_M-Serie",
+      "valeur": [
+       258.0,
+       258.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_M-Serie",
+      "valeur": [
+       96.0,
+       96.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_M-Serie",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_M-Serie",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_M-Serie",
+      "valeur": [
+       13.0,
+       13.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "tvr-3000s": {
+  "nom": "TVR 3000S",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_3000S",
+      "valeur": [
+       258.0,
+       258.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_3000S",
+      "valeur": [
+       13.0,
+       13.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "tvr-350se": {
+  "nom": "TVR 350SE",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     279
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_350SE",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     366
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_350SE",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     232
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_350SE",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     5.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_350SE",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_350SE",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 25,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_350SE",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_350SE",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_350SE",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "tvr-390se": {
+  "nom": "TVR 390SE",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     279,
+     304
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_390SE",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_390SE",
+      "valeur": [
+       279.0,
+       279.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     366,
+     393
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_390SE",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_390SE",
+      "valeur": [
+       366.0,
+       366.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     232
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_390SE",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_390SE",
+      "valeur": [
+       232.0,
+       232.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_390SE",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1150
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_390SE",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_390SE",
+      "valeur": [
+       1150.0,
+       1150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_390SE",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_390SE",
+      "valeur": [
+       242.0,
+       242.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_390SE",
+      "valeur": [
+       103.0,
+       103.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_390SE",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "tvr-400se": {
+  "nom": "TVR 400SE",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     279,
+     324
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_400SE",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_400SE",
+      "valeur": [
+       279.0,
+       279.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     366,
+     420
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_400SE",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_400SE",
+      "valeur": [
+       373.0,
+       373.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     233,
+     241
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_400SE",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_400SE",
+      "valeur": [
+       233.0,
+       233.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_400SE",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1160,
+     1216
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_400SE",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_400SE",
+      "valeur": [
+       1160.0,
+       1160.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_400SE",
+      "valeur": [
+       3.0,
+       3.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "tvr-420seac": {
+  "nom": "TVR 420 SEAC",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_420_SEAC",
+      "valeur": [
+       300.0,
+       300.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_420_SEAC",
+      "valeur": [
+       266.0,
+       266.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_420_SEAC",
+      "valeur": [
+       10.0,
+       10.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_420_SEAC",
+      "valeur": [
+       37.0,
+       37.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_420SEAC",
+      "valeur": [
+       40.0,
+       40.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "tvr-420se": {
+  "nom": "TVR 420SE",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     304
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_420SE",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     393
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_420SE",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_420SE",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 7,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_420SE",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "tvr-450seac": {
+  "nom": "TVR 450 SEAC",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_450_SEAC",
+      "valeur": [
+       17.0,
+       17.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_450SEAC",
+      "valeur": [
+       17.0,
+       17.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "tvr-cerbera": {
+  "nom": "TVR Cerbera",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     355,
+     446
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Cerbera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Cerbera",
+      "valeur": [
+       365.0,
+       1014.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Cerbera",
+      "valeur": [
+       355.0,
+       446.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     434,
+     545
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Cerbera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Cerbera",
+      "valeur": [
+       434.0,
+       545.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     270,
+     311
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Cerbera",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Cerbera",
+      "valeur": [
+       297.0,
+       297.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1100,
+     1130
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/TVR_Cerbera",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 1578,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Cerbera",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "tvr-cerberaspeed12": {
+  "nom": "TVR Cerbera Speed 12",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     960
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+      "valeur": [
+       684.0,
+       1014.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     881
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     386
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+      "valeur": [
+       386.0,
+       386.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1100
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+      "valeur": [
+       1100.0,
+       1100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+      "valeur": [
+       975.0,
+       975.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 3,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Cerbera_Speed_12",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "tvr-chimaera": {
+  "nom": "TVR Chimaera",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     243,
+     345
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Chimaera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       240.0,
+       340.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       243.0,
+       345.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       179.0,
+       345.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     366,
+     434
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Chimaera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       366.0,
+       434.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       366.0,
+       434.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       366.0,
+       434.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       414.0,
+       434.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     254
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Chimaera",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       245.0,
+       282.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       228.0,
+       261.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.7
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Chimaera",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       4.1,
+       5.1
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       4.1,
+       5.3
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1060
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Chimaera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       1050.0,
+       1240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Chimaera",
+      "valeur": [
+       1060.0,
+       1060.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 6000,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Chimaera",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "tvr-grantura": {
+  "nom": "TVR Grantura",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     183
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Grantura",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Grantura",
+      "valeur": [
+       97.0,
+       158.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Grantura",
+      "valeur": [
+       183.0,
+       183.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Grantura",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 100,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Grantura",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Grantura",
+      "valeur": [
+       35.0,
+       35.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Grantura",
+      "valeur": [
+       400.0,
+       400.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Grantura",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Grantura",
+      "valeur": [
+       90.0,
+       90.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Grantura",
+      "valeur": [
+       78.0,
+       78.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/TVR_Grantura",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Grantura",
+      "valeur": [
+       130.0,
+       130.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Grantura",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Grantura",
+      "valeur": [
+       10.0,
+       10.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "tvr-griffith": {
+  "nom": "TVR Griffith",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     243,
+     345
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Griffith",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Griffith",
+      "valeur": [
+       345.0,
+       345.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Griffith",
+      "valeur": [
+       340.0,
+       340.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Griffith",
+      "valeur": [
+       240.0,
+       325.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Griffith",
+      "valeur": [
+       243.0,
+       345.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     366,
+     475
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Griffith",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Griffith",
+      "valeur": [
+       392.0,
+       479.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Griffith",
+      "valeur": [
+       366.0,
+       475.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     261
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Griffith",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Griffith",
+      "valeur": [
+       322.0,
+       322.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.1
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Griffith",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Griffith",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Griffith",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Griffith",
+      "valeur": [
+       49.0,
+       49.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "tvr-griffith200": {
+  "nom": "TVR Griffith 200",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Griffith_200",
+      "valeur": [
+       289.0,
+       289.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Griffith_200",
+      "valeur": [
+       262.0,
+       262.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Griffith_200",
+      "valeur": [
+       192.0,
+       192.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Griffith_200",
+      "valeur": [
+       190.0,
+       190.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "tvr-griffith400": {
+  "nom": "TVR Griffith 400",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     271
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Griffith_400",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Griffith_400",
+      "valeur": [
+       275.0,
+       275.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     249
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Griffith_400",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 59,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Griffith_400",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Griffith_400",
+      "valeur": [
+       400.0,
+       400.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Griffith_400",
+      "valeur": [
+       10600.0,
+       10600.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Griffith_400",
+      "valeur": [
+       59.0,
+       59.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Griffith_400",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "tvr-s": {
+  "nom": "TVR S",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_S_series",
+      "valeur": [
+       233.0,
+       233.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_S_series",
+      "valeur": [
+       100.0,
+       232.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     940,
+     1054
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_S_series",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_S",
+      "valeur": [
+       2604.0,
+       2604.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_S",
+      "valeur": [
+       78.0,
+       78.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_S-Serie",
+      "valeur": [
+       2666.0,
+       2666.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_S-Serie",
+      "valeur": [
+       2604.0,
+       2604.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_S-Serie",
+      "valeur": [
+       1443.0,
+       1443.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_S-Serie",
+      "valeur": [
+       800.0,
+       800.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_S-Serie",
+      "valeur": [
+       605.0,
+       605.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_S-Serie",
+      "valeur": [
+       456.0,
+       456.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_S-Serie",
+      "valeur": [
+       410.0,
+       410.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_S-Serie",
+      "valeur": [
+       150.0,
+       150.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "tvr-sagaris": {
+  "nom": "TVR Sagaris",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     412
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Sagaris",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Sagaris",
+      "valeur": [
+       412.0,
+       412.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     473
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Sagaris",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     298
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Sagaris",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     3.7
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/TVR_Sagaris",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Sagaris",
+      "valeur": [
+       3.7,
+       3.7
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1078
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Sagaris",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Sagaris",
+      "valeur": [
+       1075.0,
+       1075.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Sagaris",
+      "valeur": [
+       1078.0,
+       1078.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "tvr-tseries": {
+  "nom": "TVR T Series",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     197
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_350i",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_350i",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_350i",
+      "valeur": [
+       197.0,
+       197.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     222
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_350i",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_350i",
+      "valeur": [
+       97.0,
+       235.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_350i",
+      "valeur": [
+       222.0,
+       222.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_350i",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 897,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_350i",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_350i",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_350i",
+      "valeur": [
+       952.0,
+       952.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_350i",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "tvr-t350": {
+  "nom": "TVR T350",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     355
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_T350",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_T350",
+      "valeur": [
+       355.0,
+       355.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_T350",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_T350",
+      "valeur": [
+       355.0,
+       355.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     393
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_T350",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_T350",
+      "valeur": [
+       393.0,
+       393.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     310
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_T350",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_T350",
+      "valeur": [
+       280.0,
+       280.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_T350",
+      "valeur": [
+       304.0,
+       304.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_T350",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1187
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_T350",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_T350",
+      "valeur": [
+       1187.0,
+       1187.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/TVR_T350",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_T350",
+      "valeur": [
+       1187.0,
+       1187.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "tvr-taimar": {
+  "nom": "TVR Taimar",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     142
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Taimar",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     235
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Taimar",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Taimar",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     7.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Taimar",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 395,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Taimar",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Taimar",
+      "valeur": [
+       395.0,
+       395.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Taimar",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "tvr-tamora": {
+  "nom": "TVR Tamora",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     350
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tamora",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Tamora",
+      "valeur": [
+       355.0,
+       355.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Tamora",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     270
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tamora",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Tamora",
+      "valeur": [
+       274.0,
+       274.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Tamora",
+      "valeur": [
+       270.0,
+       270.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tamora",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1050
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Tamora",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Tamora",
+      "valeur": [
+       1060.0,
+       1060.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tamora",
+      "valeur": [
+       1060.0,
+       1060.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 101,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tamora",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Tamora",
+      "valeur": [
+       356.0,
+       356.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Tamora",
+      "valeur": [
+       356.0,
+       356.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "tvr-tasmin": {
+  "nom": "TVR Tasmin",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_280i",
+      "valeur": [
+       145.0,
+       160.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_280i",
+      "valeur": [
+       210.0,
+       210.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_280i",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "tvr-tuscan1967": {
+  "nom": "TVR Tuscan (1967)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     275
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(1967)",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Tuscan_(1967)",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     426
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(1967)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     249
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(1967)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Tuscan_(1967)",
+      "valeur": [
+       249.0,
+       249.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.7
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(1967)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1030
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(1967)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 73,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(1967)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Tuscan_(1967)",
+      "valeur": [
+       73.0,
+       73.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(1967)",
+      "valeur": [
+       24.0,
+       24.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(1967)",
+      "valeur": [
+       10.0,
+       10.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/TVR%E3%83%BB%E3%82%BF%E3%82%B9%E3%82%AB%E3%83%B3_(1967%E5%B9%B4)",
+      "valeur": [
+       101.0,
+       101.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/TVR%E3%83%BB%E3%82%BF%E3%82%B9%E3%82%AB%E3%83%B3_(1967%E5%B9%B4)",
+      "valeur": [
+       28.0,
+       28.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/TVR%E3%83%BB%E3%82%BF%E3%82%B9%E3%82%AB%E3%83%B3_(1967%E5%B9%B4)",
+      "valeur": [
+       24.0,
+       24.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/TVR%E3%83%BB%E3%82%BF%E3%82%B9%E3%82%AB%E3%83%B3_(1967%E5%B9%B4)",
+      "valeur": [
+       21.0,
+       21.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Tuscan",
+      "valeur": [
+       174.0,
+       174.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Tuscan",
+      "valeur": [
+       101.0,
+       101.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Tuscan",
+      "valeur": [
+       73.0,
+       73.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "tvr-tuscan2000": {
+  "nom": "TVR Tuscan (2000)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     355,
+     446
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Tuscan_Speed_Six",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Tuscan_Speed_Six",
+      "valeur": [
+       365.0,
+       395.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(2000)",
+      "valeur": [
+       450.0,
+       450.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Tuscan_Speed_Six",
+      "valeur": [
+       360.0,
+       360.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Tuscan_Speed_6",
+      "valeur": [
+       350.0,
+       400.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     393,
+     475
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Tuscan_Speed_Six",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(2000)",
+      "valeur": [
+       475.0,
+       475.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Tuscan_Speed_6",
+      "valeur": [
+       389.0,
+       451.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     320
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(2000)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(2000)",
+      "valeur": [
+       280.0,
+       347.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Tuscan_Speed_Six",
+      "valeur": [
+       300.0,
+       321.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(2000)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1100
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Tuscan_Speed_Six",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Tuscan_(2000)",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Tuscan_Speed_Six",
+      "valeur": [
+       1100.0,
+       1100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/TVR%E3%83%BB%E3%82%BF%E3%82%B9%E3%82%AB%E3%83%B3_%E3%82%B9%E3%83%94%E3%83%BC%E3%83%896",
+      "valeur": [
+       101.0,
+       101.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/TVR%E3%83%BB%E3%82%BF%E3%82%B9%E3%82%AB%E3%83%B3_%E3%82%B9%E3%83%94%E3%83%BC%E3%83%896",
+      "valeur": [
+       28.0,
+       28.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/TVR%E3%83%BB%E3%82%BF%E3%82%B9%E3%82%AB%E3%83%B3_%E3%82%B9%E3%83%94%E3%83%BC%E3%83%896",
+      "valeur": [
+       24.0,
+       24.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/TVR%E3%83%BB%E3%82%BF%E3%82%B9%E3%82%AB%E3%83%B3_%E3%82%B9%E3%83%94%E3%83%BC%E3%83%896",
+      "valeur": [
+       21.0,
+       21.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "tvr-tuscanchallenge": {
+  "nom": "TVR Tuscan Challenge",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "tvr-tuscant400r": {
+  "nom": "TVR Tuscan T400R",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 7,
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_T400R",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "tvr-typhon": {
+  "nom": "TVR Typhon",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     400,
+     585
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Typhon",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Typhon",
+      "valeur": [
+       593.0,
+       593.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     633
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Typhon",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Typhon",
+      "valeur": [
+       633.0,
+       633.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     320
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Typhon",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Typhon",
+      "valeur": [
+       346.0,
+       346.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Typhon",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Typhon",
+      "valeur": [
+       3.8,
+       3.8
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1000
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/TVR_Typhon",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Typhon",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "tvr-vixen": {
+  "nom": "TVR Vixen",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     88
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Vixen",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       89.0,
+       117.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Vixen",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     171
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Vixen",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       145.0,
+       145.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     11.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Vixen",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     737
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/TVR_Vixen",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       738.0,
+       738.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       737.0,
+       737.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 117,
+    "source_carte": "https://fr.wikipedia.org/wiki/TVR_Vixen",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       4.0,
+       4.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       438.0,
+       438.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       168.0,
+       168.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       117.0,
+       117.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       23.0,
+       23.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       438.0,
+       438.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       385.0,
+       385.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       165.0,
+       165.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       117.0,
+       117.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       96.0,
+       96.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TVR_Vixen",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ }
+}

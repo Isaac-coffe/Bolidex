@@ -1,0 +1,850 @@
+{
+ "steyr-100": {
+  "nom": "Steyr 100",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     32,
+     35
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Steyr_100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       32.0,
+       32.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       32.0,
+       35.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     100
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Steyr_100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     950,
+     1000
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Steyr_100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       917.0,
+       917.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       950.0,
+       1000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2850,
+    "source_carte": "https://en.wikipedia.org/wiki/Steyr_100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       2850.0,
+       2850.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       150.0,
+       150.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       7890.0,
+       7890.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       5000.0,
+       5000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       5040.0,
+       5040.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       2850.0,
+       2850.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_100",
+      "valeur": [
+       2850.0,
+       2850.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "steyr-120": {
+  "nom": "Steyr 120",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     50,
+     55
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Steyr_120",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       50.0,
+       56.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       50.0,
+       55.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     120
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_120",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1100,
+     1250
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Steyr_120_Super%2C_Steyr_125_Super%2C_Steyr_220",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       1100.0,
+       1250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       1100.0,
+       1100.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       1100.0,
+       1260.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Steyr_120_Super%2C_Steyr_125_Super%2C_Steyr_220",
+      "valeur": [
+       5900.0,
+       5900.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Steyr_120_Super%2C_Steyr_125_Super%2C_Steyr_220",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       5900.0,
+       5900.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       1200.0,
+       1200.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       5900.0,
+       5900.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       1200.0,
+       1200.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       5900.0,
+       5900.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_120",
+      "valeur": [
+       1200.0,
+       1200.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "steyr-30": {
+  "nom": "Steyr 30",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     40,
+     45
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_30",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     90,
+     110
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_30",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1160,
+     1190
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_30",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_30",
+      "valeur": [
+       2200.0,
+       2200.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_30",
+      "valeur": [
+       620.0,
+       620.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_30",
+      "valeur": [
+       55.0,
+       55.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "steyr-430": {
+  "nom": "Steyr 430",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     45,
+     55
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_430",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     100,
+     110
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_430",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1250,
+     1600
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_430",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_430",
+      "valeur": [
+       1250.0,
+       1250.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_430",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "steyr-50": {
+  "nom": "Steyr 50",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     22,
+     26
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_50",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Steyr_50",
+      "valeur": [
+       56.0,
+       56.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     90,
+     95
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_50",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     750,
+     815
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Steyr_50",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Steyr_50",
+      "valeur": [
+       750.0,
+       750.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_50",
+      "valeur": [
+       750.0,
+       815.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 13000,
+    "source_carte": "https://en.wikipedia.org/wiki/Steyr_50",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Steyr_50",
+      "valeur": [
+       13000.0,
+       13000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_50",
+      "valeur": [
+       13000.0,
+       13000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_50",
+      "valeur": [
+       1200.0,
+       1200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_50",
+      "valeur": [
+       205.0,
+       205.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_50",
+      "valeur": [
+       150.0,
+       150.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr_50",
+      "valeur": [
+       60.0,
+       60.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "steyr-austria": {
+  "nom": "Steyr Austria",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_Austria",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     120
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_Austria",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "steyr-haflinger": {
+  "nom": "Steyr Haflinger",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     24
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Haflinger_(v%C3%A9hicule)",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Haflinger_(v%C3%A9hicule)",
+      "valeur": [
+       27.0,
+       27.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     64
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Haflinger_(v%C3%A9hicule)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     635
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Steyr-Puch_Haflinger",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Haflinger_(v%C3%A9hicule)",
+      "valeur": [
+       600.0,
+       600.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Steyr_Puch_Haflinger_700_AP",
+      "valeur": [
+       16600.0,
+       16600.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Steyr_Puch_Haflinger_700_AP",
+      "valeur": [
+       4535.0,
+       4535.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Haflinger_(v%C3%A9hicule)",
+      "valeur": [
+       16657.0,
+       16657.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Haflinger_(autom%C3%B3vil)",
+      "valeur": [
+       16647.0,
+       16647.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr-Puch_Haflinger",
+      "valeur": [
+       16647.0,
+       16647.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Steyr-Puch_Haflinger",
+      "valeur": [
+       81.0,
+       81.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "steyr-vi": {
+  "nom": "Steyr VI",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     60,
+     155
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_VI",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     120,
+     135
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_VI",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1100,
+     1150
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Steyr_VI",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

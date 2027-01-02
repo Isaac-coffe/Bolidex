@@ -1,0 +1,4222 @@
+{
+ "rover-sd1": {
+  "nom": "Rover SD1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     91,
+     193
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_SD1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_SD1",
+      "valeur": [
+       135.0,
+       345.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_SD1",
+      "valeur": [
+       91.0,
+       193.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       99.0,
+       162.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     166,
+     304
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_SD1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_SD1",
+      "valeur": [
+       163.0,
+       298.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     165,
+     217
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_SD1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_SD1",
+      "valeur": [
+       165.0,
+       217.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.3,
+     9.1
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Rover_SD1",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1300,
+     1440
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_SD1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_SD1",
+      "valeur": [
+       1270.0,
+       1440.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1300.0,
+       1391.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 303345,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_SD1",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rover_SD1",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       19,
+       19
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_SD1",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.0,
+       3.47
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.6,
+       3.53
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-10": {
+  "nom": "Rover 10",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     25
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_10%2F25",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_10",
+      "valeur": [
+       44.0,
+       48.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       17.0,
+       41.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       600.0,
+       1230.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 15000,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_10%2F25",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_10%2F25",
+      "valeur": [
+       15000.0,
+       15000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Rover_10",
+      "valeur": [
+       15000.0,
+       15000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_10",
+      "valeur": [
+       15000.0,
+       15000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_10",
+      "valeur": [
+       2640.0,
+       2640.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       16,
+       16
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_10",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.13,
+       1.19
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.0,
+       1.4
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-100": {
+  "nom": "Rover 100",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     50,
+     103
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_100",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_serie_100",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       70.0,
+       70.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     86,
+     129
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_100",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     187
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_100",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     9.8,
+     19.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_100",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     790,
+     890
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Rover_serie_100",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_100",
+      "valeur": [
+       830.0,
+       830.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       760.0,
+       805.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 559486,
+    "source_carte": "https://it.wikipedia.org/wiki/Rover_serie_100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_serie_100",
+      "valeur": [
+       2078218.0,
+       2078218.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_serie_100",
+      "valeur": [
+       559486.0,
+       559486.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_100",
+      "valeur": [
+       2078218.0,
+       2078218.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_100",
+      "valeur": [
+       300.0,
+       300.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_100",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.4,
+       1.4
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-12": {
+  "nom": "Rover 12",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_12",
+      "valeur": [
+       54.0,
+       54.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_12",
+      "valeur": [
+       12.0,
+       14.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     112,
+     113
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_12",
+      "valeur": [
+       113.0,
+       113.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_12",
+      "valeur": [
+       112.0,
+       112.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Rover_12",
+      "valeur": [
+       11786.0,
+       11786.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_12",
+      "valeur": [
+       11786.0,
+       11786.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_12",
+      "valeur": [
+       5775.0,
+       5775.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "rover-14": {
+  "nom": "Rover 14",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_14",
+      "valeur": [
+       49.0,
+       54.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     111,
+     112
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_14",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_14",
+      "valeur": [
+       111.0,
+       111.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_14",
+      "valeur": [
+       111.0,
+       112.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1219
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_14",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     2.1,
+     2.1
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_14",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.13,
+       2.13
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-16": {
+  "nom": "Rover 16",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_16",
+      "valeur": [
+       14.0,
+       14.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_16",
+      "valeur": [
+       88.0,
+       124.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_16",
+      "valeur": [
+       124.0,
+       124.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1219
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_16",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "rover-20": {
+  "nom": "Rover 20",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     864
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_20",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_20",
+      "valeur": [
+       641.0,
+       641.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "rover-200et25r3": {
+  "nom": "Rover 200 et 25 (R3)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     60,
+     145
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_25",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_25",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BC%E3%83%BB200",
+      "valeur": [
+       60.0,
+       145.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_200",
+      "valeur": [
+       71.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Rover_200%2F25",
+      "valeur": [
+       60.0,
+       145.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_200er-Serie",
+      "valeur": [
+       71.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     90,
+     240
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_25",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BC%E3%83%BB200",
+      "valeur": [
+       90.0,
+       240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Rover_200%2F25",
+      "valeur": [
+       89.0,
+       240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_200er-Serie",
+      "valeur": [
+       102.0,
+       138.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     155,
+     204
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_25",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_25",
+      "valeur": [
+       210.0,
+       241.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%83%90%E3%83%BC%E3%83%BB200",
+      "valeur": [
+       155.0,
+       204.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_200",
+      "valeur": [
+       154.0,
+       171.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Rover_200%2F25",
+      "valeur": [
+       154.0,
+       204.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_200er-Serie",
+      "valeur": [
+       154.0,
+       180.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.5,
+     14.5
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Rover_200%2F25",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_200er-Serie",
+      "valeur": [
+       9.2,
+       11.7
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_25",
+      "valeur": [
+       60000.0,
+       60000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rover_200er-Serie",
+      "valeur": [
+       300.0,
+       300.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "rover-25": {
+  "nom": "Rover 25",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     60,
+     145
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_25",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_25",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       75.0,
+       117.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       74.0,
+       143.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       107.0,
+       107.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     90,
+     260
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_25",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     204
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_25",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     7.5,
+     14.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_25",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1020,
+     1130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_25",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Rover_25",
+      "valeur": [
+       1020.0,
+       1020.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       995.0,
+       1105.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 780525,
+    "source_carte": "https://it.wikipedia.org/wiki/Rover_serie_200_%2F_25_(1995)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_25",
+      "valeur": [
+       400.0,
+       400.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_25",
+      "valeur": [
+       150.0,
+       150.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Rover_25",
+      "valeur": [
+       780525.0,
+       780525.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       212,
+       212
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_25",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.12,
+       1.99
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.59,
+       1.59
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 67,
+       "Diesel": 33
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 rapports ou automatique 6 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_25",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Variation continue": 50,
+       "Automatique 4": 33,
+       "Manuelle 5": 17
+      },
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-400": {
+  "nom": "Rover 400",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     86,
+     149
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_400_%2F_45",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_400_%2F_45",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       88.0,
+       141.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     123,
+     260
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_400_%2F_45",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     169,
+     200
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_400_%2F_45",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1020,
+     1160
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_400",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1075.0,
+       1195.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       60,
+       60
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_400",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.59,
+       1.99
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.58,
+       1.99
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 62,
+       "Diesel": 38
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_400",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Manuelle 5": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-45": {
+  "nom": "Rover 45",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     103,
+     150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_45",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       101.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       106.0,
+       146.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       116.0,
+       116.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     129,
+     260
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_45",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     196
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_45",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     9.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_45",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1265
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_45",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1080.0,
+       1240.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 700000,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_45",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_45",
+      "valeur": [
+       150.0,
+       150.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       222,
+       222
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_45",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.59,
+       2.0
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.8,
+       1.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 70,
+       "Diesel": 30
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 rapports ou automatique 5 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_45",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Variation continue": 100
+      },
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-6": {
+  "nom": "Rover 6",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     305
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "rover-600": {
+  "nom": "Rover 600",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     105,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_600",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_600er-Serie",
+      "valeur": [
+       105.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       108.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     150,
+     245
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_600",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_600er-Serie",
+      "valeur": [
+       150.0,
+       240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     188,
+     230
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_600",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_600er-Serie",
+      "valeur": [
+       188.0,
+       230.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.4,
+     10.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_600",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_600er-Serie",
+      "valeur": [
+       7.5,
+       10.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1280,
+     1365
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_600_Series",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_600",
+      "valeur": [
+       1255.0,
+       1380.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1230.0,
+       1288.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 270988,
+    "source_carte": "https://it.wikipedia.org/wiki/Rover_serie_600",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_600",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_600",
+      "valeur": [
+       300.0,
+       300.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_600",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       61,
+       61
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_600",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.85,
+       2.26
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.0,
+       2.25
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-75": {
+  "nom": "Rover 75",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     116,
+     260
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_75",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       776.0,
+       776.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       116.0,
+       260.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       150.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       115.0,
+       260.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       116.0,
+       177.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       108.0,
+       269.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       116.0,
+       260.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     160,
+     410
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_75",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       160.0,
+       410.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       160.0,
+       410.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     118,
+     155
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_75",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       193.0,
+       243.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       194.0,
+       194.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       190.0,
+       243.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.0,
+     12.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_75",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       6.2,
+       12.3
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       7.2,
+       11.6
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1370,
+     1600
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_75",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       1370.0,
+       1600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       1370.0,
+       1600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1345.0,
+       1700.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 211175,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_75",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       417.0,
+       417.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       62.0,
+       62.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       36.0,
+       36.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Rover_75",
+      "valeur": [
+       24.0,
+       24.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       939,
+       939
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_75",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.8,
+       4.6
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.8,
+       2.5
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 52,
+       "Diesel": 48
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 92,
+       "Diesel": 8
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 rapports ou automatique 4 ou 5 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_75",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 5": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-8": {
+  "nom": "Rover 8",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     8,
+     9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_8",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_8",
+      "valeur": [
+       8.0,
+       8.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_8",
+      "valeur": [
+       13.0,
+       13.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_8",
+      "valeur": [
+       72.0,
+       72.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     530
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Rover_8",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_8",
+      "valeur": [
+       530.0,
+       530.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_8",
+      "valeur": [
+       17700.0,
+       17700.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "rover-800": {
+  "nom": "Rover 800",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     129,
+     200
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Rover_800",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_800_series",
+      "valeur": [
+       183.0,
+       183.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       174.0,
+       174.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     195,
+     300
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Rover_800",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     201,
+     240
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Rover_800",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1325.0,
+       1325.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_800_series",
+      "valeur": [
+       317126.0,
+       317126.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_800",
+      "valeur": [
+       317306.0,
+       317306.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Rover_800",
+      "valeur": [
+       6000.0,
+       6000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rover_800er-Serie",
+      "valeur": [
+       300.0,
+       300.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       10,
+       10
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_800",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.5,
+       2.5
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.49,
+       2.67
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-9": {
+  "nom": "Rover 9",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     822
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_9",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       7,
+       7
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       0.9,
+       3.95
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-cityrover": {
+  "nom": "Rover CityRover",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     85
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_CityRover",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_CityRover",
+      "valeur": [
+       86.0,
+       86.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     119
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_CityRover",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     161
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_CityRover",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     12.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_CityRover",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1040
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_CityRover",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_CityRover",
+      "valeur": [
+       1040.0,
+       1040.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Rover_CityRover",
+      "valeur": [
+       1090.0,
+       1090.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_CityRover",
+      "valeur": [
+       40000.0,
+       40000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_CityRover",
+      "valeur": [
+       15000.0,
+       15000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "rover-jet1": {
+  "nom": "Rover JET1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     142
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_JET1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_JET1",
+      "valeur": [
+       142.0,
+       142.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_JET1",
+      "valeur": [
+       142.0,
+       142.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "rover-lightsix": {
+  "nom": "Rover Light Six",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_Light_Six",
+      "valeur": [
+       16.0,
+       45.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     97
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_Light_Six",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_Light_Six",
+      "valeur": [
+       97.0,
+       97.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_Light_Six",
+      "valeur": [
+       97.0,
+       97.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1321
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_Light_Six",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 8000,
+    "source_carte": "https://it.wikipedia.org/wiki/Rover_Light_Six",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_Light_Six",
+      "valeur": [
+       8000.0,
+       8000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_Light_Six",
+      "valeur": [
+       8000.0,
+       8000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "rover-meteor": {
+  "nom": "Rover Meteor",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "rover-p1": {
+  "nom": "Rover P1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_P1",
+      "valeur": [
+       112.0,
+       113.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "rover-p2": {
+  "nom": "Rover P2",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_P2",
+      "valeur": [
+       44.0,
+       48.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       40.0,
+       62.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_P2",
+      "valeur": [
+       124.0,
+       124.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1360.0,
+       1460.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       5,
+       5
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_P2",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.5,
+       2.15
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.7,
+       1.7
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-p3": {
+  "nom": "Rover P3",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       82.0,
+       82.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1361
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_P3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_P3",
+      "valeur": [
+       1400.0,
+       1400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P3",
+      "valeur": [
+       1400.0,
+       1400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1400.0,
+       1426.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 9111,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_P3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_P3",
+      "valeur": [
+       9111.0,
+       9111.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P3",
+      "valeur": [
+       9111.0,
+       9111.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P3",
+      "valeur": [
+       1274.0,
+       1274.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rover_P3",
+      "valeur": [
+       1274.0,
+       1274.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.6,
+     2.1
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_P3",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.1,
+       2.1
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.1,
+       2.1
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-p4": {
+  "nom": "Rover P4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       91.0,
+       125.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       60.0,
+       123.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       63.0,
+       87.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     97,
+     163
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_P4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       122.0,
+       163.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       97.0,
+       151.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       97.0,
+       163.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1420.0,
+       1544.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 130312,
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_P4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       130312.0,
+       130312.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       130312.0,
+       130312.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       130312.0,
+       130312.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       35903.0,
+       35903.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       33267.0,
+       33267.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       16521.0,
+       16521.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       10781.0,
+       10781.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       9974.0,
+       9974.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       5900.0,
+       5900.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       3680.0,
+       3680.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       16521.0,
+       16521.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       10781.0,
+       10781.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       9666.0,
+       9666.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rover_P4",
+      "valeur": [
+       5900.0,
+       5900.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       15,
+       15
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.1,
+       2.55
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.6,
+       2.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 75,
+       "Diesel": 25
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-p5": {
+  "nom": "Rover P5",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_P5",
+      "valeur": [
+       136.0,
+       160.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P5",
+      "valeur": [
+       105.0,
+       105.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       116.0,
+       145.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_P5",
+      "valeur": [
+       153.0,
+       153.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1587
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_P5",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P5",
+      "valeur": [
+       1665.0,
+       1665.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1560.0,
+       1798.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_P5",
+      "valeur": [
+       69141.0,
+       69141.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_P5",
+      "valeur": [
+       69141.0,
+       69141.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       8,
+       8
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.85,
+       3.0
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-p6": {
+  "nom": "Rover P6",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     98,
+     153
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_P6",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_P6",
+      "valeur": [
+       112.0,
+       187.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rover_P6",
+      "valeur": [
+       107.0,
+       107.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_P6",
+      "valeur": [
+       143.0,
+       153.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       154.0,
+       175.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     164,
+     267
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_P6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     168,
+     193
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_P6",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_P6",
+      "valeur": [
+       183.0,
+       188.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.6,
+     12.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_P6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1275,
+     1298
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_P6",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_P6",
+      "valeur": [
+       1270.0,
+       1270.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1300.0,
+       1334.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 322302,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_P6",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_P6",
+      "valeur": [
+       322302.0,
+       322302.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rover_P6",
+      "valeur": [
+       170.0,
+       170.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       4,
+       4
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_P6",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       3.5,
+       3.53
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.5,
+       3.5
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "rover-roverbrm": {
+  "nom": "Rover Rover-BRM",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover-BRM",
+      "valeur": [
+       152.0,
+       152.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover-BRM",
+      "valeur": [
+       228.0,
+       228.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "rover-streetwise": {
+  "nom": "Rover Streetwise",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     84,
+     117
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_Streetwise",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_Streetwise",
+      "valeur": [
+       83.0,
+       117.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       101.0,
+       117.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       104.0,
+       123.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     110,
+     240
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_Streetwise",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_Streetwise",
+      "valeur": [
+       110.0,
+       245.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     169,
+     190
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Rover_Streetwise",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_Streetwise",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_Streetwise",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1215
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_Streetwise",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       990.0,
+       1040.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 15000,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_Streetwise",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rover_Streetwise",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       104,
+       104
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rover_Streetwise",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.4,
+       1.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 75,
+       "Diesel": 25
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "rover-t3": {
+  "nom": "Rover T3",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rover_T3",
+      "valeur": [
+       112.0,
+       112.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

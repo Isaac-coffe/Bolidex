@@ -1,0 +1,3457 @@
+{
+ "vauxhall-104": {
+  "nom": "Vauxhall 10-4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_10",
+      "valeur": [
+       32.0,
+       34.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     914
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_10-4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_10",
+      "valeur": [
+       914.0,
+       914.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_10-4",
+      "valeur": [
+       914.0,
+       914.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 55000,
+    "source_carte": "https://fr.wikipedia.org/wiki/Vauxhall_10-4",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "vauxhall-12": {
+  "nom": "Vauxhall 12",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       724.0,
+       916.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       21,
+       21
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.2,
+       1.53
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-124": {
+  "nom": "Vauxhall 12-4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     12
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Vauxhall_12-4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_12-4",
+      "valeur": [
+       12.0,
+       12.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     105
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Vauxhall_12-4",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     22.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Vauxhall_12-4",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 44047,
+    "source_carte": "https://fr.wikipedia.org/wiki/Vauxhall_12-4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_12-4",
+      "valeur": [
+       44047.0,
+       44047.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_12-4",
+      "valeur": [
+       10164.0,
+       10164.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.4,
+     1.4
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_12-4",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.5,
+       1.5
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-1214hp": {
+  "nom": "Vauxhall 12/14 HP",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_12%2F14_HP",
+      "valeur": [
+       40.0,
+       40.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_12%2F14_HP",
+      "valeur": [
+       10.0,
+       10.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-1440": {
+  "nom": "Vauxhall 14-40",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_14-40",
+      "valeur": [
+       41.0,
+       41.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_14-40",
+      "valeur": [
+       3500.0,
+       3500.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_14-40",
+      "valeur": [
+       1800.0,
+       1800.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     2.3,
+     2.3
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_14-40",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.5,
+       1.5
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-146": {
+  "nom": "Vauxhall 14-6",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_14-6",
+      "valeur": [
+       48.0,
+       48.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       16.0,
+       16.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     80,
+     113
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_14-6",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_14-6",
+      "valeur": [
+       80.0,
+       113.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_14-6",
+      "valeur": [
+       80.0,
+       113.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1110.0,
+       1110.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_14-6",
+      "valeur": [
+       45499.0,
+       45499.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_14-6",
+      "valeur": [
+       45499.0,
+       45499.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_14%2F6",
+      "valeur": [
+       45499.0,
+       45499.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.8,
+     1.8
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_14-6",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.78,
+       1.78
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-18hp": {
+  "nom": "Vauxhall 18 HP",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_18_HP",
+      "valeur": [
+       55.0,
+       55.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_18_HP",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-2060": {
+  "nom": "Vauxhall 20-60",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1143
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_20-60",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       7,
+       7
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     2.8,
+     2.9
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_20-60",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.76,
+       3.12
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-2360": {
+  "nom": "Vauxhall 23-60",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_23-60",
+      "valeur": [
+       60.0,
+       60.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1626
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_23-60",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_23-60",
+      "valeur": [
+       1626.0,
+       1626.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     4.0,
+     4.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_23-60",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.97,
+       4.5
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-3098": {
+  "nom": "Vauxhall 30-98",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_30-98",
+      "valeur": [
+       91.0,
+       122.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_30-98",
+      "valeur": [
+       160.0,
+       161.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1321,
+     1575
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_30-98",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_30-98",
+      "valeur": [
+       1321.0,
+       1424.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 13,
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_30-98",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_30-98",
+      "valeur": [
+       13.0,
+       13.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_30-98",
+      "valeur": [
+       313.0,
+       313.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_30-98",
+      "valeur": [
+       274.0,
+       274.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_30-98",
+      "valeur": [
+       261.0,
+       261.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_30-98",
+      "valeur": [
+       13.0,
+       13.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_30%2F98",
+      "valeur": [
+       313.0,
+       313.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_30%2F98",
+      "valeur": [
+       274.0,
+       274.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_30%2F98",
+      "valeur": [
+       13.0,
+       13.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-atype": {
+  "nom": "Vauxhall A-Type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     39,
+     61
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_A-Type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_A-Type",
+      "valeur": [
+       39.0,
+       61.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_A-Type",
+      "valeur": [
+       39.0,
+       61.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_A-Type",
+      "valeur": [
+       160.0,
+       160.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 961,
+    "source_carte": "https://it.wikipedia.org/wiki/Vauxhall_A-Type",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "vauxhall-btype": {
+  "nom": "Vauxhall B-Type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     30
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_B-Type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_B-Type",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_B-Type",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 75,
+    "source_carte": "https://it.wikipedia.org/wiki/Vauxhall_B-Type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_B-Type",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_Typ_B",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-bigsix": {
+  "nom": "Vauxhall Big Six",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Big_Six",
+      "valeur": [
+       53.0,
+       53.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Big_Six",
+      "valeur": [
+       113.0,
+       116.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1688.0,
+       1688.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.2,
+       3.2
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-cadet": {
+  "nom": "Vauxhall Cadet",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Cadet",
+      "valeur": [
+       42.0,
+       42.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1340.0,
+       1340.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 9691,
+    "source_carte": "https://it.wikipedia.org/wiki/Vauxhall_Cadet",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2,
+       2
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     2.0,
+     3.2
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_Cadet",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.18,
+       3.18
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-cavalier": {
+  "nom": "Vauxhall Cavalier",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Cavalier",
+      "valeur": [
+       122.0,
+       238.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       53.0,
+       87.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Cavalier",
+      "valeur": [
+       233.0,
+       233.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       875.0,
+       1160.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Cavalier",
+      "valeur": [
+       807624.0,
+       807624.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Cavalier",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       42,
+       42
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.26,
+       1.6
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.6,
+       2.4
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-chevette": {
+  "nom": "Vauxhall Chevette",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Chevette",
+      "valeur": [
+       53.0,
+       137.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Chevette",
+      "valeur": [
+       135.0,
+       135.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       64.0,
+       141.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     846
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Vauxhall_Chevette",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       826.0,
+       865.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 415608,
+    "source_carte": "https://it.wikipedia.org/wiki/Vauxhall_Chevette",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Vauxhall_Chevette",
+      "valeur": [
+       415000.0,
+       415000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Chevette",
+      "valeur": [
+       415608.0,
+       415608.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Chevette",
+      "valeur": [
+       400.0,
+       400.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Opel_Chevette",
+      "valeur": [
+       12332.0,
+       12332.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       209,
+       209
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.26,
+       2.3
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.2,
+       5.74
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-cresta": {
+  "nom": "Vauxhall Cresta",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Cresta",
+      "valeur": [
+       84.0,
+       96.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_Cresta",
+      "valeur": [
+       82.0,
+       141.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       67.0,
+       119.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     97,
+     152
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Vauxhall_Cresta",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Cresta",
+      "valeur": [
+       132.0,
+       161.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_Cresta",
+      "valeur": [
+       97.0,
+       152.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Cresta",
+      "valeur": [
+       97.0,
+       152.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1126.0,
+       1404.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 396329,
+    "source_carte": "https://it.wikipedia.org/wiki/Vauxhall_Cresta",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_Cresta",
+      "valeur": [
+       840.0,
+       840.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       171,
+       171
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.26,
+       2.65
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.2,
+       5.73
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-dtype": {
+  "nom": "Vauxhall D-Type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     97
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_D-Type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_D-Type",
+      "valeur": [
+       97.0,
+       97.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_D-Type",
+      "valeur": [
+       97.0,
+       97.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 4500,
+    "source_carte": "https://it.wikipedia.org/wiki/Vauxhall_D-Type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_D-Type",
+      "valeur": [
+       4500.0,
+       4500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_D-Type",
+      "valeur": [
+       1500.0,
+       1500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_Typ_D",
+      "valeur": [
+       1556.0,
+       1556.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_Typ_D",
+      "valeur": [
+       1500.0,
+       1500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-equus": {
+  "nom": "Vauxhall Equus",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "vauxhall-firenza": {
+  "nom": "Vauxhall Firenza",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     124,
+     133
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_Firenza",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Firenza",
+      "valeur": [
+       124.0,
+       124.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Firenza",
+      "valeur": [
+       133.0,
+       133.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       63.0,
+       139.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Firenza",
+      "valeur": [
+       190.0,
+       190.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       832.0,
+       1036.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Firenza",
+      "valeur": [
+       204.0,
+       204.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Firenza",
+      "valeur": [
+       204.0,
+       204.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_Firenza",
+      "valeur": [
+       204.0,
+       204.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       18,
+       18
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       2.3
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.26,
+       2.3
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-lightsix": {
+  "nom": "Vauxhall Light Six",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     36,
+     48
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Vauxhall_Light_Six",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Light_Six",
+      "valeur": [
+       37.0,
+       44.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       67.0,
+       67.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1130.0,
+       1130.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 59563,
+    "source_carte": "https://fr.wikipedia.org/wiki/Vauxhall_Light_Six",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Light_Six",
+      "valeur": [
+       23294.0,
+       23294.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_Light_Six",
+      "valeur": [
+       39537.0,
+       39537.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_Light_Six",
+      "valeur": [
+       23294.0,
+       23294.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_Light_Six",
+      "valeur": [
+       20026.0,
+       20026.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.5,
+     1.8
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_Light_Six",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.78,
+       1.78
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-magnum": {
+  "nom": "Vauxhall Magnum",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Magnum",
+      "valeur": [
+       77.0,
+       108.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Magnum",
+      "valeur": [
+       150.0,
+       161.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     975
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_Magnum",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Magnum",
+      "valeur": [
+       975.0,
+       975.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1009.0,
+       1060.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Magnum",
+      "valeur": [
+       427.0,
+       427.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Magnum",
+      "valeur": [
+       204.0,
+       204.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Magnum",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Magnum",
+      "valeur": [
+       1692.0,
+       1692.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Magnum",
+      "valeur": [
+       197.0,
+       197.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_Magnum",
+      "valeur": [
+       197.0,
+       197.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       43,
+       43
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.26,
+       3.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-princehenry": {
+  "nom": "Vauxhall Prince Henry",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Prince_Henry",
+      "valeur": [
+       61.0,
+       76.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1250
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_Prince_Henry",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_Prince_Henry",
+      "valeur": [
+       9.0,
+       9.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-srv": {
+  "nom": "Vauxhall SRV",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_SRV",
+      "valeur": [
+       225.0,
+       225.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "vauxhall-vxr8": {
+  "nom": "Vauxhall VXR8",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_VXR8",
+      "valeur": [
+       430.0,
+       560.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1832
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_VXR8",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       6.16,
+       6.2
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-velox": {
+  "nom": "Vauxhall Velox",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     54,
+     117
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_Velox",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Velox",
+      "valeur": [
+       59.0,
+       117.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Velox",
+      "valeur": [
+       54.0,
+       115.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_Velox",
+      "valeur": [
+       58.0,
+       117.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       58.0,
+       66.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     97,
+     130
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Vauxhall_Velox",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Velox",
+      "valeur": [
+       119.0,
+       129.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Velox",
+      "valeur": [
+       97.0,
+       129.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_Velox",
+      "valeur": [
+       97.0,
+       130.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       970.0,
+       1140.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       446,
+       446
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.26,
+       2.28
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.59,
+       3.3
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-victor": {
+  "nom": "Vauxhall Victor",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       50.0,
+       67.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       43.0,
+       77.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       120.0,
+       161.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       97.0,
+       130.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       931.0,
+       1182.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       390000.0,
+       390000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       328000.0,
+       328000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       55000.0,
+       55000.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       390000.0,
+       390000.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       198000.0,
+       198000.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       55000.0,
+       55000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       390000.0,
+       390000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       238000.0,
+       238000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       198000.0,
+       198000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_Victor",
+      "valeur": [
+       55000.0,
+       55000.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       240,
+       240
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.5,
+       1.6
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.5,
+       5.74
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-viva": {
+  "nom": "Vauxhall Viva",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     44,
+     55
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_Viva",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Viva",
+      "valeur": [
+       45.0,
+       55.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Viva",
+      "valeur": [
+       44.0,
+       54.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       23.0,
+       72.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Viva",
+      "valeur": [
+       149.0,
+       149.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       740.0,
+       982.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Viva",
+      "valeur": [
+       100000.0,
+       100000.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Vauxhall_Viva",
+      "valeur": [
+       100000.0,
+       100000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Viva",
+      "valeur": [
+       1500000.0,
+       1500000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Viva",
+      "valeur": [
+       640000.0,
+       640000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Viva",
+      "valeur": [
+       560000.0,
+       560000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Viva",
+      "valeur": [
+       300000.0,
+       300000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Viva",
+      "valeur": [
+       4606.0,
+       4606.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_Viva",
+      "valeur": [
+       560000.0,
+       560000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Vauxhall_Viva",
+      "valeur": [
+       4606.0,
+       4606.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       395,
+       395
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.1,
+       1.2
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.05,
+       6.18
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-wyvern": {
+  "nom": "Vauxhall Wyvern",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     46
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_Wyvern",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Wyvern",
+      "valeur": [
+       46.0,
+       46.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_Wyvern",
+      "valeur": [
+       46.0,
+       46.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Wyvern",
+      "valeur": [
+       35.0,
+       35.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       29.0,
+       48.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     97,
+     116
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Vauxhall_Wyvern",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Wyvern",
+      "valeur": [
+       100.0,
+       116.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Vauxhall_Wyvern",
+      "valeur": [
+       97.0,
+       116.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Vauxhall_Wyvern",
+      "valeur": [
+       97.0,
+       116.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       970.0,
+       1070.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Wyvern",
+      "valeur": [
+       5313.0,
+       5313.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       28,
+       28
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.44,
+       1.51
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.2,
+       2.26
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "vauxhall-xvr": {
+  "nom": "Vauxhall XVR",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_XVR",
+      "valeur": [
+       101.0,
+       101.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_XVR",
+      "valeur": [
+       161.0,
+       161.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

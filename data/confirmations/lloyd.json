@@ -1,0 +1,660 @@
+{
+ "lloyd-lt500": {
+  "nom": "Lloyd LT 500",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     13
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_LT_500",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_LT_500",
+      "valeur": [
+       13.0,
+       13.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lloyd_LT_500",
+      "valeur": [
+       13.0,
+       13.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     60,
+     75
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_LT_500",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_LT_500",
+      "valeur": [
+       60.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lloyd_LT_500",
+      "valeur": [
+       60.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     635,
+     1265
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_LT_500",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 24668,
+    "source_carte": "https://it.wikipedia.org/wiki/Lloyd_LT_500",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "lloyd-arabella": {
+  "nom": "Lloyd Arabella",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     38,
+     45
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lloyd_Arabella",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_Arabella",
+      "valeur": [
+       34.0,
+       34.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     61,
+     65
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lloyd_Arabella",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     120,
+     133
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lloyd_Arabella",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_Arabella",
+      "valeur": [
+       100.0,
+       133.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     730,
+     1075
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_Arabella",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Lloyd_Arabella",
+      "valeur": [
+       695.0,
+       695.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 47042,
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_Arabella",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%A4%E3%83%88%E3%83%BB%E3%82%A2%E3%83%A9%E3%83%99%E3%83%A9",
+      "valeur": [
+       47042.0,
+       47042.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%A4%E3%83%88%E3%83%BB%E3%82%A2%E3%83%A9%E3%83%99%E3%83%A9",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%A4%E3%83%88%E3%83%BB%E3%82%A2%E3%83%A9%E3%83%99%E3%83%A9",
+      "valeur": [
+       2.0,
+       2.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Lloyd_Arabella",
+      "valeur": [
+       47042.0,
+       47042.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "lloyd-250": {
+  "nom": "Lloyd 250",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     11,
+     13
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_250",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_250",
+      "valeur": [
+       11.0,
+       13.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lloyd_LP_250",
+      "valeur": [
+       11.0,
+       13.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     490,
+     510
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Lloyd_LP_250",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "lloyd-300": {
+  "nom": "Lloyd 300",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_300",
+      "valeur": [
+       10.0,
+       10.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_300",
+      "valeur": [
+       75.0,
+       75.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     510,
+     820
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_300",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 18087,
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_300",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "lloyd-400": {
+  "nom": "Lloyd 400",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     13
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lloyd_400",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lloyd_400",
+      "valeur": [
+       13.0,
+       13.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_400",
+      "valeur": [
+       13.0,
+       13.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     75,
+     76
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Lloyd_400",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lloyd_400",
+      "valeur": [
+       75.0,
+       76.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_400",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     510,
+     820
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_400",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 106110,
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_400",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lloyd_400",
+      "valeur": [
+       106110.0,
+       106110.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Lloyd_400",
+      "valeur": [
+       47903.0,
+       47903.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_400",
+      "valeur": [
+       106110.0,
+       106110.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "lloyd-600": {
+  "nom": "Lloyd 600",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     19,
+     25
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_600",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_600",
+      "valeur": [
+       19.0,
+       25.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lloyd_600",
+      "valeur": [
+       19.0,
+       25.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     100,
+     110
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Lloyd_Alexander_(Auto)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_600",
+      "valeur": [
+       100.0,
+       107.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Lloyd_600",
+      "valeur": [
+       107.0,
+       107.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     540,
+     910
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_600",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Lloyd_Alexander_(Auto)",
+      "valeur": [
+       570.0,
+       580.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 176524,
+    "source_carte": "https://en.wikipedia.org/wiki/Lloyd_600",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_600",
+      "valeur": [
+       176524.0,
+       176524.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_600",
+      "valeur": [
+       94549.0,
+       94549.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_600",
+      "valeur": [
+       3000.0,
+       3000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Lloyd_Alexander_(Auto)",
+      "valeur": [
+       176524.0,
+       176524.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "lloyd-alexanderfrua": {
+  "nom": "Lloyd Alexander Frua",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Lloyd_Alexander_Frua",
+      "valeur": [
+       49.0,
+       49.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Lloyd_Alexander_Frua",
+      "valeur": [
+       16.0,
+       16.0
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

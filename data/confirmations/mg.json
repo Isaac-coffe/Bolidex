@@ -1,0 +1,7043 @@
+{
+ "mg-magnette": {
+  "nom": "MG Magnette",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_Magnette",
+      "valeur": [
+       61.0,
+       61.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       50.0,
+       196.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_Magnette",
+      "valeur": [
+       128.0,
+       138.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Magnette",
+      "valeur": [
+       97.0,
+       138.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       622.0,
+       1340.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Magnette",
+      "valeur": [
+       18076.0,
+       18076.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       79,
+       79
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.49,
+       2.0
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.3,
+       3.5
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-a": {
+  "nom": "MG A",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     68,
+     108
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_A",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_MGA",
+      "valeur": [
+       69.0,
+       110.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       68.0,
+       100.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       53.0,
+       111.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     155,
+     182
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_A",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_MGA",
+      "valeur": [
+       155.0,
+       183.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     902
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_MGA",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       902.0,
+       902.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       890.0,
+       890.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       820.0,
+       1020.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 101321,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_A",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_MGA",
+      "valeur": [
+       101476.0,
+       101476.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_MGA",
+      "valeur": [
+       5869.0,
+       5869.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       58750.0,
+       58750.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       31501.0,
+       31501.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       8198.0,
+       8198.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       2111.0,
+       2111.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       521.0,
+       521.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       59250.0,
+       59250.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       31419.0,
+       31419.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       8406.0,
+       8406.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       2111.0,
+       2111.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_A",
+      "valeur": [
+       313.0,
+       313.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MGA_(Auto)",
+      "valeur": [
+       31501.0,
+       31501.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       712,
+       712
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_A",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.49,
+       1.8
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.33,
+       1.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-oldnumberone": {
+  "nom": "MG 'Old Number One'",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     26
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_'Old_Number_One'",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     129
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_'Old_Number_One'",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_'Old_Number_One'",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "mg-1428": {
+  "nom": "MG 14/28",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     95,
+     105
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_14%2F28",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_14%2F28",
+      "valeur": [
+       95.0,
+       105.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_14%2F28",
+      "valeur": [
+       95.0,
+       105.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 400,
+    "source_carte": "https://en.wikipedia.org/wiki/MG_14%2F28",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/MG_14%2F28",
+      "valeur": [
+       400.0,
+       400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_14%2F28",
+      "valeur": [
+       400.0,
+       400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.802,
+     1.802
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_14%2F28",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.8,
+       1.8
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-1440": {
+  "nom": "MG 14/40",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 700,
+    "source_carte": "https://it.wikipedia.org/wiki/MG_14%2F40",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_14%2F40",
+      "valeur": [
+       700.0,
+       700.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "mg-1880": {
+  "nom": "MG 18/80",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     80,
+     81
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_18%2F80",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_18%2F80",
+      "valeur": [
+       81.0,
+       81.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_18%2F80",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       57.0,
+       65.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     125,
+     129
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_18%2F80",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_18%2F80",
+      "valeur": [
+       129.0,
+       129.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_18%2F80",
+      "valeur": [
+       125.0,
+       125.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     934,
+     1212
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/MG_18%2F80",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/MG_18%2F80",
+      "valeur": [
+       934.0,
+       1212.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       945.0,
+       1490.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_18%2F80",
+      "valeur": [
+       501.0,
+       501.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/MG_18%2F80",
+      "valeur": [
+       501.0,
+       501.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/MG_18%2F80",
+      "valeur": [
+       236.0,
+       236.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_18%2F80",
+      "valeur": [
+       501.0,
+       501.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_18%2F80",
+      "valeur": [
+       236.0,
+       236.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.47,
+       2.47
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-5": {
+  "nom": "MG 5",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     109,
+     129
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG5_(non-Europe)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG5_(automobile)",
+      "valeur": [
+       109.0,
+       173.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG5",
+      "valeur": [
+       100.0,
+       171.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       387.0,
+       387.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     135,
+     210
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG5_(non-Europe)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_5_(China)",
+      "valeur": [
+       135.0,
+       285.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     170,
+     200
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/MG_5_(China)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG5_(automobile)",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.9,
+     11.4
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/MG_5_(China)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2273.0,
+       2273.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG5_(automobile)",
+      "valeur": [
+       300.0,
+       300.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       4,
+       4
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG5_(non-Europe)",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.5,
+       1.5
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-6": {
+  "nom": "MG 6",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     135,
+     161
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG6_(automobile)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG6",
+      "valeur": [
+       133.0,
+       160.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       372.0,
+       372.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       160.0,
+       160.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     215,
+     350
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG6_(automobile)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_6",
+      "valeur": [
+       170.0,
+       622.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     193,
+     212
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG6_(automobile)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG6_(automobile)",
+      "valeur": [
+       193.0,
+       193.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG6",
+      "valeur": [
+       193.0,
+       193.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_6",
+      "valeur": [
+       188.0,
+       210.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.9,
+     11.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/MG_6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1485
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/MG6",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2385.0,
+       2385.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       45,
+       45
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG6",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.8,
+       1.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle ou automatique 5 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/MG6",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Manuelle 5": 84,
+       "Automatique 6": 16
+      },
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-ctype": {
+  "nom": "MG C-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     44,
+     45
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_C-type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_C-type",
+      "valeur": [
+       45.0,
+       45.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_C-Type",
+      "valeur": [
+       44.0,
+       44.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       42.0,
+       42.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       680.0,
+       680.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     0.746,
+     0.746
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_C-type",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.85,
+       0.85
+      ],
+      "accord": "contredit",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       0.75,
+       0.75
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-cyberster": {
+  "nom": "MG Cyberster",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     314,
+     544
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_Cyberster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_Cyberster",
+      "valeur": [
+       544.0,
+       544.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Cyberster",
+      "valeur": [
+       314.0,
+       536.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Cyberster",
+      "valeur": [
+       340.0,
+       544.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Cyberster",
+      "valeur": [
+       204.0,
+       536.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_Cyberster",
+      "valeur": [
+       313.0,
+       313.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     475,
+     725
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_Cyberster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Cyberster",
+      "valeur": [
+       475.0,
+       725.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Cyberster",
+      "valeur": [
+       475.0,
+       725.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     193,
+     200
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_Cyberster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Cyberster",
+      "valeur": [
+       197.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Cyberster",
+      "valeur": [
+       197.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.0,
+     3.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Cyberster",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1850,
+     1984
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_Cyberster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Cyberster",
+      "valeur": [
+       1850.0,
+       1950.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Cyberster",
+      "valeur": [
+       1920.0,
+       2110.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_Cyberster",
+      "valeur": [
+       312.0,
+       312.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mg-dtype": {
+  "nom": "MG D-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_D-type",
+      "valeur": [
+       27.0,
+       27.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       26.0,
+       26.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_D-Type",
+      "valeur": [
+       97.0,
+       97.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       530.0,
+       812.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_D-type",
+      "valeur": [
+       250.0,
+       250.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_D-Type",
+      "valeur": [
+       208.0,
+       208.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     0.847,
+     0.847
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_D-type",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.84,
+       0.84
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-ex182": {
+  "nom": "MG EX182",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mg-f": {
+  "nom": "MG F",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     112,
+     160
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_F_%2F_MG_TF",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/MG_F",
+      "valeur": [
+       112.0,
+       159.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_F",
+      "valeur": [
+       145.0,
+       160.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_F",
+      "valeur": [
+       116.0,
+       160.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       96.0,
+       149.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     145,
+     174
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_F_%2F_MG_TF",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_F",
+      "valeur": [
+       145.0,
+       174.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     187,
+     220
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_F_%2F_MG_TF",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/MG_F",
+      "valeur": [
+       187.0,
+       220.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_F",
+      "valeur": [
+       190.0,
+       220.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.6,
+     10.2
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/MG_F",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1060
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_F",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1035.0,
+       1160.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 77269,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_F",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/MG%E3%83%BBMGF",
+      "valeur": [
+       906.0,
+       906.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_F",
+      "valeur": [
+       200000.0,
+       200000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_F",
+      "valeur": [
+       1430.0,
+       1430.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_F",
+      "valeur": [
+       906.0,
+       906.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_F",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       107,
+       107
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.6,
+     1.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_F",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.79,
+       1.8
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.79,
+       1.8
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-ftype": {
+  "nom": "MG F-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     37,
+     48
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_F-type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_F-type",
+      "valeur": [
+       38.0,
+       48.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_F-Type",
+      "valeur": [
+       37.0,
+       47.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       11.0,
+       41.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_F-Type",
+      "valeur": [
+       110.0,
+       110.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       660.0,
+       798.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1250,
+    "source_carte": "https://en.wikipedia.org/wiki/MG_F-type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/MG_F-Type",
+      "valeur": [
+       1250.0,
+       1250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_F-Type",
+      "valeur": [
+       188.0,
+       188.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_F-type",
+      "valeur": [
+       1250.0,
+       1250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.27,
+       1.27
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-gs": {
+  "nom": "MG GS",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     170,
+     220
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_GS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_GS",
+      "valeur": [
+       170.0,
+       220.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       162.0,
+       220.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     250,
+     350
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_GS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_GS",
+      "valeur": [
+       250.0,
+       350.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     190,
+     208
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_GS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_GS",
+      "valeur": [
+       190.0,
+       208.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.2,
+     10.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/MG_GS",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       35,
+       35
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.5,
+     2.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_GS",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.49,
+       2.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 6 rapports ou double embrayage 6 ou 7 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/MG_GS",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 82,
+       "Automatique 6": 18
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-hs": {
+  "nom": "MG HS",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     143,
+     231
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_HS",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_HS",
+      "valeur": [
+       171.0,
+       258.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_HS",
+      "valeur": [
+       162.0,
+       258.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_HS",
+      "valeur": [
+       258.0,
+       258.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_HS",
+      "valeur": [
+       170.0,
+       272.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       105.0,
+       155.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       162.0,
+       228.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     230,
+     370
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_HS",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_HS",
+      "valeur": [
+       250.0,
+       300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_HS",
+      "valeur": [
+       250.0,
+       480.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     164,
+     220
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_HS",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_HS",
+      "valeur": [
+       210.0,
+       210.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_HS",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_HS",
+      "valeur": [
+       190.0,
+       210.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.8,
+     9.6
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_HS",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_HS",
+      "valeur": [
+       7.1,
+       7.1
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_HS",
+      "valeur": [
+       5.8,
+       9.9
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1737,
+     1775
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_HS",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/MG_HS",
+      "valeur": [
+       1523.0,
+       1718.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1488.0,
+       1830.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       4200,
+       4200
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.5,
+     1.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_HS",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.49,
+       1.5
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.49,
+       2.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 50,
+       "Hybride": 50
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Automatique 10 rapports ou séquentielle 7 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_HS",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Variation continue": 50,
+       "Automatique 7": 43,
+       "Automatique 6": 7
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-jtype": {
+  "nom": "MG J-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_J-Type",
+      "valeur": [
+       36.0,
+       72.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     105
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_J-type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_J-type",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_J-type",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_J-Type",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 2494,
+    "source_carte": "https://en.wikipedia.org/wiki/MG_J-type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_J-type",
+      "valeur": [
+       2494.0,
+       2494.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_J-Type",
+      "valeur": [
+       2083.0,
+       2083.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_J-Type",
+      "valeur": [
+       380.0,
+       380.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_J-Type",
+      "valeur": [
+       22.0,
+       22.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_J-Type",
+      "valeur": [
+       9.0,
+       9.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_J-Type",
+      "valeur": [
+       2083.0,
+       2083.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_J-Type",
+      "valeur": [
+       380.0,
+       380.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_J-Type",
+      "valeur": [
+       22.0,
+       22.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "mg-ktype": {
+  "nom": "MG K-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_K-type",
+      "valeur": [
+       38.0,
+       40.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_K-Type",
+      "valeur": [
+       121.0,
+       121.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 250,
+    "source_carte": "https://en.wikipedia.org/wiki/MG_K-type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_K-type",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_K-type",
+      "valeur": [
+       181.0,
+       181.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_K-type",
+      "valeur": [
+       33.0,
+       33.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_K-type",
+      "valeur": [
+       20.0,
+       20.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_K-type",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_K-type",
+      "valeur": [
+       33.0,
+       33.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_K-Type",
+      "valeur": [
+       181.0,
+       181.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_K-Type",
+      "valeur": [
+       54.0,
+       54.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_K-Type",
+      "valeur": [
+       33.0,
+       33.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_K-Type",
+      "valeur": [
+       20.0,
+       20.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "mg-kn": {
+  "nom": "MG KN",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_KN",
+      "valeur": [
+       56.0,
+       56.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mg-ltype": {
+  "nom": "MG L-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     41,
+     42
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_L-type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_L-type",
+      "valeur": [
+       42.0,
+       42.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_L-Type",
+      "valeur": [
+       41.0,
+       41.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       37.0,
+       37.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       799.0,
+       799.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 576,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_L-type",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_L-Type",
+      "valeur": [
+       486.0,
+       486.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_L-Type",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_L-Type",
+      "valeur": [
+       90.0,
+       90.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.087,
+     1.087
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_L-type",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.09,
+       1.09
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-mtype": {
+  "nom": "MG M-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     20,
+     27
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_M-type",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_M-type",
+      "valeur": [
+       27.0,
+       27.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_M-Type",
+      "valeur": [
+       27.0,
+       27.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     105,
+     130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_M-type",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_M-type",
+      "valeur": [
+       130.0,
+       130.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_M-Type",
+      "valeur": [
+       130.0,
+       130.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       520.0,
+       520.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_M-Type",
+      "valeur": [
+       3235.0,
+       3235.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       5,
+       5
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_M-type",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.85,
+       0.85
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       0.85,
+       0.85
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-mglolaex257": {
+  "nom": "MG MG-Lola EX257",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG-Lola_EX257",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mg-mg4ev": {
+  "nom": "MG MG4 EV",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     170,
+     435
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/MG4_EV",
+      "valeur": [
+       170.0,
+       435.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG4_EV",
+      "valeur": [
+       435.0,
+       435.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_4_EV",
+      "valeur": [
+       149.0,
+       435.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     250,
+     600
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/MG4_EV",
+      "valeur": [
+       250.0,
+       600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_4_EV",
+      "valeur": [
+       250.0,
+       600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     160,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG4_EV",
+      "valeur": [
+       160.0,
+       160.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/MG4_EV",
+      "valeur": [
+       160.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_4_EV",
+      "valeur": [
+       160.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.8,
+     7.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG4",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/MG4",
+      "valeur": [
+       7.7,
+       7.7
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_4_EV",
+      "valeur": [
+       3.8,
+       9.6
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1635,
+     1803
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG4",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/MG4_EV",
+      "valeur": [
+       1641.0,
+       1665.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1435.0,
+       1840.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG4_EV",
+      "valeur": [
+       138736.0,
+       138736.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG4_EV",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG4_EV",
+      "valeur": [
+       80.0,
+       80.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       728,
+       728
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mg-mgb": {
+  "nom": "MG MGB",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     95,
+     137
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_MGB",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_MGB",
+      "valeur": [
+       71.0,
+       193.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       59.0,
+       165.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     175,
+     201
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_MGB",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_MGB",
+      "valeur": [
+       169.0,
+       169.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.0,
+     11.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_MGB",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     920
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_MGB",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       840.0,
+       1090.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 523836,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_MGB",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_MGB",
+      "valeur": [
+       6682.0,
+       6682.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_MGB",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/MG_MGB",
+      "valeur": [
+       523836.0,
+       523836.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/MG_MGB",
+      "valeur": [
+       9000.0,
+       9000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/MG_MGB",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_MGB",
+      "valeur": [
+       500000.0,
+       500000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MGB_(Auto)",
+      "valeur": [
+       523836.0,
+       523836.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MGB_(Auto)",
+      "valeur": [
+       125282.0,
+       125282.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MGB_(Auto)",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       535,
+       535
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.8,
+     3.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_MGB",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.77,
+       3.53
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       0.98,
+       3.53
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-mgc": {
+  "nom": "MG MGC",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     145
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_MGC",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_C",
+      "valeur": [
+       145.0,
+       145.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       143.0,
+       172.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     193
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_MGC",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     8.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_MGC",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1177
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_MGC",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/MG_C",
+      "valeur": [
+       1185.0,
+       1185.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1020.0,
+       1170.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 8999,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_MGC",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_MGC",
+      "valeur": [
+       8999.0,
+       8999.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_C",
+      "valeur": [
+       4544.0,
+       4544.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_C",
+      "valeur": [
+       4458.0,
+       4458.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       19,
+       19
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_MGC",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.9,
+       3.0
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.91,
+       2.91
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-marvelr": {
+  "nom": "MG Marvel R",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     179,
+     288
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Marvel_R",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Marvel_R",
+      "valeur": [
+       180.0,
+       288.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_Marvel_R",
+      "valeur": [
+       186.0,
+       302.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rising_Marvel_R",
+      "valeur": [
+       180.0,
+       302.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     410,
+     665
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Marvel_R",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rising_Marvel_R",
+      "valeur": [
+       410.0,
+       665.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Marvel_R",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rising_Auto_Marvel_R",
+      "valeur": [
+       180.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_Marvel_R",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rising_Marvel_R",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.9,
+     7.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Marvel_R",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Rising_Marvel_R",
+      "valeur": [
+       4.8,
+       7.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1810,
+     1920
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Marvel_R",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/MG_Marvel_R",
+      "valeur": [
+       1810.0,
+       1920.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1785.0,
+       1895.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       602,
+       602
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mg-metro6r4": {
+  "nom": "MG Metro 6R4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_Metro_6R4",
+      "valeur": [
+       250.0,
+       410.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 205,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Metro_6R4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Metro_6R4",
+      "valeur": [
+       205.0,
+       205.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Metro_6R4",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Metro_6R4",
+      "valeur": [
+       20.0,
+       20.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_Metro_6R4",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "mg-midget": {
+  "nom": "MG Midget",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     59
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Midget",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       47.0,
+       55.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       54.0,
+       59.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       42.0,
+       136.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     142
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Midget",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       141.0,
+       161.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       142.0,
+       160.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     18.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Midget",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     735
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_Midget",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       624.0,
+       839.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 260001,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Midget",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       73899.0,
+       73899.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       26601.0,
+       26601.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       22415.0,
+       22415.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       16080.0,
+       16080.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/MG%E3%83%BB%E3%83%9F%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88",
+      "valeur": [
+       26601.0,
+       26601.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/MG%E3%83%BB%E3%83%9F%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88",
+      "valeur": [
+       16080.0,
+       16080.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       77831.0,
+       77831.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       73899.0,
+       73899.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       26601.0,
+       26601.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       25681.0,
+       25681.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       22415.0,
+       22415.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       16080.0,
+       16080.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       9601.0,
+       9601.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_Midget",
+      "valeur": [
+       526.0,
+       526.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1123,
+       1123
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Midget",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.95,
+       2.0
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       0.85,
+       1.79
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-motormg3": {
+  "nom": "MG Motor MG3",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     93,
+     111
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG3_(automobile)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG3_(automobile)",
+      "valeur": [
+       92.0,
+       109.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_3",
+      "valeur": [
+       100.0,
+       116.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     118,
+     150
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG3_(automobile)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_3",
+      "valeur": [
+       117.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     179,
+     185
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG3_(automobile)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_3",
+      "valeur": [
+       170.0,
+       185.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.0,
+     11.1
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/MG_3",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_3",
+      "valeur": [
+       6267.0,
+       6267.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mg-ntype": {
+  "nom": "MG N-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_N-type",
+      "valeur": [
+       57.0,
+       57.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_N-Type",
+      "valeur": [
+       68.0,
+       68.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_N-Type",
+      "valeur": [
+       40.0,
+       40.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_N-Type",
+      "valeur": [
+       7.0,
+       7.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.271,
+     1.271
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_N-type",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.09,
+       1.09
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-ptype": {
+  "nom": "MG P-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_P-type",
+      "valeur": [
+       37.0,
+       37.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_P-Type",
+      "valeur": [
+       43.0,
+       43.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_P-type",
+      "valeur": [
+       80.0,
+       119.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_P-type",
+      "valeur": [
+       526.0,
+       526.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_P-type",
+      "valeur": [
+       526.0,
+       526.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mg-qtype": {
+  "nom": "MG Q-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Q-type",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_Q-Type",
+      "valeur": [
+       146.0,
+       200.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       52.0,
+       52.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     850
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Q-type",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       660.0,
+       660.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 8,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Q-type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Q-type",
+      "valeur": [
+       8.0,
+       8.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     0.746,
+     0.746
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_Q-type",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.25,
+       1.25
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-rtype": {
+  "nom": "MG R-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_R-type",
+      "valeur": [
+       112.0,
+       112.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     620
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_R-type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_R-type",
+      "valeur": [
+       620.0,
+       620.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mg-s5ev": {
+  "nom": "MG S5 EV",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     170
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ES5",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_S5",
+      "valeur": [
+       170.0,
+       231.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ES5",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_S5",
+      "valeur": [
+       250.0,
+       350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     170,
+     190
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/MG_S5",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     8.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ES5",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_S5",
+      "valeur": [
+       6.3,
+       8.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/MGS5_EV",
+      "valeur": [
+       1685.0,
+       1740.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1610.0,
+       1700.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       456,
+       456
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mg-s6ev": {
+  "nom": "MG S6 EV",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     244,
+     361
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/MG_S6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     350,
+     540
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/MG_S6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/MG_S6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     5.1,
+     7.3
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/MG_S6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1880,
+     2005
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MGS6_EV",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1883.0,
+       1980.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       244,
+       244
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mg-sa": {
+  "nom": "MG SA",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       44.0,
+       95.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1460.0,
+       1640.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_SA",
+      "valeur": [
+       2739.0,
+       2739.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       17,
+       17
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     2.288,
+     2.322
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_SA",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2.11,
+       2.57
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.6,
+       2.32
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-ttype": {
+  "nom": "MG T-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     51,
+     58
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_T-type",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_T-type",
+      "valeur": [
+       51.0,
+       55.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_T-type",
+      "valeur": [
+       55.0,
+       58.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_T-Type",
+      "valeur": [
+       50.0,
+       63.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       51.0,
+       51.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     97,
+     124
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_T-type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_T-type",
+      "valeur": [
+       124.0,
+       124.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_T-type",
+      "valeur": [
+       97.0,
+       124.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_T-Type",
+      "valeur": [
+       97.0,
+       124.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       837.0,
+       837.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_T-type",
+      "valeur": [
+       379.0,
+       379.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_T-type",
+      "valeur": [
+       252.0,
+       252.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_T-Type",
+      "valeur": [
+       30000.0,
+       30000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_T-Type",
+      "valeur": [
+       10000.0,
+       10000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_T-Type",
+      "valeur": [
+       9602.0,
+       9602.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_T-Type",
+      "valeur": [
+       3000.0,
+       3000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_T-Type",
+      "valeur": [
+       379.0,
+       379.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_T-Type",
+      "valeur": [
+       252.0,
+       252.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_T-Type",
+      "valeur": [
+       10000.0,
+       10000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_T-Type",
+      "valeur": [
+       3000.0,
+       3000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_T-Type",
+      "valeur": [
+       1656.0,
+       1656.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.25,
+       1.25
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.25,
+       1.25
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-va": {
+  "nom": "MG VA",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     54
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_VA",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_VA",
+      "valeur": [
+       55.0,
+       55.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_VA",
+      "valeur": [
+       54.0,
+       54.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_VA",
+      "valeur": [
+       54.0,
+       54.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       36.0,
+       54.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     122
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_VA",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_VA",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_VA",
+      "valeur": [
+       97.0,
+       132.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_VA",
+      "valeur": [
+       132.0,
+       132.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     15.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_VA",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1080.0,
+       1260.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_VA",
+      "valeur": [
+       2407.0,
+       2407.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       19,
+       19
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.548,
+     1.548
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_VA",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.47,
+       1.79
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.5,
+       1.71
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-wa": {
+  "nom": "MG WA",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_WA",
+      "valeur": [
+       96.0,
+       96.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_WA",
+      "valeur": [
+       136.0,
+       136.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       4,
+       4
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     2.561,
+     2.561
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_WA",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.1,
+       2.6
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-xpowersv": {
+  "nom": "MG XPower SV",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     324,
+     390
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_XPower_SV",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_XPower_SV",
+      "valeur": [
+       324.0,
+       548.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_XPower_SV",
+      "valeur": [
+       320.0,
+       320.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       401.0,
+       401.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     410,
+     510
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_XPower_SV",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_XPower_SV",
+      "valeur": [
+       427.0,
+       427.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     265,
+     282
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_XPower_SV",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_XPower_SV",
+      "valeur": [
+       265.0,
+       282.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_XPower_SV",
+      "valeur": [
+       100.0,
+       283.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_XPower_SV",
+      "valeur": [
+       266.0,
+       266.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_XPower_SV",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1540
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_XPower_SV",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/MG_XPower_SV",
+      "valeur": [
+       1540.0,
+       1540.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_XPower_SV",
+      "valeur": [
+       1543.0,
+       1543.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1539.0,
+       1539.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 82,
+    "source_carte": "https://it.wikipedia.org/wiki/MG_XPower_SV",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_XPower_SV",
+      "valeur": [
+       82.0,
+       82.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_XPower_SV",
+      "valeur": [
+       82.0,
+       82.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_XPower_SV",
+      "valeur": [
+       81.0,
+       81.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_XPower_SV",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       5.0,
+       5.0
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-ytype": {
+  "nom": "MG Y-type",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_Y-type",
+      "valeur": [
+       47.0,
+       47.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_Y-Type",
+      "valeur": [
+       47.0,
+       54.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     97,
+     112
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_Y-type",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_Y-type",
+      "valeur": [
+       112.0,
+       112.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Y-type",
+      "valeur": [
+       97.0,
+       112.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_Y-Type",
+      "valeur": [
+       97.0,
+       112.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_Y-type",
+      "valeur": [
+       877.0,
+       877.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_Y-Type",
+      "valeur": [
+       8336.0,
+       8336.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_Y-Type",
+      "valeur": [
+       6158.0,
+       6158.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_Y-Type",
+      "valeur": [
+       1301.0,
+       1301.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/MG_Y-Type",
+      "valeur": [
+       904.0,
+       904.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/MG%E3%83%BBY%E3%82%BF%E3%82%A4%E3%83%97",
+      "valeur": [
+       6131.0,
+       6131.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/MG%E3%83%BBY%E3%82%BF%E3%82%A4%E3%83%97",
+      "valeur": [
+       1301.0,
+       1301.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/MG%E3%83%BBY%E3%82%BF%E3%82%A4%E3%83%97",
+      "valeur": [
+       877.0,
+       877.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mg-zr": {
+  "nom": "MG ZR",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     101,
+     160
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZR",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_ZR",
+      "valeur": [
+       100.0,
+       161.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       101.0,
+       160.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       104.0,
+       168.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       116.0,
+       159.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     123,
+     260
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     111,
+     131
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     7.4,
+     10.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1055
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ZR",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       995.0,
+       1132.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 300000,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ZR",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       147,
+       147
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ZR",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.4,
+       1.99
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.8,
+       1.99
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 62,
+       "Diesel": 38
+      },
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Manuelle 5": 78,
+       "Variation continue": 13,
+       "Automatique 6": 9
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-zs2001": {
+  "nom": "MG ZS (2001)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100,
+     177
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZS_(2001)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_ZS_(2001)",
+      "valeur": [
+       177.0,
+       177.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_ZS_(2001)",
+      "valeur": [
+       113.0,
+       180.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_ZS_(2001)",
+      "valeur": [
+       99.0,
+       179.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     138,
+     260
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZS_(2001)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_ZS_(2001)",
+      "valeur": [
+       160.0,
+       260.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_ZS_(2001)",
+      "valeur": [
+       123.0,
+       260.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     177,
+     224
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZS_(2001)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_ZS_(2001)",
+      "valeur": [
+       193.0,
+       196.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_ZS_(2001)",
+      "valeur": [
+       184.0,
+       224.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.7,
+     10.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ZS_(2001)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_ZS_(2001)",
+      "valeur": [
+       7.3,
+       10.8
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1140,
+     1230
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ZS_(2001)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mg-zs2017": {
+  "nom": "MG ZS (2017)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     120,
+     163
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZS_(crossover)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_ZS_(crossover)",
+      "valeur": [
+       106.0,
+       196.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_ZS_(2017)",
+      "valeur": [
+       120.0,
+       125.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_ZS_(2017)",
+      "valeur": [
+       106.0,
+       111.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     150,
+     230
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZS_(crossover)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_ZS_(2017)",
+      "valeur": [
+       141.0,
+       160.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_ZS_(2017)",
+      "valeur": [
+       141.0,
+       353.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     170,
+     185
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZS_(crossover)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_ZS_(crossover)",
+      "valeur": [
+       175.0,
+       175.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_ZS_(2017)",
+      "valeur": [
+       175.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_ZS_(2017)",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_ZS_(2017)",
+      "valeur": [
+       140.0,
+       185.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     10.9,
+     11.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ZS_(2017)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_ZS_(2017)",
+      "valeur": [
+       8.0,
+       12.7
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_ZS_(crossover)",
+      "valeur": [
+       999612.0,
+       999612.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_ZS_(crossover)",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_ZS_(crossover)",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mg-zs2024": {
+  "nom": "MG ZS (2024)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     197
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ZS_(2024)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_ZS_(2024)",
+      "valeur": [
+       100.0,
+       116.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       99.0,
+       102.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       110.0,
+       215.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     465
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ZS_(2024)",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_ZS_(2024)",
+      "valeur": [
+       125.0,
+       148.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     168
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ZS_(2024)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_ZS_(2024)",
+      "valeur": [
+       168.0,
+       179.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.7
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ZS_(2024)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/MG_ZS_(2024)",
+      "valeur": [
+       8.7,
+       12.5
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/MG_S5",
+      "valeur": [
+       1685.0,
+       1740.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_ZS_(2024)",
+      "valeur": [
+       1380.0,
+       1380.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1355.0,
+       1395.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/MG_ZS_(2024)",
+      "valeur": [
+       4740.0,
+       4740.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2599,
+       2599
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ZS_(2024)",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.5,
+       1.5
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.5,
+       1.5
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 47,
+       "Hybride": 42,
+       "Électrique": 12
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Variation continue": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mg-zt": {
+  "nom": "MG ZT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     131,
+     260
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       131.0,
+       260.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       109.0,
+       271.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       177.0,
+       260.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     10,
+     13
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZT",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     361,
+     370
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MG_ZT",
+      "valeur": [
+       361.0,
+       361.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MG_ZT",
+      "valeur": [
+       370.0,
+       370.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1400,
+     1655
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/MG_ZT",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1435.0,
+       1765.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 27149,
+    "source_carte": "https://fr.wikipedia.org/wiki/MG_ZT",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       171,
+       171
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.8,
+       4.6
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.95,
+       4.6
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 64,
+       "Diesel": 36
+      },
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 5": 80,
+       "Manuelle 5": 20
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ }
+}

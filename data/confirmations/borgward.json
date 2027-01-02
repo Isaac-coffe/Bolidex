@@ -1,0 +1,901 @@
+{
+ "borgward-p100": {
+  "nom": "Borgward P100",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_P_100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_P100",
+      "valeur": [
+       101.0,
+       101.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_P100",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     158
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_P_100",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     160
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_P_100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_P100",
+      "valeur": [
+       161.0,
+       161.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1650
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Borgward_P100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_P100",
+      "valeur": [
+       1650.0,
+       1650.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_P_100",
+      "valeur": [
+       1275.0,
+       1275.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2530,
+    "source_carte": "https://en.wikipedia.org/wiki/Borgward_P100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_P_100",
+      "valeur": [
+       2591.0,
+       2591.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_P_100",
+      "valeur": [
+       2267.0,
+       2267.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_P_100",
+      "valeur": [
+       869.0,
+       869.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_P_100",
+      "valeur": [
+       38.0,
+       38.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "borgward-isabellaconcept": {
+  "nom": "Borgward Isabella Concept",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     300
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Borgward_Isabella_Concept",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     450
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Borgward_Isabella_Concept",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Borgward_Isabella_Concept",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     4.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Borgward_Isabella_Concept",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "borgward-b611": {
+  "nom": "Borgward B 611",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_B_611",
+      "valeur": [
+       42.0,
+       61.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_B_611",
+      "valeur": [
+       75.0,
+       92.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 14748,
+    "source_carte": "https://en.wikipedia.org/wiki/Borgward_B_611",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_B_611",
+      "valeur": [
+       14748.0,
+       14748.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "borgward-bx5": {
+  "nom": "Borgward BX5",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     150,
+     224
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Borgward_BX5",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     250,
+     300
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Borgward_BX5",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_BX5",
+      "valeur": [
+       250.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     190
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Borgward_BX5",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_BX5",
+      "valeur": [
+       190.0,
+       190.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     13.2
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_BX5",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1500,
+     1675
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Borgward_BX5",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_BX5",
+      "valeur": [
+       1500.0,
+       1675.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_BX5",
+      "valeur": [
+       809.0,
+       809.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_BX5",
+      "valeur": [
+       398.0,
+       398.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "borgward-bx6": {
+  "nom": "Borgward BX6",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_BX6",
+      "valeur": [
+       224.0,
+       224.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     300
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_BX6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_BX6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     9.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_BX6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1655,
+     1670
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Borgward_BX6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_BX6",
+      "valeur": [
+       809.0,
+       809.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "borgward-bx7": {
+  "nom": "Borgward BX7",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": [
+     300
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_BX7",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     208
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_BX7",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     9.4
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_BX7",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "borgward-hansa1500": {
+  "nom": "Borgward Hansa 1500",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     42
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_Hansa_1500",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_Hansa_1500",
+      "valeur": [
+       42.0,
+       60.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_Hansa_1500",
+      "valeur": [
+       42.0,
+       53.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     102
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_Hansa_1500",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     100,
+     106
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_Hansa_1500",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_Hansa_1500",
+      "valeur": [
+       80.0,
+       109.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_Hansa_1500",
+      "valeur": [
+       80.0,
+       109.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1120,
+     1245
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Borgward_Hansa_1500",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_Hansa_1500",
+      "valeur": [
+       1120.0,
+       1245.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_Hansa_1500",
+      "valeur": [
+       1210.0,
+       1245.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "borgward-hansa2400": {
+  "nom": "Borgward Hansa 2400",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     82,
+     100
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_Hansa_2400",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_Hansa_2400",
+      "valeur": [
+       82.0,
+       82.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_Hansa_2400",
+      "valeur": [
+       83.0,
+       102.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     158,
+     162
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_Hansa_2400",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     150,
+     155
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_Hansa_2400",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_Hansa_2400",
+      "valeur": [
+       150.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_Hansa_2400",
+      "valeur": [
+       150.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1010
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Borgward_Hansa_2400",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_Hansa_2400",
+      "valeur": [
+       1400.0,
+       1540.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1032,
+    "source_carte": "https://en.wikipedia.org/wiki/Borgward_Hansa_2400",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "borgward-isabella": {
+  "nom": "Borgward Isabella",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     60,
+     75
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_Isabella",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_Isabella",
+      "valeur": [
+       61.0,
+       61.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_Isabella",
+      "valeur": [
+       61.0,
+       76.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     108,
+     114
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_Isabella",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     135,
+     150
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_Isabella",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_Isabella",
+      "valeur": [
+       130.0,
+       130.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_Isabella",
+      "valeur": [
+       130.0,
+       130.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     19.0,
+     25.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Borgward_Isabella",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1010
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Borgward_Isabella",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_Isabella",
+      "valeur": [
+       1010.0,
+       1010.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Borgward_Isabella",
+      "valeur": [
+       10.0,
+       10.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_Isabella",
+      "valeur": [
+       202862.0,
+       202862.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_Isabella",
+      "valeur": [
+       10000.0,
+       10000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "borgward-rs": {
+  "nom": "Borgward RS",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     91,
+     167
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Borgward_RS",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_1500_RS",
+      "valeur": [
+       115.0,
+       136.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     225,
+     250
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Borgward_RS",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     650
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Borgward_RS",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Borgward_1500_RS",
+      "valeur": [
+       51.0,
+       51.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Borgward_RS",
+      "valeur": [
+       51.0,
+       51.0
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

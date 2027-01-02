@@ -1,0 +1,495 @@
+{
+ "goliath-f400": {
+  "nom": "Goliath F400",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Goliath_F400",
+      "valeur": [
+       48.0,
+       48.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     750
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Goliath_F400",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Goliath_F400",
+      "valeur": [
+       18368.0,
+       18368.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "goliath-1100": {
+  "nom": "Goliath 1100",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     40,
+     55
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Goliath_GP_1100",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Goliath_1100",
+      "valeur": [
+       41.0,
+       41.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     78,
+     83
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Goliath_GP_1100",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     124,
+     135
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Goliath_GP_1100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Goliath_1100",
+      "valeur": [
+       125.0,
+       135.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     900
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Goliath_GP_1100",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Goliath_GP_1100",
+      "valeur": [
+       8.0,
+       8.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "goliath-gp700": {
+  "nom": "Goliath GP700",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     26,
+     40
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Goliath_GP_700",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Goliath_GP700",
+      "valeur": [
+       25.0,
+       51.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     53,
+     74
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Goliath_GP_700",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     100,
+     120
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Goliath_GP_700",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Goliath_GP700",
+      "valeur": [
+       102.0,
+       125.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Goliath_GP700",
+      "valeur": [
+       102.0,
+       125.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     903
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Goliath_GP700",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Goliath_GP700",
+      "valeur": [
+       903.0,
+       903.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Goliath_GP_700",
+      "valeur": [
+       1010.0,
+       1010.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Goliath_GP_700",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "goliath-jagdwagentyp34": {
+  "nom": "Goliath Jagdwagen Typ 34",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     50
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Goliath_Jagdwagen_Typ_34",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     79
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Goliath_Jagdwagen_Typ_34",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Goliath_Jagdwagen_Typ_34",
+      "valeur": [
+       95.0,
+       95.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Goliath_Jagdwagen_Typ_34",
+      "valeur": [
+       65.0,
+       65.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Goliath_Jagdwagen_Typ_34",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "goliath-pioneer": {
+  "nom": "Goliath Pioneer",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Goliath_Pionier",
+      "valeur": [
+       6.0,
+       7.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Goliath_Pionier",
+      "valeur": [
+       5.0,
+       7.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     350,
+     500
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Goliath_Pionier",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Goliath_Pionier",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Goliath_Pionier",
+      "valeur": [
+       350.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 4000,
+    "source_carte": "https://en.wikipedia.org/wiki/Goliath_Pionier",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Goliath_Pionier",
+      "valeur": [
+       4000.0,
+       4000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Goliath_Pionier",
+      "valeur": [
+       4000.0,
+       4000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Goliath_Pionier",
+      "valeur": [
+       4000.0,
+       4000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Goliath_Pionier",
+      "valeur": [
+       4000.0,
+       4000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "goliath-rapid": {
+  "nom": "Goliath Rapid",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Goliath_Rapid",
+      "valeur": [
+       4.0,
+       6.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Goliath_Rapid",
+      "valeur": [
+       40.0,
+       40.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

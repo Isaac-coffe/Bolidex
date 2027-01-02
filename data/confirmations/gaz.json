@@ -1,0 +1,2025 @@
+{
+ "gaz-gaza": {
+  "nom": "GAZ GAZ-A",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1080
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/GAZ-A",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/GAZ-A",
+      "valeur": [
+       1080.0,
+       1080.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 40000,
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ-A",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ-A",
+      "valeur": [
+       41917.0,
+       41917.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-A",
+      "valeur": [
+       100000.0,
+       100000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-A",
+      "valeur": [
+       100000.0,
+       100000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "gaz-gaz13": {
+  "nom": "GAZ GAZ-13",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     159
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/GAZ-13",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-13",
+      "valeur": [
+       159.0,
+       159.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/GAZ-13_%C4%8Cajka",
+      "valeur": [
+       159.0,
+       159.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     2190
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/GAZ-13_%C4%8Cajka",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/GAZ-13_%C4%8Cajka",
+      "valeur": [
+       3179.0,
+       3179.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-13_Tschaika",
+      "valeur": [
+       3179.0,
+       3179.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-13_Tschaika",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "gaz-1173": {
+  "nom": "GAZ 11-73",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1459
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_11-73",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 1260,
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_11-73",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "gaz-12zim": {
+  "nom": "GAZ 12 ZIM",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     76
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_12_ZIM",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-12_ZIM",
+      "valeur": [
+       70.0,
+       95.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     125
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_12_ZIM",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1724,
+     1905
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/GAZ-12_ZIM",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/GAZ-12_ZIM",
+      "valeur": [
+       1950.0,
+       1950.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ_12_ZIM",
+      "valeur": [
+       1800.0,
+       1800.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 21527,
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_12_ZIM",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-12_ZIM",
+      "valeur": [
+       21527.0,
+       21527.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/GAZ-12_ZIM",
+      "valeur": [
+       21527.0,
+       21527.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ_12_ZIM",
+      "valeur": [
+       21527.0,
+       21527.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-12_ZIM",
+      "valeur": [
+       21527.0,
+       21527.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "gaz-3105": {
+  "nom": "GAZ 3105",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     170
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_3105",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/GAZ-3105",
+      "valeur": [
+       150.0,
+       194.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     265
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_3105",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_3105",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     11.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_3105",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1800
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_3105",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-3105",
+      "valeur": [
+       1635.0,
+       1635.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 55,
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_3105",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ_3105",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ_3105",
+      "valeur": [
+       55.0,
+       55.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-3105",
+      "valeur": [
+       55.0,
+       55.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-3105_Wolga",
+      "valeur": [
+       55.0,
+       55.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "gaz-gaz14chaika": {
+  "nom": "GAZ GAZ-14 Chaika",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/GAZ-14_%C4%8Cajka",
+      "valeur": [
+       220.0,
+       220.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/GAZ-14_%C4%8Cajka",
+      "valeur": [
+       175.0,
+       175.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     2615
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/GAZ-14_%C4%8Cajka",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-14",
+      "valeur": [
+       2615.0,
+       2615.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-14_Tschaika",
+      "valeur": [
+       1114.0,
+       1114.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-14_Tschaika",
+      "valeur": [
+       150.0,
+       150.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-14_Tschaika",
+      "valeur": [
+       15.0,
+       15.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "gaz-gaz21": {
+  "nom": "GAZ GAZ-21",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-21",
+      "valeur": [
+       70.0,
+       160.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/GAZ_M21_Volga",
+      "valeur": [
+       70.0,
+       85.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1460,
+     1650
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/GAZ_M21_Volga",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 698532,
+    "source_carte": "https://it.wikipedia.org/wiki/GAZ_M21_Volga",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-21",
+      "valeur": [
+       639478.0,
+       639478.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/GAZ_M21_Volga",
+      "valeur": [
+       700000.0,
+       700000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ_M-21_Wolga",
+      "valeur": [
+       238.0,
+       238.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ_M-21_Wolga",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "gaz-gaz22": {
+  "nom": "GAZ GAZ-22",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "gaz-gaz2308ataman": {
+  "nom": "GAZ GAZ-2308 Ataman",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1835
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/GAZ-2308_Ataman",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "gaz-gaz24": {
+  "nom": "GAZ GAZ-24",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-24",
+      "valeur": [
+       95.0,
+       190.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     145,
+     147
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/GAZ-24",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-24",
+      "valeur": [
+       147.0,
+       147.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/GAZ-24",
+      "valeur": [
+       145.0,
+       145.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1420,
+     1650
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/GAZ-24",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-24",
+      "valeur": [
+       18486.0,
+       18486.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-24",
+      "valeur": [
+       215.0,
+       215.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-24",
+      "valeur": [
+       32.0,
+       32.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-24_Wolga",
+      "valeur": [
+       1481561.0,
+       1481561.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-24_Wolga",
+      "valeur": [
+       50000.0,
+       50000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "gaz-gaz2410": {
+  "nom": "GAZ GAZ-24-10",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-24-10",
+      "valeur": [
+       95.0,
+       190.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-24-10",
+      "valeur": [
+       147.0,
+       147.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-24-10",
+      "valeur": [
+       18486.0,
+       18486.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-24-10",
+      "valeur": [
+       215.0,
+       215.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-24-10",
+      "valeur": [
+       32.0,
+       32.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "gaz-gaz3102": {
+  "nom": "GAZ GAZ-3102",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-3102",
+      "valeur": [
+       138.0,
+       138.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-3102",
+      "valeur": [
+       145.0,
+       152.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1455,
+     1456
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/GAZ-3102",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-3102",
+      "valeur": [
+       155850.0,
+       155850.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-3102_Wolga",
+      "valeur": [
+       582606.0,
+       582606.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-3102_Wolga",
+      "valeur": [
+       529604.0,
+       529604.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-3102_Wolga",
+      "valeur": [
+       5155.0,
+       5155.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-3102_Wolga",
+      "valeur": [
+       3807.0,
+       3807.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-3102_Wolga",
+      "valeur": [
+       3097.0,
+       3097.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "gaz-gaz31029": {
+  "nom": "GAZ GAZ-31029",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-31029",
+      "valeur": [
+       147.0,
+       147.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-31029",
+      "valeur": [
+       170.0,
+       170.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1390,
+     1550
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/GAZ-31029",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "gaz-gaz3110": {
+  "nom": "GAZ GAZ-3110",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1400,
+     1550
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/GAZ-3110",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "gaz-gaz31105": {
+  "nom": "GAZ GAZ-31105",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1400,
+     1560
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/GAZ-31105",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "gaz-gaz3111": {
+  "nom": "GAZ GAZ-3111",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1560
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/GAZ-3111",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-3111_Wolga",
+      "valeur": [
+       428.0,
+       428.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "gaz-gaz61": {
+  "nom": "GAZ GAZ-61",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     100,
+     107
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/GAZ-61",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/GAZ-61",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-61",
+      "valeur": [
+       100.0,
+       107.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1698
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ-61",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-61",
+      "valeur": [
+       1650.0,
+       1650.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 238,
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ-61",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "gaz-gaz69": {
+  "nom": "GAZ GAZ-69",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     65
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ-69",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       90.0,
+       100.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1535
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ-69",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       4400.0,
+       4400.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       4000.0,
+       4000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       400.0,
+       400.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       634000.0,
+       634000.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       634285.0,
+       634285.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       634285.0,
+       634285.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       100000.0,
+       100000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       80223.0,
+       80223.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       21000.0,
+       21000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       10551.0,
+       10551.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       5000.0,
+       5000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       2500.0,
+       2500.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-69",
+      "valeur": [
+       1302.0,
+       1302.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "gaz-gazgl1": {
+  "nom": "GAZ GAZ-GL-1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "gaz-gazm1": {
+  "nom": "GAZ GAZ-M1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-M1",
+      "valeur": [
+       76.0,
+       76.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ-M1",
+      "valeur": [
+       40.0,
+       50.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ-M1",
+      "valeur": [
+       1350.0,
+       1450.0
+      ]
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/GAZ-M1",
+      "valeur": [
+       1370.0,
+       1370.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-M1",
+      "valeur": [
+       8.0,
+       8.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ-M1",
+      "valeur": [
+       50000.0,
+       50000.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ-M1",
+      "valeur": [
+       50000.0,
+       50000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-M1",
+      "valeur": [
+       63000.0,
+       63000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "gaz-gazm415": {
+  "nom": "GAZ GAZ-M415",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ-M415",
+      "valeur": [
+       40.0,
+       50.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ-M415",
+      "valeur": [
+       1350.0,
+       1450.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ-M415",
+      "valeur": [
+       50000.0,
+       50000.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ-M415",
+      "valeur": [
+       50000.0,
+       50000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "gaz-gazm72": {
+  "nom": "GAZ GAZ-M72",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-M72",
+      "valeur": [
+       1525.0,
+       1525.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "gaz-gazelle": {
+  "nom": "GAZ GAZelle",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "gaz-pobieda": {
+  "nom": "GAZ Pobieda",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     50,
+     52
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_Pobieda",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-M20_Pobeda",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ_Pobieda",
+      "valeur": [
+       52.0,
+       52.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     105,
+     110
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/GAZ-M20_Pobeda",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GAZ-M20_Pobeda",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ_Pobieda",
+      "valeur": [
+       110.0,
+       110.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1350,
+     1690
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/GAZ-M20_Pobeda",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ_Pobieda",
+      "valeur": [
+       1360.0,
+       1360.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 240676,
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_Pobieda",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/GAZ-M20_%E3%83%9D%E3%83%94%E3%82%A7%E3%83%BC%E3%83%80",
+      "valeur": [
+       37492.0,
+       37492.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-M20_Pobeda",
+      "valeur": [
+       250000.0,
+       250000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-M20_Pobeda",
+      "valeur": [
+       235997.0,
+       235997.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ-M20_Pobeda",
+      "valeur": [
+       4677.0,
+       4677.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "gaz-sobol": {
+  "nom": "GAZ Sobol",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 89000,
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_Sobol",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ_Sobol",
+      "valeur": [
+       89000.0,
+       89000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ_Sobol",
+      "valeur": [
+       10000.0,
+       10000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ_Sobol",
+      "valeur": [
+       53.0,
+       53.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "gaz-volgasiber": {
+  "nom": "GAZ Volga Siber",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     141
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_Volga_Siber",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GAZ_Volga_Siber",
+      "valeur": [
+       141.0,
+       141.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     200,
+     240
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_Volga_Siber",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1625
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GAZ_Volga_Siber",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Volga_Siber",
+      "valeur": [
+       100000.0,
+       100000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Volga_Siber",
+      "valeur": [
+       40000.0,
+       40000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Volga_Siber",
+      "valeur": [
+       9000.0,
+       9000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/GAZ_Wolga_Siber",
+      "valeur": [
+       5000.0,
+       5000.0
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

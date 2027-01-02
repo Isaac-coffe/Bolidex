@@ -1,0 +1,1153 @@
+{
+ "cupra-urbanrebel": {
+  "nom": "Cupra UrbanRebel",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     340
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_UrbanRebel",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": [
+     3.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_UrbanRebel",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_UrbanRebel",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "cupra-raval": {
+  "nom": "Cupra Raval",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     226
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Cupra_Raval",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Cupra_Raval",
+      "valeur": [
+       226.0,
+       226.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Raval",
+      "valeur": [
+       116.0,
+       116.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Raval",
+      "valeur": [
+       211.0,
+       211.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Raval",
+      "valeur": [
+       116.0,
+       226.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       65.0,
+       67.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     264,
+     290
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Cupra_Raval",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     160,
+     175
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Cupra_Raval",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     6.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Raval",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Raval",
+      "valeur": [
+       6.8,
+       9.5
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1589,
+     1615
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Cupra_Raval",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1487.0,
+       1539.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3734,
+       3734
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "cupra-born": {
+  "nom": "Cupra Born",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     150,
+     325
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Born",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Cupra_Born",
+      "valeur": [
+       231.0,
+       231.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Born",
+      "valeur": [
+       190.0,
+       326.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       98.0,
+       108.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     310,
+     545
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Born",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Born",
+      "valeur": [
+       265.0,
+       545.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Born",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Born",
+      "valeur": [
+       160.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.7,
+     8.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Born",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Born",
+      "valeur": [
+       5.6,
+       8.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1736
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Born",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Cupra_Born",
+      "valeur": [
+       1708.0,
+       1736.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Born",
+      "valeur": [
+       1811.0,
+       2004.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1711.0,
+       1877.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       10478,
+       10478
+      ]
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Électrique": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cupra-formentor": {
+  "nom": "Cupra Formentor",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     150,
+     310
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Cupra_Formentor",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       150.0,
+       390.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       150.0,
+       390.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       150.0,
+       333.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       204.0,
+       390.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       150.0,
+       390.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       70.0,
+       389.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       150.0,
+       333.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     250,
+     400
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Cupra_Formentor",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       250.0,
+       480.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       250.0,
+       480.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       250.0,
+       480.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     204,
+     250
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Cupra_Formentor",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       220.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       203.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       203.0,
+       280.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.9,
+     8.9
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Cupra_Formentor",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       4.2,
+       7.1
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       4.8,
+       9.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       4.2,
+       11.1
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1437,
+     1596
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Cupra_Formentor",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       1587.0,
+       1587.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       1359.0,
+       1667.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       1359.0,
+       1667.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       1434.0,
+       1742.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1352.0,
+       1642.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       7000.0,
+       7000.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       7000.0,
+       7000.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       999.0,
+       999.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       7000.0,
+       7000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       7000.0,
+       7000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       4000.0,
+       4000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Formentor",
+      "valeur": [
+       310.0,
+       310.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       13079,
+       13079
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.5,
+     2.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Formentor",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.4,
+       2.48
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.4,
+       1.98
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 83,
+       "Hybride": 17
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 7 rapports ou manuelle 6 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Formentor",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 86,
+       "Automatique 6": 14
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cupra-tavascan": {
+  "nom": "Cupra Tavascan",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     286,
+     340
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Tavascan",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Tavascan",
+      "valeur": [
+       340.0,
+       340.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Cupra_Tavascan",
+      "valeur": [
+       302.0,
+       335.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Tavascan",
+      "valeur": [
+       190.0,
+       340.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       31.0,
+       118.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       286.0,
+       286.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     545
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Tavascan",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Tavascan",
+      "valeur": [
+       134.0,
+       134.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     180
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Tavascan",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Tavascan",
+      "valeur": [
+       160.0,
+       180.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.5,
+     5.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Tavascan",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Tavascan",
+      "valeur": [
+       5.5,
+       8.6
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     2273
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Tavascan",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Tavascan",
+      "valeur": [
+       2096.0,
+       2273.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1996.0,
+       2173.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Cupra_Tavascan",
+      "valeur": [
+       70000.0,
+       70000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Tavascan",
+      "valeur": [
+       5365.0,
+       5365.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3138,
+       3138
+      ]
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Électrique": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "cupra-terramar": {
+  "nom": "Cupra Terramar",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     150,
+     272
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Terramar",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Terramar",
+      "valeur": [
+       116.0,
+       265.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       139.0,
+       262.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       150.0,
+       265.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     250,
+     400
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Cupra_Terramar",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     205,
+     243
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Cupra_Terramar",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     5.9,
+     9.3
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Cupra_Terramar",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1563,
+     1829
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Cupra_Terramar",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Cupra_Terramar",
+      "valeur": [
+       1563.0,
+       1829.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Cupra_Terramar",
+      "valeur": [
+       1634.0,
+       1906.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1599.0,
+       1844.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3551,
+       3551
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     2.0,
+     2.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Terramar",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.5,
+       1.5
+      ],
+      "accord": "contredit",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.5,
+       1.98
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 67,
+       "Hybride": 33
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 6 ou 7 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Cupra_Terramar",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 87,
+       "Automatique 6": 13
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ }
+}

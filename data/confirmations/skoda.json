@@ -1,0 +1,9149 @@
+{
+ "skoda-felicia1959": {
+  "nom": "Škoda Felicia (1959)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       41.0,
+       68.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       800.0,
+       980.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 14863,
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Felicia_(1959%E2%80%931964)",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       23,
+       23
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.1,
+     1.2
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Felicia_(1959%E2%80%931964)",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.09,
+       1.1
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-octavia1959": {
+  "nom": "Škoda Octavia (1959)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     40,
+     55
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+      "valeur": [
+       40.0,
+       50.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+      "valeur": [
+       40.0,
+       50.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+      "valeur": [
+       55.0,
+       55.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       40.0,
+       47.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     115,
+     130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+      "valeur": [
+       110.0,
+       115.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1270
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+      "valeur": [
+       1270.0,
+       1270.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       884.0,
+       1055.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 365379,
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+      "valeur": [
+       14863.0,
+       14863.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+      "valeur": [
+       365379.0,
+       365379.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+      "valeur": [
+       54086.0,
+       54086.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       19,
+       19
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_(1959)",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.09,
+       1.22
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.48,
+       1.48
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-octaviaii": {
+  "nom": "Škoda Octavia II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     75,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_II",
+      "valeur": [
+       170.0,
+       170.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_II",
+      "valeur": [
+       75.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       105.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     126,
+     350
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     170,
+     242
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     7.2,
+     15.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1305,
+     1545
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/%C5%A0koda_Octavia_II",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_II",
+      "valeur": [
+       1255.0,
+       1460.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "boite": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Manuelle 6": 50,
+       "Automatique 6": 22,
+       "Automatique 7": 19,
+       "Manuelle 5": 9
+      },
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "skoda-enyaq": {
+  "nom": "Škoda Enyaq",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     148,
+     340
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Enyaq_iV",
+      "valeur": [
+       285.0,
+       285.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Enyaq_iV",
+      "valeur": [
+       109.0,
+       220.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Enyaq_iV",
+      "valeur": [
+       102.0,
+       306.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+      "valeur": [
+       286.0,
+       286.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       82.0,
+       117.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       204.0,
+       340.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     545
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Enyaq_iV",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+      "valeur": [
+       425.0,
+       679.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     180
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Enyaq_iV",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+      "valeur": [
+       160.0,
+       160.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+      "valeur": [
+       160.0,
+       180.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.4,
+     11.4
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Enyaq_iV",
+      "valeur": [
+       6.6,
+       6.6
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Enyaq_iV",
+      "valeur": [
+       6.2,
+       11.4
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+      "valeur": [
+       6.2,
+       6.2
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+      "valeur": [
+       5.4,
+       11.3
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     2222
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Enyaq_iV",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+      "valeur": [
+       1941.0,
+       2394.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1865.0,
+       2143.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Enyaq_iV",
+      "valeur": [
+       120.0,
+       120.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+      "valeur": [
+       86732.0,
+       86732.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+      "valeur": [
+       79500.0,
+       79500.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+      "valeur": [
+       57213.0,
+       57213.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+      "valeur": [
+       49811.0,
+       49811.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       28543,
+       28543
+      ]
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Électrique",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Électrique": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-karoq": {
+  "nom": "Škoda Karoq",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     110,
+     190
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Karoq",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       116.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       116.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       115.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       110.0,
+       190.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       109.0,
+       157.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       150.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     152,
+     400
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Karoq",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       200.0,
+       410.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       200.0,
+       400.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       200.0,
+       400.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       200.0,
+       400.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     180,
+     221
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Karoq",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       180.0,
+       204.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       186.0,
+       211.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       187.0,
+       211.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       185.0,
+       221.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.3,
+     10.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Karoq",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       7.8,
+       10.7
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       7.0,
+       11.2
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1500,
+     1712
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Karoq",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       1340.0,
+       1665.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       1340.0,
+       1825.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1240.0,
+       1430.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       137700.0,
+       137700.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       115700.0,
+       115700.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Karoq",
+      "valeur": [
+       339.0,
+       339.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       17733,
+       17733
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.0,
+     2.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Karoq",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.0,
+       1.97
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.4,
+       1.98
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 90,
+       "Diesel": 10
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 6 rapports ou automatique 7 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Karoq",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 68,
+       "Automatique 8": 32
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-100110": {
+  "nom": "Škoda 100/110",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_100%2F110",
+      "valeur": [
+       75.0,
+       75.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Serie_100",
+      "valeur": [
+       55.0,
+       55.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     125
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_100%2F110",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_100%2F110",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_100",
+      "valeur": [
+       125.0,
+       145.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     18.5,
+     24.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_100",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     805
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_100%2F110",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_100",
+      "valeur": [
+       775.0,
+       835.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1136913,
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_100%2F110",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_100",
+      "valeur": [
+       1079798.0,
+       1079798.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_100",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_100",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_100%2F110",
+      "valeur": [
+       1136913.0,
+       1136913.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_100%2F110",
+      "valeur": [
+       219864.0,
+       219864.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_100%2F110",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_100",
+      "valeur": [
+       1079798.0,
+       1079798.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_100",
+      "valeur": [
+       142000.0,
+       142000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_100",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_100",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "skoda-1000mb": {
+  "nom": "Škoda 1000 MB",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     45,
+     48
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+      "valeur": [
+       45.0,
+       45.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+      "valeur": [
+       48.0,
+       48.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       35.0,
+       53.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     120
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+      "valeur": [
+       100.0,
+       120.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     725
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       770.0,
+       870.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 443141,
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+      "valeur": [
+       443141.0,
+       443141.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+      "valeur": [
+       2517.0,
+       2517.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+      "valeur": [
+       443141.0,
+       443141.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+      "valeur": [
+       440624.0,
+       440624.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+      "valeur": [
+       7000.0,
+       7000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+      "valeur": [
+       600.0,
+       600.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       10,
+       10
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.0,
+     1.1
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/%C5%A0koda_1000_MB",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       0.99,
+       1.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-110r": {
+  "nom": "Škoda 110 R",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       52.0,
+       65.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_110_R",
+      "valeur": [
+       100.0,
+       145.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     880
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_110_R",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       849.0,
+       850.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_110_R",
+      "valeur": [
+       400.0,
+       400.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.1,
+     1.1
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_110_R",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.11,
+       1.11
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.11,
+       1.11
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-1100ohc": {
+  "nom": "Škoda 1100 OHC",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     92,
+     93
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/%C5%A0koda_1100_OHC",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_1100_OHC",
+      "valeur": [
+       92.0,
+       92.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_1100_OHC",
+      "valeur": [
+       92.0,
+       93.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-11011102": {
+  "nom": "Škoda 1101/1102",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_1101%2F1102",
+      "valeur": [
+       32.0,
+       32.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     105
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_1101%2F1102",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     940
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_1101%2F1102",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_1101%2F1102",
+      "valeur": [
+       66904.0,
+       66904.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_1101%2F1102",
+      "valeur": [
+       6000.0,
+       6000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_1101%2F1102",
+      "valeur": [
+       67000.0,
+       67000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_1101%2F1102",
+      "valeur": [
+       50000.0,
+       50000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_1101%2F1102",
+      "valeur": [
+       4237.0,
+       4237.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_1101_Tudor",
+      "valeur": [
+       66904.0,
+       66904.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_1101_Tudor",
+      "valeur": [
+       3897.0,
+       3897.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-120012011202": {
+  "nom": "Škoda 1200/1201/1202",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     36,
+     45
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_1200%2F1201%2F1202",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_1200",
+      "valeur": [
+       36.0,
+       36.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     105,
+     115
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_1200%2F1201%2F1202",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_1200",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1060
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_1200%2F1201%2F1202",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 60137,
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_1200%2F1201%2F1202",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_1200%2F1201%2F1202",
+      "valeur": [
+       60137.0,
+       60137.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_1200",
+      "valeur": [
+       67070.0,
+       67070.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_1200",
+      "valeur": [
+       33599.0,
+       33599.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "skoda-1203": {
+  "nom": "Škoda 1203",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     47
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_1203",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_1203",
+      "valeur": [
+       44.0,
+       57.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       41.0,
+       48.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     88,
+     105
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_1203",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_1203",
+      "valeur": [
+       88.0,
+       105.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     90,
+     115
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_1203",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     30.2,
+     40.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_1203",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_1203",
+      "valeur": [
+       30.2,
+       40.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1130,
+     1280
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_1203",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_1203",
+      "valeur": [
+       1130.0,
+       1280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1070.0,
+       1415.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_1203",
+      "valeur": [
+       70000.0,
+       70000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_1203",
+      "valeur": [
+       7500.0,
+       7500.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_1203",
+      "valeur": [
+       6053.0,
+       6053.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_1203",
+      "valeur": [
+       2500.0,
+       2500.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_1203",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.2,
+     1.2
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_1203",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.22,
+       1.22
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-130": {
+  "nom": "Škoda 130",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_130",
+      "valeur": [
+       58.0,
+       58.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       57.0,
+       57.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       740.0,
+       940.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.29,
+       1.29
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-130rs": {
+  "nom": "Škoda 130 RS",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     140
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_130_RS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_130_RS",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     220
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_130_RS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_130_RS",
+      "valeur": [
+       220.0,
+       220.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     720
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_130_RS",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 200,
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_130_RS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_130_RS",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "skoda-4r": {
+  "nom": "Škoda 4 R",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     32,
+     50
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_4_R",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     90,
+     100
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_4_R",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     950,
+     1100
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_4_R",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-440": {
+  "nom": "Škoda 440",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_440",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_440",
+      "valeur": [
+       40.0,
+       40.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       55.0,
+       55.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     122
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_440",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_440",
+      "valeur": [
+       80.0,
+       122.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     17.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_440",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     900,
+     920
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_440",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       880.0,
+       1280.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 85802,
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_440",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_440",
+      "valeur": [
+       75417.0,
+       75417.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_440",
+      "valeur": [
+       85802.0,
+       85802.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_440",
+      "valeur": [
+       75417.0,
+       75417.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_440",
+      "valeur": [
+       75417.0,
+       75417.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_440",
+      "valeur": [
+       84792.0,
+       84792.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       6,
+       6
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.2,
+     1.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_440",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.1,
+       1.1
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-450": {
+  "nom": "Škoda 450",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_450",
+      "valeur": [
+       14863.0,
+       14863.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_450",
+      "valeur": [
+       1010.0,
+       1010.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-6r": {
+  "nom": "Škoda 6 R",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_6_R",
+      "valeur": [
+       322.0,
+       322.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-633": {
+  "nom": "Škoda 633",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_633",
+      "valeur": [
+       33.0,
+       33.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_633",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-637": {
+  "nom": "Škoda 637",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_637",
+      "valeur": [
+       38.0,
+       38.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_637",
+      "valeur": [
+       110.0,
+       110.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_637",
+      "valeur": [
+       17.0,
+       17.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_637",
+      "valeur": [
+       39.0,
+       39.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_637",
+      "valeur": [
+       17.0,
+       17.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-742": {
+  "nom": "Škoda 742",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     45,
+     63
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_742",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Type_742",
+      "valeur": [
+       58.0,
+       58.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     73,
+     100
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_742",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     130,
+     150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_742",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_742",
+      "valeur": [
+       130.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     850,
+     915
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_742",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_742",
+      "valeur": [
+       850.0,
+       915.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2058529,
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_742",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_742",
+      "valeur": [
+       2058529.0,
+       2058529.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_742",
+      "valeur": [
+       50000.0,
+       50000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_742",
+      "valeur": [
+       840561.0,
+       840561.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_742",
+      "valeur": [
+       175000.0,
+       175000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_742",
+      "valeur": [
+       120000.0,
+       120000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_742",
+      "valeur": [
+       17000.0,
+       17000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_742",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "skoda-760": {
+  "nom": "Škoda 760",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/RGW-Auto",
+      "valeur": [
+       600000.0,
+       600000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-citigo": {
+  "nom": "Škoda Citigo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     60,
+     75
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       60.0,
+       116.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       54.0,
+       115.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       60.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       60.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       44.0,
+       55.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       60.0,
+       83.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       60.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       63.0,
+       84.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       60.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       90.0,
+       210.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       95.0,
+       95.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       90.0,
+       212.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       130.0,
+       192.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       130.0,
+       196.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       160.0,
+       171.0
+      ]
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       160.0,
+       171.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       130.0,
+       173.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       12.3,
+       16.3
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       13.2,
+       14.4
+      ]
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       13.2,
+       16.3
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       12.3,
+       16.3
+      ]
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     854,
+     865
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       1139.0,
+       1229.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       854.0,
+       857.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Citigo",
+      "valeur": [
+       854.0,
+       1160.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       854.0,
+       865.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       826.0,
+       1135.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       20219,
+       20219
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.0,
+     1.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Citigo",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.0,
+       1.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.0,
+       1.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 ou 6 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/Volkswagen_Up",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Manuelle 5": 73,
+       "Automatique 5": 27
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Manuelle 5": 64,
+       "Automatique 5": 36
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-citigoeiv": {
+  "nom": "Škoda Citigo-e iV",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_e-Citigo",
+      "valeur": [
+       60.0,
+       116.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_e-Citigo",
+      "valeur": [
+       54.0,
+       115.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Citigo-e",
+      "valeur": [
+       60.0,
+       83.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       81.0,
+       81.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_e-Citigo",
+      "valeur": [
+       90.0,
+       210.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Citigo-e",
+      "valeur": [
+       90.0,
+       212.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_e-Citigo",
+      "valeur": [
+       130.0,
+       192.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_e-Citigo",
+      "valeur": [
+       130.0,
+       196.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Citigo-e",
+      "valeur": [
+       130.0,
+       173.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_e-Citigo",
+      "valeur": [
+       12.3,
+       16.3
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Citigo-e",
+      "valeur": [
+       12.3,
+       16.3
+      ]
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_e-Citigo",
+      "valeur": [
+       1139.0,
+       1229.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1088.0,
+       1088.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-elroq": {
+  "nom": "Škoda Elroq",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     170,
+     285
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Elroq",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Elroq",
+      "valeur": [
+       340.0,
+       340.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Elroq",
+      "valeur": [
+       95.0,
+       121.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       83.0,
+       116.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       204.0,
+       286.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     310,
+     545
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Elroq",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Elroq",
+      "valeur": [
+       310.0,
+       679.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     160,
+     180
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Elroq",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Elroq",
+      "valeur": [
+       160.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.4,
+     9.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Elroq",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1949
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Elroq",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Elroq",
+      "valeur": [
+       1949.0,
+       2343.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1849.0,
+       2031.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       19317,
+       19317
+      ]
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Électrique",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Électrique": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-epiq": {
+  "nom": "Škoda Epiq",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     116,
+     211
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Epiq",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       65.0,
+       66.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     267,
+     290
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Epiq",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     160
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Epiq",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     7.1,
+     20.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Epiq",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1618
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Epiq",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Epiq",
+      "valeur": [
+       1602.0,
+       1712.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1502.0,
+       1518.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       842,
+       842
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-fabiai": {
+  "nom": "Škoda Fabia I",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     50,
+     130
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     84,
+     310
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-fabiaii": {
+  "nom": "Škoda Fabia II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       55.0,
+       130.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       60.0,
+       180.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       95.0,
+       250.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       108.0,
+       250.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       151.0,
+       224.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       155.0,
+       224.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       7.3,
+       18.6
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       7.3,
+       16.5
+      ]
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1200,
+     1245
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       600.0,
+       600.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       490.0,
+       490.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       330.0,
+       330.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       300.0,
+       300.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_II",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-fabiaiii": {
+  "nom": "Škoda Fabia III",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     60,
+     125
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     95,
+     250
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     157,
+     203
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     8.8,
+     16.6
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_III",
+      "valeur": [
+       600.0,
+       600.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-fabiaiv": {
+  "nom": "Škoda Fabia IV",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     65,
+     190
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_IV",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     93,
+     290
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_IV",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     172,
+     228
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_IV",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     7.4,
+     15.9
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_IV",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Fabia_IV",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-fabiar5": {
+  "nom": "Škoda Fabia R5",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1230
+    ],
+    "source_carte": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%82%B3%E3%83%80%E3%83%BB%E3%83%95%E3%82%A1%E3%83%93%E3%82%A2R5",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Fabia_R5",
+      "valeur": [
+       1230.0,
+       1230.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Fabia_R5",
+      "valeur": [
+       260.0,
+       260.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Fabia_R5",
+      "valeur": [
+       240.0,
+       240.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-fabiarsrally2": {
+  "nom": "Škoda Fabia RS Rally2",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     293
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Fabia_RS_Rally2",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1230
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Fabia_RS_Rally2",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-fabias2000": {
+  "nom": "Škoda Fabia S2000",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_S2000",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Fabia_S2000",
+      "valeur": [
+       1200.0,
+       1200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-fabiawrc": {
+  "nom": "Škoda Fabia WRC",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_WRC",
+      "valeur": [
+       55.0,
+       130.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_WRC",
+      "valeur": [
+       95.0,
+       250.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_WRC",
+      "valeur": [
+       151.0,
+       224.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_WRC",
+      "valeur": [
+       7.3,
+       18.6
+      ]
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1230
+    ],
+    "source_carte": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%82%B3%E3%83%80%E3%83%BB%E3%83%95%E3%82%A1%E3%83%93%E3%82%A2WRC",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_WRC",
+      "valeur": [
+       600.0,
+       600.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_WRC",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_WRC",
+      "valeur": [
+       490.0,
+       490.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_WRC",
+      "valeur": [
+       330.0,
+       330.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_WRC",
+      "valeur": [
+       300.0,
+       300.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_WRC",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Fabia_WRC",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-favorit1936": {
+  "nom": "Škoda Favorit (1936)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Favorit_(1936%E2%80%931941)",
+      "valeur": [
+       39.0,
+       39.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Favorit_(1936%E2%80%931941)",
+      "valeur": [
+       95.0,
+       110.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Favorit_(1936%E2%80%931941)",
+      "valeur": [
+       173.0,
+       173.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Favorit_(1936)",
+      "valeur": [
+       54.0,
+       54.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-favorit1987": {
+  "nom": "Škoda Favorit (1987)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     54,
+     68
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Favorit",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Favorit",
+      "valeur": [
+       63.0,
+       63.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Favorit",
+      "valeur": [
+       54.0,
+       54.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Favorit",
+      "valeur": [
+       52.0,
+       68.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       51.0,
+       71.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     93,
+     100
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Favorit",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Favorit",
+      "valeur": [
+       80.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Favorit",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Favorit",
+      "valeur": [
+       137.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     13.0,
+     17.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Favorit",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     840
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Favorit",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Favorit",
+      "valeur": [
+       840.0,
+       875.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Favorit",
+      "valeur": [
+       840.0,
+       840.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       740.0,
+       940.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1063165,
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Favorit",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Favorit",
+      "valeur": [
+       50000.0,
+       50000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       51,
+       51
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.3,
+     1.3
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Favorit",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.29,
+       1.29
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-felicia1994": {
+  "nom": "Škoda Felicia (1994)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     54,
+     75
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Felicia",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       102.0,
+       102.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       54.0,
+       68.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       52.0,
+       75.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       54.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     94,
+     137
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Felicia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       80.0,
+       135.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     160
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Felicia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       140.0,
+       170.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     12.0,
+     17.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Felicia",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     920,
+     1060
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Felicia",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       920.0,
+       1060.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       935.0,
+       1050.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       897.0,
+       1010.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1420489,
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Felicia",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       30000.0,
+       30000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       1420489.0,
+       1420489.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       1416939.0,
+       1416939.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       76000.0,
+       76000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       19000.0,
+       19000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       1420441.0,
+       1420441.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       1420441.0,
+       1420441.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Felicia",
+      "valeur": [
+       1272348.0,
+       1272348.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       138,
+       138
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.3,
+     1.9
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Felicia",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.29,
+       1.6
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.6,
+       1.6
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-garde": {
+  "nom": "Škoda Garde",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     58
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Garde",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Garde",
+      "valeur": [
+       55.0,
+       58.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Garde",
+      "valeur": [
+       54.0,
+       54.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     150
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Garde",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Garde",
+      "valeur": [
+       855.0,
+       915.0
+      ]
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Garde",
+      "valeur": [
+       855.0,
+       915.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-joyster": {
+  "nom": "Škoda Joyster",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-kamiq": {
+  "nom": "Škoda Kamiq",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     90,
+     150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kamiq_(Europe)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Kamiq",
+      "valeur": [
+       90.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Kamiq",
+      "valeur": [
+       90.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Kamiq",
+      "valeur": [
+       90.0,
+       115.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Kamiq",
+      "valeur": [
+       90.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       99.0,
+       158.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       116.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     175,
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kamiq_(Europe)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Kamiq",
+      "valeur": [
+       145.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Kamiq",
+      "valeur": [
+       160.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     181,
+     212
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kamiq_(Europe)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Kamiq",
+      "valeur": [
+       176.0,
+       220.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.3,
+     11.1
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kamiq_(Europe)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Kamiq",
+      "valeur": [
+       8.0,
+       12.5
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1214,
+     1364
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kamiq_(Europe)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Kamiq",
+      "valeur": [
+       1214.0,
+       1364.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1114.0,
+       1202.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       14348,
+       14348
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.0,
+     1.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kamiq_(Europe)",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.0,
+       1.5
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.0,
+       1.5
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 ou 6 rapports ou double embrayage 7 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kamiq_(Europe)",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-kodiaq": {
+  "nom": "Škoda Kodiaq",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     85,
+     195
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Kodiaq",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Kodiaq",
+      "valeur": [
+       240.0,
+       240.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Kodiaq",
+      "valeur": [
+       125.0,
+       220.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Kodiaq",
+      "valeur": [
+       125.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       123.0,
+       191.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       150.0,
+       245.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     200,
+     500
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Kodiaq",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Kodiaq",
+      "valeur": [
+       200.0,
+       400.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     189,
+     220
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/%C5%A0koda_Kodiaq",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     7.5,
+     10.9
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/%C5%A0koda_Kodiaq",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1502,
+     1980
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/%C5%A0koda_Kodiaq",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Kodiaq",
+      "valeur": [
+       1452.0,
+       1798.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1402.0,
+       1654.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       21782,
+       21782
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.4,
+       1.98
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.4,
+       1.98
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 73,
+       "Diesel": 27
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 81,
+       "Automatique 6": 19
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-kodiaqii": {
+  "nom": "Škoda Kodiaq II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     150,
+     265
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+      "valeur": [
+       150.0,
+       272.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       150.0,
+       245.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       139.0,
+       158.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       150.0,
+       265.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     250,
+     400
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+      "valeur": [
+       250.0,
+       400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     205,
+     231
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+      "valeur": [
+       203.0,
+       231.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.3,
+     9.7
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+      "valeur": [
+       6.3,
+       9.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1664,
+     2087
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+      "valeur": [
+       1661.0,
+       2084.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1647.0,
+       1757.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1563.0,
+       1818.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+      "valeur": [
+       800000.0,
+       800000.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       5394,
+       5394
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.5,
+     2.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1.97,
+       1.98
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.5,
+       1.5
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.4,
+       1.98
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Diesel": 80,
+       "Essence": 20
+      },
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 56,
+       "Diesel": 36,
+       "Hybride": 8
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Automatique 6 rapports ou double embrayage 7 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Kodiaq_II",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-octaviai": {
+  "nom": "Škoda Octavia I",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     60,
+     180
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_I",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       75.0,
+       179.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       68.0,
+       173.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       116.0,
+       181.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     120,
+     310
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_I",
+      "valeur": [
+       155.0,
+       235.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_I",
+      "valeur": [
+       7.9,
+       19.2
+      ]
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1160,
+     1500
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/%C5%A0koda_Octavia_I",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1155.0,
+       1375.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_I",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       468,
+       468
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.59,
+       1.98
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.78,
+       1.98
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 62,
+       "Diesel": 38
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 94,
+       "Diesel": 6
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Manuelle 5": 62,
+       "Automatique 5": 38
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-octaviaiii": {
+  "nom": "Škoda Octavia III",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     86,
+     245
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_III",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       86.0,
+       220.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       100.0,
+       239.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       110.0,
+       245.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     160,
+     380
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     178,
+     250
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     6.6,
+     12.3
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1180,
+     1485
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/%C5%A0koda_Octavia_III",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1150.0,
+       1484.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1125.0,
+       1367.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       23075,
+       23075
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.0,
+       1.98
+      ],
+      "accord": "piste",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.4,
+       1.98
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Diesel": 50,
+       "Essence": 50
+      },
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 66,
+       "Diesel": 34
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Manuelle 6": 45,
+       "Automatique 7": 22,
+       "Manuelle 5": 17,
+       "Automatique 6": 17
+      },
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 6": 60,
+       "Automatique 7": 40
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-octaviaiv": {
+  "nom": "Škoda Octavia IV",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     110,
+     245
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+      "valeur": [
+       204.0,
+       204.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+      "valeur": [
+       115.0,
+       245.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+      "valeur": [
+       110.0,
+       265.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       67.0,
+       158.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       150.0,
+       245.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     200,
+     400
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+      "valeur": [
+       200.0,
+       400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     203,
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+      "valeur": [
+       180.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.7,
+     10.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+      "valeur": [
+       6.4,
+       10.8
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1328,
+     1436
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+      "valeur": [
+       1300.0,
+       1760.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+      "valeur": [
+       1301.0,
+       1695.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1203.0,
+       1556.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       16868,
+       16868
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.0,
+     2.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.0,
+       1.97
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.4,
+       1.98
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Hybride": 85,
+       "Essence": 15
+      },
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 6 ou 8 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_IV",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 8": 84,
+       "Automatique 6": 9,
+       "Manuelle 6": 7
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-octaviawrc": {
+  "nom": "Škoda Octavia WRC",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     300
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_WRC",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_WRC",
+      "valeur": [
+       60.0,
+       180.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     600
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_WRC",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_WRC",
+      "valeur": [
+       120.0,
+       310.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_WRC",
+      "valeur": [
+       155.0,
+       235.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_WRC",
+      "valeur": [
+       7.9,
+       19.2
+      ]
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1240
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Octavia_WRC",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%82%B3%E3%83%80%E3%83%BB%E3%82%AA%E3%82%AF%E3%82%BF%E3%83%B4%E3%82%A3%E3%82%A2WRC",
+      "valeur": [
+       1230.0,
+       1230.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Octavia_WRC",
+      "valeur": [
+       1230.0,
+       1230.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Octavia_WRC",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-peaq": {
+  "nom": "Škoda Peaq",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     218,
+     271
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Peaq",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       204.0,
+       299.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       204.0,
+       299.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       204.0,
+       299.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       87.0,
+       130.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     350,
+     545
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Peaq",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       350.0,
+       545.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       545.0,
+       545.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       350.0,
+       545.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       350.0,
+       545.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     160,
+     180
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Peaq",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       160.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     6.7,
+     8.4
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Peaq",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       6.7,
+       8.5
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       6.8,
+       7.1
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       6.7,
+       8.4
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     2125,
+     2529
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Peaq",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       2125.0,
+       2504.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       2334.0,
+       2334.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Peaq",
+      "valeur": [
+       2156.0,
+       2332.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       2025.0,
+       2282.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       578,
+       578
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-pickup": {
+  "nom": "Škoda Pickup",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-popular": {
+  "nom": "Škoda Popular",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     18,
+     32
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Popular",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Popular",
+      "valeur": [
+       18.0,
+       27.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Popular",
+      "valeur": [
+       26.0,
+       33.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     80,
+     110
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Popular",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Popular",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Popular",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     650,
+     920
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Popular",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       980.0,
+       980.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Popular",
+      "valeur": [
+       6600.0,
+       6600.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Popular",
+      "valeur": [
+       5500.0,
+       5500.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Popular",
+      "valeur": [
+       4200.0,
+       4200.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Popular",
+      "valeur": [
+       1500.0,
+       1500.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Popular",
+      "valeur": [
+       1019.0,
+       1019.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Popular",
+      "valeur": [
+       421.0,
+       421.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Popular",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-rapid": {
+  "nom": "Škoda Rapid",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%82%B3%E3%83%80%E3%83%BB%E3%83%A9%E3%83%94%E3%83%83%E3%83%89",
+      "valeur": [
+       2931.0,
+       2931.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%82%B3%E3%83%80%E3%83%BB%E3%83%A9%E3%83%94%E3%83%83%E3%83%89",
+      "valeur": [
+       1804.0,
+       1804.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%82%B3%E3%83%80%E3%83%BB%E3%83%A9%E3%83%94%E3%83%83%E3%83%89",
+      "valeur": [
+       1272.0,
+       1272.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-rapid1935": {
+  "nom": "Škoda Rapid (1935)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     100
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Rapid_(1935)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Rapid_(1935%E2%80%931947)",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     520,
+     1100
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Rapid_(1935)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Rapid_(1935)",
+      "valeur": [
+       579.0,
+       579.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Rapid_(1935)",
+      "valeur": [
+       21.0,
+       21.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-rapid1984": {
+  "nom": "Škoda Rapid (1984)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     58
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Rapid_(1984)",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Rapid_(1981)",
+      "valeur": [
+       55.0,
+       58.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     96,
+     97
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Rapid_(1984)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     143
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Rapid_(1984)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     16.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Rapid_(1984)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Rapid_(1981)",
+      "valeur": [
+       855.0,
+       915.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Rapid_(1984)",
+      "valeur": [
+       855.0,
+       915.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-rapid2012": {
+  "nom": "Škoda Rapid (2012)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     75,
+     125
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+      "valeur": [
+       111.0,
+       111.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+      "valeur": [
+       122.0,
+       122.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+      "valeur": [
+       75.0,
+       125.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     112,
+     250
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+      "valeur": [
+       112.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+      "valeur": [
+       112.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     175,
+     208
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+      "valeur": [
+       206.0,
+       206.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+      "valeur": [
+       175.0,
+       208.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.0,
+     13.9
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+      "valeur": [
+       9.0,
+       13.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+      "valeur": [
+       9.5,
+       9.5
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+      "valeur": [
+       8.9,
+       13.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1100,
+     1292
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Rapid_(2012)",
+      "valeur": [
+       1055.0,
+       1060.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Rapid",
+      "valeur": [
+       1100.0,
+       1292.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-roomster": {
+  "nom": "Škoda Roomster",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     64,
+     105
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Roomster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       64.0,
+       69.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       64.0,
+       105.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       75.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       64.0,
+       105.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       75.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       65.0,
+       109.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     112,
+     250
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Roomster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       112.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       180.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       112.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     155,
+     184
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Roomster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       155.0,
+       184.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       162.0,
+       184.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       155.0,
+       184.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     10.8,
+     16.9
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Roomster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       10.9,
+       16.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       10.9,
+       15.5
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       10.9,
+       16.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1221,
+     1330
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/%C5%A0koda_Roomster",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       1146.0,
+       1233.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       1155.0,
+       1255.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1146.0,
+       1247.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1100.0,
+       1232.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "valeur": [
+       371406.0,
+       371406.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       2744,
+       2744
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.2,
+     1.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Roomster",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       1.6
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.2,
+       1.9
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Essence": 52,
+       "Diesel": 48
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 82,
+       "Diesel": 18
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 rapports ou automatique 6 rapports ou double embrayage 7 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Roomster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Manuelle 5": 82,
+       "Automatique 7": 18
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 6": 86,
+       "Automatique 7": 14
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-scala": {
+  "nom": "Škoda Scala",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     95,
+     150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Scala",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Scala",
+      "valeur": [
+       150.0,
+       245.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Scala",
+      "valeur": [
+       90.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Scala",
+      "valeur": [
+       90.0,
+       190.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       97.0,
+       157.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       116.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     145,
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Scala",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Scala",
+      "valeur": [
+       145.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Scala",
+      "valeur": [
+       160.0,
+       290.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     200,
+     219
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Scala",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Scala",
+      "valeur": [
+       182.0,
+       224.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.2,
+     10.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Scala",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Scala",
+      "valeur": [
+       8.0,
+       12.4
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1192,
+     1339
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Scala",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1092.0,
+       1180.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Scala",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       7684,
+       7684
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.0,
+     1.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Scala",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.0,
+       1.5
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.0,
+       1.5
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 ou 6 rapports ou automatique 7 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Scala",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-sport": {
+  "nom": "Škoda Sport",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     110
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       110.0,
+       110.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Sport",
+      "valeur": [
+       126.0,
+       140.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1167
+    ],
+    "source_carte": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1167.0,
+       1167.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1.0,
+       1.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "boite": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "skoda-supersport": {
+  "nom": "Škoda Super Sport",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-superb1934": {
+  "nom": "Škoda Superb (1934)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     56,
+     97
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb_(1934%E2%80%931949)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     90,
+     135
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb_(1934%E2%80%931949)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Superb_(1934-1949)",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Superb_(1934-1949)",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_(1934)",
+      "valeur": [
+       162.0,
+       162.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-superbi": {
+  "nom": "Škoda Superb I",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     101,
+     193
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     172,
+     350
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     189,
+     237
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     10.4,
+     13.2
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-superbii": {
+  "nom": "Škoda Superb II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     115,
+     280
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Superb",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Superb_II",
+      "valeur": [
+       115.0,
+       280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Superb_II",
+      "valeur": [
+       218.0,
+       218.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_II",
+      "valeur": [
+       105.0,
+       260.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     200,
+     400
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Superb",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Superb_II",
+      "valeur": [
+       200.0,
+       400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_II",
+      "valeur": [
+       200.0,
+       350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     206,
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Superb",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Superb_II",
+      "valeur": [
+       206.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_II",
+      "valeur": [
+       192.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.8,
+     11.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Superb",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Superb_II",
+      "valeur": [
+       5.8,
+       11.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_II",
+      "valeur": [
+       27.0,
+       27.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "skoda-superbiii": {
+  "nom": "Škoda Superb III",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     116,
+     280
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     200,
+     400
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     200,
+     250
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     5.2,
+     11.1
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1375,
+     1752
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-superbiv": {
+  "nom": "Škoda Superb IV",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     150,
+     272
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_IV",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     250,
+     400
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_IV",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     220,
+     250
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_IV",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     5.6,
+     9.2
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_IV",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1559,
+     1950
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/%C5%A0koda_Superb_IV",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       51,
+       51
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.4,
+       1.4
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Hybride": 100
+      },
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 6": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-trekka": {
+  "nom": "Škoda Trekka",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     53,
+     62
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Trekka",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     87,
+     3000
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Trekka",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     105,
+     110
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Trekka",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     920,
+     940
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Trekka",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 2500,
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_Trekka",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Trekka",
+      "valeur": [
+       3000.0,
+       3000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.1,
+     1.2
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Trekka",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.22,
+       1.22
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-tudor2002": {
+  "nom": "Škoda Tudor (2002)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-vos": {
+  "nom": "Škoda VOS",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     120
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_VOS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_VOS",
+      "valeur": [
+       120.0,
+       120.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_VOS",
+      "valeur": [
+       120.0,
+       120.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     80
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_VOS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_VOS",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_VOS",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_VOS",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     3900
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_VOS",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 107,
+    "source_carte": "https://fr.wikipedia.org/wiki/%C5%A0koda_VOS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_VOS",
+      "valeur": [
+       107.0,
+       107.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_VOS",
+      "valeur": [
+       107.0,
+       107.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "skoda-vision7sconcept": {
+  "nom": "Škoda Vision 7S Concept",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "skoda-yeti": {
+  "nom": "Škoda Yéti",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     104,
+     170
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       110.0,
+       140.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       105.0,
+       170.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       110.0,
+       170.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       105.0,
+       170.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       105.0,
+       170.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       96.0,
+       165.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       105.0,
+       170.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     155,
+     350
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       175.0,
+       350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       175.0,
+       350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       175.0,
+       350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     172,
+     201
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       173.0,
+       201.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       190.0,
+       200.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       173.0,
+       201.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.4,
+     13.3
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       8.4,
+       12.2
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       8.4,
+       9.9
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       8.4,
+       12.2
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1345,
+     1535
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/%C5%A0koda_Yeti",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       1340.0,
+       1565.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       1525.0,
+       1540.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/%C5%A0koda_Yeti",
+      "valeur": [
+       1340.0,
+       1585.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1265.0,
+       1490.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1234.0,
+       1425.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       10345,
+       10345
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.2,
+     1.8
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       1.97
+      ],
+      "accord": "confirme",
+      "registre": true
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1.2,
+       1.97
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Diesel": 63,
+       "Essence": 37
+      },
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 57,
+       "Diesel": 43
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 ou 6 rapports ou double embrayage 6 rapports ou automatique 7 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/%C5%A0koda_Yeti",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Manuelle 6": 53,
+       "Manuelle 5": 19,
+       "Automatique 7": 17,
+       "Automatique 6": 10
+      },
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 71,
+       "Automatique 6": 29
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "skoda-uvmv1100gt": {
+  "nom": "Škoda ÚVMV 1100 GT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

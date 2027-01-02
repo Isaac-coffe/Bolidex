@@ -1,0 +1,556 @@
+{
+ "donkervoort-d8": {
+  "nom": "Donkervoort D8",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     140,
+     220
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Donkervoort_D8",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     170,
+     291
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Donkervoort_D8",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     200,
+     235
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Donkervoort_D8",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Donkervoort_D8",
+      "valeur": [
+       235.0,
+       235.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Donkervoort_D8",
+      "valeur": [
+       200.0,
+       235.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.5,
+     6.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Donkervoort_D8",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     695,
+     730
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Donkervoort_D8",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Donkervoort_D8",
+      "valeur": [
+       570.0,
+       690.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Donkervoort_D8",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "donkervoort-d8gt": {
+  "nom": "Donkervoort D8 GT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     180,
+     270
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Donkervoort_D8_GT",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 15,
+    "source_carte": "https://fr.wikipedia.org/wiki/Donkervoort_D8_GT",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Donkervoort_D8_GT",
+      "valeur": [
+       70.0,
+       70.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "donkervoort-d8gto": {
+  "nom": "Donkervoort D8 GTO",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     345,
+     442
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Donkervoort_D8_GTO",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     450,
+     570
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Donkervoort_D8_GTO",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     255,
+     286
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Donkervoort_D8_GTO",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     2.6,
+     3.3
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Donkervoort_D8_GTO",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     678,
+     740
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Donkervoort_D8_GTO",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Donkervoort_D8_GTO",
+      "valeur": [
+       70.0,
+       70.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Donkervoort_D8_GTO",
+      "valeur": [
+       40.0,
+       40.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Donkervoort_D8_GTO",
+      "valeur": [
+       14.0,
+       14.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "donkervoort-f22": {
+  "nom": "Donkervoort F22",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     500
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Donkervoort_F22",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     640
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Donkervoort_F22",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       640.0,
+       640.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     290
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Donkervoort_F22",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       290.0,
+       290.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Donkervoort_F22",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       2.5,
+       2.5
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     750
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Donkervoort_F22",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       750.0,
+       750.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       750.0,
+       750.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 100,
+    "source_carte": "https://en.wikipedia.org/wiki/Donkervoort_F22",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Donkervoort_F22",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "donkervoort-p24rs": {
+  "nom": "Donkervoort P24 RS",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     600
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Donkervoort_P24_RS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Donkervoort_P24_RS",
+      "valeur": [
+       600.0,
+       600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     800
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Donkervoort_P24_RS",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     300
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Donkervoort_P24_RS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Donkervoort_P24_RS",
+      "valeur": [
+       300.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Donkervoort_P24_RS",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     780
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Donkervoort_P24_RS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Donkervoort_P24_RS",
+      "valeur": [
+       780.0,
+       780.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 150,
+    "source_carte": "https://en.wikipedia.org/wiki/Donkervoort_P24_RS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Donkervoort_P24_RS",
+      "valeur": [
+       150.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Donkervoort_P24_RS",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ }
+}

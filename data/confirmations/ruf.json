@@ -1,0 +1,1614 @@
+{
+ "ruf-btr": {
+  "nom": "Ruf BTR",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     374
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_BTR",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_BTR",
+      "valeur": [
+       374.0,
+       420.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     480
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_BTR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     305
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_BTR",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_BTR",
+      "valeur": [
+       300.0,
+       320.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_BTR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1159,
+     1356
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_BTR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 30,
+    "source_carte": "https://en.wikipedia.org/wiki/Ruf_BTR",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_BTR",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ruf-btr2": {
+  "nom": "Ruf BTR2",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     414
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_BTR2",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     317
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_BTR2",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_BTR2",
+      "valeur": [
+       307.0,
+       308.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_BTR2",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 18,
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_BTR2",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ruf-ctr": {
+  "nom": "Ruf CTR",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     469
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Ruf_CTR",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR",
+      "valeur": [
+       469.0,
+       710.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_CTR",
+      "valeur": [
+       469.0,
+       469.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     343
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR",
+      "valeur": [
+       338.0,
+       360.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.1,
+     11.7
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1150
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Ruf_CTR",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_CTR",
+      "valeur": [
+       1170.0,
+       1170.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 29,
+    "source_carte": "https://en.wikipedia.org/wiki/Ruf_CTR",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_CTR",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ruf-ctranniversary": {
+  "nom": "Ruf CTR Anniversary",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     700
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+      "valeur": [
+       710.0,
+       710.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+      "valeur": [
+       710.0,
+       710.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     880
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+      "valeur": [
+       880.0,
+       880.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     360
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+      "valeur": [
+       360.0,
+       360.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+      "valeur": [
+       360.0,
+       360.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+      "valeur": [
+       1250.0,
+       1250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+      "valeur": [
+       1250.0,
+       1250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 50,
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/Ruf%E3%83%BBCTR_%E3%82%A2%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AA%E3%83%BC",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Ruf_CTR_Anniversary",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "ruf-ctr2": {
+  "nom": "Ruf CTR2",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     520,
+     580
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR2",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR2",
+      "valeur": [
+       588.0,
+       588.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     685,
+     780
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR2",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     340
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR2",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     3.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR2",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1379
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR2",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR2",
+      "valeur": [
+       1358.0,
+       1358.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 31,
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR2",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ruf-ctr3": {
+  "nom": "Ruf CTR3",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     777
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR3",
+      "valeur": [
+       701.0,
+       701.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_CTR3",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     960
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR3",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     375
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_CTR3",
+      "valeur": [
+       375.0,
+       380.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.2
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Ruf_CTR3",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1377
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Ruf_CTR3",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_CTR3",
+      "valeur": [
+       1400.0,
+       1400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 30,
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_CTR3",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "ruf-dakara": {
+  "nom": "Ruf Dakara",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     599
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Ruf_Dakara",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_Dakara",
+      "valeur": [
+       558.0,
+       600.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_Dakara",
+      "valeur": [
+       600.0,
+       600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_Dakara",
+      "valeur": [
+       600.0,
+       600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     890
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_Dakara",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     300
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_Dakara",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_Dakara",
+      "valeur": [
+       300.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_Dakara",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ruf-erufmodela": {
+  "nom": "Ruf ERuf Model A",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     204
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/ERuf_Model_A",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/ERuf_Model_A",
+      "valeur": [
+       204.0,
+       204.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     650
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/ERuf_Model_A",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     225
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/ERuf_Model_A",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/ERuf_Model_A",
+      "valeur": [
+       225.0,
+       225.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     7.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/ERuf_Model_A",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1910
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/ERuf_Model_A",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/ERuf_Model_A",
+      "valeur": [
+       1910.0,
+       1910.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ruf-rkompressor": {
+  "nom": "Ruf R Kompressor",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     415,
+     430
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_R_Kompressor",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_R_Kompressor",
+      "valeur": [
+       415.0,
+       435.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_R_Kompressor",
+      "valeur": [
+       430.0,
+       430.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ruf-rct": {
+  "nom": "Ruf RCT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     370
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_RCT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_RCT",
+      "valeur": [
+       375.0,
+       375.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     535
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_RCT",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     370
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_RCT",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     4.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_RCT",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1400
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Ruf_RCT",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ruf-rgt": {
+  "nom": "Ruf RGT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_RGT",
+      "valeur": [
+       451.0,
+       451.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_RGT",
+      "valeur": [
+       306.0,
+       318.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ruf-rkcoupe": {
+  "nom": "Ruf RK Coupe",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_RK",
+      "valeur": [
+       355.0,
+       441.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_RK",
+      "valeur": [
+       280.0,
+       314.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1365
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Ruf_RK",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Ruf_RK",
+      "valeur": [
+       1400.0,
+       1400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ruf-rtr": {
+  "nom": "Ruf RTR",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     802
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_RTR",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_RTR",
+      "valeur": [
+       645.0,
+       802.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     990
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_RTR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     350
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_RTR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ruf-rturbo": {
+  "nom": "Ruf RTurbo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_RTurbo",
+      "valeur": [
+       527.0,
+       558.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_RTurbo",
+      "valeur": [
+       351.0,
+       351.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ruf-rt12s": {
+  "nom": "Ruf Rt 12 S",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     650,
+     730
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_Rt_12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_Rt_12",
+      "valeur": [
+       685.0,
+       730.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_Rt_12_S",
+      "valeur": [
+       650.0,
+       730.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_Rt_12_S",
+      "valeur": [
+       650.0,
+       650.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     356,
+     373
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_Rt_12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_Rt_12",
+      "valeur": [
+       349.0,
+       360.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_Rt_12_S",
+      "valeur": [
+       356.0,
+       373.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_Rt_12_S",
+      "valeur": [
+       356.0,
+       356.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.3
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Ruf_Rt_12",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1500
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Ruf_Rt_12",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_Rt_12",
+      "valeur": [
+       13.0,
+       13.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "ruf-scr": {
+  "nom": "Ruf SCR",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     214
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_SCR",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_SCR",
+      "valeur": [
+       215.0,
+       215.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_SCR",
+      "valeur": [
+       180.0,
+       525.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     280
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_SCR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     255
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_SCR",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_SCR",
+      "valeur": [
+       320.0,
+       322.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.7
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_SCR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1110
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_SCR",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_SCR",
+      "valeur": [
+       1110.0,
+       1110.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Ruf_SCR",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "ruf-scr2018": {
+  "nom": "Ruf SCR 2018",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     510
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Ruf_SCR_(2018)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_SCR_(2018)",
+      "valeur": [
+       510.0,
+       510.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_SCR_2018",
+      "valeur": [
+       503.0,
+       503.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_SCR_2018",
+      "valeur": [
+       503.0,
+       503.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     470
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_SCR_2018",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Ruf_SCR_2018",
+      "valeur": [
+       470.0,
+       470.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     320
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_SCR_2018",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Ruf_SCR_2018",
+      "valeur": [
+       320.0,
+       320.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.4
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Ruf_SCR_2018",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1250
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Ruf_SCR_(2018)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_SCR_2018",
+      "valeur": [
+       1240.0,
+       1240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Ruf_SCR_2018",
+      "valeur": [
+       1240.0,
+       1240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Ruf_SCR_2018",
+      "valeur": [
+       1325.0,
+       1325.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ruf-turboflorio": {
+  "nom": "Ruf Turbo Florio",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_Turbo_Florio",
+      "valeur": [
+       644.0,
+       644.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ruf-turbor": {
+  "nom": "Ruf Turbo R",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     490,
+     620
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_Turbo_R",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     650,
+     750
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_Turbo_R",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     330
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_Turbo_R",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Ruf_Turbo_R",
+      "valeur": [
+       329.0,
+       341.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_Turbo_R",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1340
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Ruf_Turbo_R",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

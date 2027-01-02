@@ -1,0 +1,3326 @@
+{
+ "belgee-x70": {
+  "nom": "BelGee X70",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     150,
+     177
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Belgee_X70",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     255
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Belgee_X70",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     180,
+     200
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Belgee_X70",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     9.9,
+     12.3
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Belgee_X70",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "bulgaralpine-a110": {
+  "nom": "Bulgaralpine A110",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "sin-r1": {
+  "nom": "SIN R1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     450,
+     650
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/SIN_R1",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     585,
+     820
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/SIN_R1",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Sin_R1",
+      "valeur": [
+       235.0,
+       235.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     300,
+     350
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Sin_R1",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/SIN_R1",
+      "valeur": [
+       300.0,
+       300.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.5,
+     3.9
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Sin_R1",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1250
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/SIN_R1",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/SIN_R1",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "doking-xd": {
+  "nom": "DOK-ING XD",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1200,
+     1300
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/DOK-ING_Loox",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DOK-ING_Loox",
+      "valeur": [
+       1000.0,
+       1000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DOK-ING_Loox",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "rimac-conceptone": {
+  "nom": "Rimac Concept One",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     1224
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rimac_Concept_One",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     1600
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rimac_Concept_One",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     355
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rimac_Concept_One",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rimac_Concept_One",
+      "valeur": [
+       339.0,
+       365.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.6
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Rimac_Concept_One",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rimac_Concept_One",
+      "valeur": [
+       2.5,
+       2.5
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1900
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rimac_Concept_One",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 8,
+    "source_carte": "https://fr.wikipedia.org/wiki/Rimac_Concept_One",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rimac_Concept_One",
+      "valeur": [
+       88.0,
+       88.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%9E%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%97%E3%83%88%E3%83%BB%E3%83%AF%E3%83%B3",
+      "valeur": [
+       2.0,
+       2.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rimac_Concept_One",
+      "valeur": [
+       8.0,
+       8.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rimac_Concept_One",
+      "valeur": [
+       88.0,
+       88.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "rimac-nevera": {
+  "nom": "Rimac Nevera",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     1914
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rimac_Nevera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       1914.0,
+       1914.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       1914.0,
+       1914.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     2360
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rimac_Nevera",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     412
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rimac_Nevera",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       432.0,
+       432.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       412.0,
+       412.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       415.0,
+       415.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     1.9
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Rimac_Nevera",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       1.9,
+       9.2
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     2150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Rimac_Nevera",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       2300.0,
+       2300.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       4.0,
+       4.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       71.0,
+       71.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       40.0,
+       40.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       9.0,
+       9.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       150.0,
+       150.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       190.0,
+       190.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       150.0,
+       150.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Rimac_Nevera",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "kewet-kewet": {
+  "nom": "Kewet Kewet",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Kewet",
+      "valeur": [
+       80.0,
+       130.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Kewet",
+      "valeur": [
+       1500.0,
+       1500.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "zenvo-aurora": {
+  "nom": "Zenvo Aurora",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     600,
+     1250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Zenvo_Aurora",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Zenvo_Aurora",
+      "valeur": [
+       600.0,
+       1250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%B3%E3%83%B4%E3%82%A9%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9",
+      "valeur": [
+       1470.0,
+       1876.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     1700
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Zenvo_Aurora",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     365,
+     450
+    ],
+    "source_carte": "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%B3%E3%83%B4%E3%82%A9%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Zenvo_Aurora",
+      "valeur": [
+       360.0,
+       420.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.3
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Zenvo_Aurora",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1360,
+     1548
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Zenvo_Aurora",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%B3%E3%83%B4%E3%82%A9%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9",
+      "valeur": [
+       1300.0,
+       1450.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 100,
+    "source_carte": "https://fr.wikipedia.org/wiki/Zenvo_Aurora",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Zenvo_Aurora",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Zenvo_Aurora",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Zenvo_Aurora",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Zenvo_Aurora",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%B3%E3%83%B4%E3%82%A9%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "zenvo-st1": {
+  "nom": "Zenvo ST1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     1104
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Zenvo_ST1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Zenvo_ST1",
+      "valeur": [
+       1104.0,
+       1104.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Zenvo_ST1",
+      "valeur": [
+       1104.0,
+       1104.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     1430
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Zenvo_ST1",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     375
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Zenvo_ST1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Zenvo_ST1",
+      "valeur": [
+       375.0,
+       375.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Zenvo_ST1",
+      "valeur": [
+       375.0,
+       375.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Zenvo_ST1",
+      "valeur": [
+       375.0,
+       375.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Zenvo_ST1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Zenvo_ST1",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1688
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Zenvo_ST1",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Zenvo_ST1",
+      "valeur": [
+       1590.0,
+       1590.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 15,
+    "source_carte": "https://en.wikipedia.org/wiki/Zenvo_ST1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Zenvo_ST1",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Zenvo_ST1",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Zenvo_ST1",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "zenvo-ts1gt": {
+  "nom": "Zenvo TS1 GT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     1119
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Zenvo_TS1",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Zenvo_TS1_GT",
+      "valeur": [
+       1119.0,
+       1379.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     1139
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Zenvo_TS1",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     375
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Zenvo_TS1",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Zenvo_TS1_GT",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.8
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Zenvo_TS1_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Zenvo_TS1",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1580
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Zenvo_TS1_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Zenvo_TS1",
+      "valeur": [
+       1580.0,
+       1580.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Zenvo_TS1_GT",
+      "valeur": [
+       15.0,
+       15.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Zenvo_TS1_GT",
+      "valeur": [
+       5.0,
+       5.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Zenvo_TS1",
+      "valeur": [
+       15.0,
+       15.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "zenvo-tsr": {
+  "nom": "Zenvo TSR",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     1119
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Zenvo_TSR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     1139
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Zenvo_TSR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     325
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Zenvo_TSR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     3.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Zenvo_TSR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1580
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Zenvo_TSR",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "estonia-estonia": {
+  "nom": "Estonia Estonia",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     168
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Estonia_Race_Cars",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     548
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Estonia_Race_Cars",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://en.wikipedia.org/wiki/Estonia_Race_Cars",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Estonia_Race_Cars",
+      "valeur": [
+       1300.0,
+       1300.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Estonia_Race_Cars",
+      "valeur": [
+       295.0,
+       295.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "alta-a200": {
+  "nom": "Alta A200",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "neorion-chicago": {
+  "nom": "Neorion Chicago",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "delorean-dmc12": {
+  "nom": "DeLorean DMC-12",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DeLorean_DMC-12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DeLorean_DMC-12",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       132.0,
+       132.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       132.0,
+       132.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DeLorean_DMC-12",
+      "valeur": [
+       132.0,
+       132.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     216
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DeLorean_DMC-12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       220.0,
+       220.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     192
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DeLorean_DMC-12",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       177.0,
+       209.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.5,
+     10.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DeLorean_DMC-12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       9.5,
+       10.5
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DeLorean_DMC-12",
+      "valeur": [
+       11.0,
+       11.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1233
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DeLorean_DMC-12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       1233.0,
+       1233.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       1288.0,
+       1288.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DeLorean_DMC-12",
+      "valeur": [
+       1268.0,
+       1268.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DeLorean_DMC-12",
+      "valeur": [
+       8583.0,
+       8583.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DeLorean_DMC-12",
+      "valeur": [
+       6500.0,
+       6500.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DeLorean_DMC-12",
+      "valeur": [
+       300.0,
+       300.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       9000.0,
+       9000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       720.0,
+       720.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       350.0,
+       350.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       1000.0,
+       1000.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       325.0,
+       325.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/DMC_DeLorean",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "shamrock-shamrock": {
+  "nom": "Shamrock Shamrock",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "raf-raf977": {
+  "nom": "RAF RAF-977",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1675
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/RAF-977",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 50000,
+    "source_carte": "https://it.wikipedia.org/wiki/RAF-977",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/RAF-977",
+      "valeur": [
+       3000.0,
+       3000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/RAF-977",
+      "valeur": [
+       6500.0,
+       6500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/RAF-977",
+      "valeur": [
+       3000.0,
+       3000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "raf-m2stils": {
+  "nom": "RAF M2 'Stils'",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "raf-raf10": {
+  "nom": "RAF RAF-10",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "raf-raf2203": {
+  "nom": "RAF RAF-2203",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/RAF-2203",
+      "valeur": [
+       86.0,
+       86.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1670
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/RAF-2203",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 199000,
+    "source_carte": "https://fr.wikipedia.org/wiki/RAF-2203",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/RAF-2203",
+      "valeur": [
+       199000.0,
+       199000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/RAF-2203",
+      "valeur": [
+       256035.0,
+       256035.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "buddy-buddy": {
+  "nom": "Buddy Buddy",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     80
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Buddy_(electric_car)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Buddy_(electric_car)",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Buddy_(quadricycle)",
+      "valeur": [
+       80.0,
+       80.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Buddy_(electric_car)",
+      "valeur": [
+       1500.0,
+       1500.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Buddy_(electric_car)",
+      "valeur": [
+       1087.0,
+       1087.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Buddy_(electric_car)",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Buddy_(electric_car)",
+      "valeur": [
+       6.0,
+       6.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Buddy_(quadricycle)",
+      "valeur": [
+       1500.0,
+       1500.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Buddy_(quadricycle)",
+      "valeur": [
+       1000.0,
+       1000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "think-city": {
+  "nom": "Think City",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     46
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       46.0,
+       46.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     110
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Think_City",
+      "valeur": [
+       110.0,
+       110.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       110.0,
+       110.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       80.0,
+       105.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1038
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       1038.0,
+       1038.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2336,
+    "source_carte": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Think_City",
+      "valeur": [
+       2500.0,
+       2500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Think_City",
+      "valeur": [
+       1120.0,
+       1120.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Think_City",
+      "valeur": [
+       1005.0,
+       1005.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Think_City",
+      "valeur": [
+       370.0,
+       370.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Think_City",
+      "valeur": [
+       133.0,
+       133.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Think_City",
+      "valeur": [
+       110.0,
+       110.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Think_City",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Think_City",
+      "valeur": [
+       11.0,
+       11.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       2300.0,
+       2300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       2178.0,
+       2178.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       1876.0,
+       1876.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       1045.0,
+       1045.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       679.0,
+       679.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       460.0,
+       460.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       148.0,
+       148.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       2500.0,
+       2500.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Th%21nk_City",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Think_City",
+      "valeur": [
+       1005.0,
+       1005.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Think_City",
+      "valeur": [
+       440.0,
+       440.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "troll-troll": {
+  "nom": "Troll Troll",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     26
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Troll_(automobile)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Troll_(automobile)",
+      "valeur": [
+       26.0,
+       26.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Troll_(automobile)",
+      "valeur": [
+       130.0,
+       130.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "alba-ar3": {
+  "nom": "Alba AR3",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Alba_AR3",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     771
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Alba_AR3",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "portaro-portaro4x4": {
+  "nom": "Portaro Portaro 4x4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "umm-alterii": {
+  "nom": "UMM Alter II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/UMM_Alter_II",
+      "valeur": [
+       76.0,
+       76.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "aro-m461": {
+  "nom": "ARO M461",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     71
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/ARO_M461",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     160
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/ARO_M461",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/ARO_M461",
+      "valeur": [
+       80.0,
+       100.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/ARO_M461",
+      "valeur": [
+       914.0,
+       914.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "aro-10": {
+  "nom": "ARO 10",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     54,
+     105
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/ARO_10",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/ARO_10",
+      "valeur": [
+       54.0,
+       105.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/ARO_10",
+      "valeur": [
+       62.0,
+       62.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     89,
+     175
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/ARO_10",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1180
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/ARO_10",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/ARO_10",
+      "valeur": [
+       2500.0,
+       2500.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "aro-24series": {
+  "nom": "ARO 24 Series",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     67,
+     207
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/ARO_24_Series",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     138,
+     320
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/ARO_24_Series",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1650,
+     2000
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/ARO_24_Series",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/ARO_24_Series",
+      "valeur": [
+       8.0,
+       8.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/ARO_24_Series",
+      "valeur": [
+       4.0,
+       4.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "oltcit-club": {
+  "nom": "Oltcit Club",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     58,
+     62
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Oltcit_Special",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     81,
+     98
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Oltcit_Special",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     150,
+     157
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Oltcit_Special",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Oltcit_Special",
+      "valeur": [
+       121.0,
+       157.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     13.1,
+     15.4
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Oltcit_Special",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     860,
+     875
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Oltcit_Special",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Oltcit-Citro%C3%ABn_Axel",
+      "valeur": [
+       870.0,
+       870.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 217000,
+    "source_carte": "https://fr.wikipedia.org/wiki/Oltcit_Special",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Oltcit_Special",
+      "valeur": [
+       130000.0,
+       130000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Oltcit_Special",
+      "valeur": [
+       60184.0,
+       60184.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "rocar-tvautomobil": {
+  "nom": "Rocar TV (Automobil)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     71,
+     80
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/TV_(Kleintransporter)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     157,
+     186
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/TV_(Kleintransporter)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     100,
+     110
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/TV_(Kleintransporter)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1775,
+     1900
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/TV_(Kleintransporter)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/TV_(Kleintransporter)",
+      "valeur": [
+       27300.0,
+       27300.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "baz-2215delfin": {
+  "nom": "BAZ 2215 Delfin",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/BAZ-2215",
+      "valeur": [
+       2215.0,
+       2215.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "baz-baz6909": {
+  "nom": "BAZ BAZ-6909",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "k1-attack": {
+  "nom": "K-1 Attack",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/K-1_Attack",
+      "valeur": [
+       242.0,
+       242.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     200,
+     330
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/K-1_Attack",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     250,
+     260
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/K-1_Attack",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/K-1_Attack",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/K-1_Attack",
+      "valeur": [
+       260.0,
+       260.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     992
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/K-1_Attack",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/K-1_Attack",
+      "valeur": [
+       992.0,
+       992.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/K-1_Attack",
+      "valeur": [
+       848.0,
+       992.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "josse-indigo3000": {
+  "nom": "Jösse Indigo 3000",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Indigo_3000",
+      "valeur": [
+       249.0,
+       250.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1000
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Indigo_3000",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "kalmar-tjorven": {
+  "nom": "Kalmar Tjorven",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "jawa-700": {
+  "nom": "Jawa 700",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     460,
+     1160
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Jawa_700",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Jawa_700",
+      "valeur": [
+       1002.0,
+       1002.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "laurinklemen-a": {
+  "nom": "Laurin & Klement A",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Laurin_%26_Klement_A",
+      "valeur": [
+       44.0,
+       44.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mtx-tatrav8": {
+  "nom": "MTX Tatra V8",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MTX_Tatra_V8",
+      "valeur": [
+       265.0,
+       265.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/MTX_Tatra_V8",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "praga-bohema": {
+  "nom": "Praga Bohema",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     710
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Praga_Bohema",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       700.0,
+       700.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       710.0,
+       710.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       710.0,
+       710.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     725
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Praga_Bohema",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       725.0,
+       725.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       725.0,
+       725.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     305
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Praga_Bohema",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       300.0,
+       300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       317.0,
+       317.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.3
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Praga_Bohema",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       2.3,
+       2.3
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     982
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Praga_Bohema",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       982.0,
+       982.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       982.0,
+       982.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       982.0,
+       982.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 89,
+    "source_carte": "https://en.wikipedia.org/wiki/Praga_Bohema",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       89.0,
+       89.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       10.0,
+       10.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       89.0,
+       89.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       89.0,
+       89.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       89.0,
+       89.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Praga_Bohema",
+      "valeur": [
+       89.0,
+       89.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ }
+}

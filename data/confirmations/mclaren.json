@@ -1,0 +1,6863 @@
+{
+ "mclaren-720s": {
+  "nom": "McLaren 720S",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     720
+    ],
+    "source_carte": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       720.0,
+       720.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       720.0,
+       788.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       720.0,
+       720.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       720.0,
+       720.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       720.0,
+       720.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       720.0,
+       720.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       720.0,
+       720.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       721.0,
+       721.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     770
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_720S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       770.0,
+       770.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     325,
+     341
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_720S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       330.0,
+       341.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       325.0,
+       341.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       341.0,
+       341.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.7
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_720S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       2.9,
+       2.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       2.9,
+       2.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       2.9,
+       2.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       1419.0,
+       1468.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       1283.0,
+       1332.0
+      ]
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       1283.0,
+       1283.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       1283.0,
+       1332.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       765.0,
+       765.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       765.0,
+       765.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_720S",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       41,
+       41
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     4.0,
+     4.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_720S",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.99,
+       3.99
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 7 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_720S",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-540c": {
+  "nom": "McLaren 540C",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     570
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_570S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_540C",
+      "valeur": [
+       570.0,
+       570.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_540C",
+      "valeur": [
+       540.0,
+       540.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       540.0,
+       540.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_540C",
+      "valeur": [
+       600.0,
+       600.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_540C",
+      "valeur": [
+       540.0,
+       540.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_540C",
+      "valeur": [
+       328.0,
+       328.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_540C",
+      "valeur": [
+       320.0,
+       320.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_570S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_540C",
+      "valeur": [
+       3.2,
+       3.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_540C",
+      "valeur": [
+       3.5,
+       3.5
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_540C",
+      "valeur": [
+       1313.0,
+       1498.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_540C",
+      "valeur": [
+       1446.0,
+       1446.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_540C",
+      "valeur": [
+       350.0,
+       350.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_540C",
+      "valeur": [
+       3.0,
+       3.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       6,
+       6
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_570S",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.8,
+       3.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 7 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_570S",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-570s": {
+  "nom": "McLaren 570S",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     570
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_570S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       570.0,
+       620.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       570.0,
+       570.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       570.0,
+       570.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       570.0,
+       570.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       570.0,
+       570.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       600.0,
+       600.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       600.0,
+       600.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       315.0,
+       328.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       328.0,
+       328.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       328.0,
+       328.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.2
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_570S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       3.2,
+       3.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       3.2,
+       3.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       1313.0,
+       1498.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       1440.0,
+       1498.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       350.0,
+       350.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       225.0,
+       225.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       350.0,
+       350.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_570S",
+      "valeur": [
+       3.0,
+       3.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       26,
+       26
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     3.8,
+     3.8
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_570S",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       0.0,
+       3.8
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 7 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_570S",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-600lt": {
+  "nom": "McLaren 600LT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     600
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_600LT",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_600LT",
+      "valeur": [
+       620.0,
+       620.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       600.0,
+       600.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     620
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_600LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_600LT",
+      "valeur": [
+       620.0,
+       620.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     328
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_600LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_600LT",
+      "valeur": [
+       315.0,
+       323.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_600LT",
+      "valeur": [
+       324.0,
+       328.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_600LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_600LT",
+      "valeur": [
+       2.9,
+       2.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1356
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_600LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_600LT",
+      "valeur": [
+       1247.0,
+       1247.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_600LT",
+      "valeur": [
+       1356.0,
+       1356.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_600LT",
+      "valeur": [
+       1356.0,
+       1404.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_600LT",
+      "valeur": [
+       12.0,
+       12.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       11,
+       11
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_600LT",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.79,
+       3.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 7 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_600LT",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-650s": {
+  "nom": "McLaren 650 S",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     650
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_650S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_650S",
+      "valeur": [
+       500.0,
+       688.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_650_S",
+      "valeur": [
+       650.0,
+       650.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_650_S",
+      "valeur": [
+       625.0,
+       650.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_650S",
+      "valeur": [
+       650.0,
+       650.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       650.0,
+       650.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     678
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_650_S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_650S",
+      "valeur": [
+       678.0,
+       678.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     333
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_650_S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_650S",
+      "valeur": [
+       200.0,
+       330.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_650_S",
+      "valeur": [
+       330.0,
+       333.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_650S",
+      "valeur": [
+       329.0,
+       333.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_650S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_650_S",
+      "valeur": [
+       2.9,
+       2.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_650S",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1330
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_650_S",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_650S",
+      "valeur": [
+       1428.0,
+       1468.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_650S",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_650S",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_650_S",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_650_S",
+      "valeur": [
+       25.0,
+       25.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       15,
+       15
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     3.799,
+     3.799
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_650S",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.79,
+       4.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 7 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_650S",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-650sgt3": {
+  "nom": "McLaren 650S GT3",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-720sgt3": {
+  "nom": "McLaren 720S GT3",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S_GT3",
+      "valeur": [
+       720.0,
+       720.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S_GT3",
+      "valeur": [
+       720.0,
+       788.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S_GT3",
+      "valeur": [
+       330.0,
+       341.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S_GT3",
+      "valeur": [
+       1419.0,
+       1468.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_720S_GT3",
+      "valeur": [
+       765.0,
+       765.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-750s": {
+  "nom": "McLaren 750S",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       720.0,
+       720.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       720.0,
+       788.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       750.0,
+       750.0
+      ]
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       750.0,
+       750.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       750.0,
+       750.0
+      ]
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       751.0,
+       751.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     800
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_750S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     332
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_750S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       330.0,
+       341.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       332.0,
+       332.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_750S",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       2.8,
+       2.8
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       2.8,
+       2.8
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       1419.0,
+       1468.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       1277.0,
+       1277.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       1389.0,
+       1438.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       765.0,
+       765.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       61.0,
+       61.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_750S",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       13,
+       13
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     4.0,
+     4.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_720S",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.99,
+       3.99
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 7 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_720S",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-765lt": {
+  "nom": "McLaren 765LT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     765
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_765LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       765.0,
+       765.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       765.0,
+       765.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       765.0,
+       765.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     800
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_765LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     330
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_765LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       330.0,
+       330.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       330.0,
+       330.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       330.0,
+       330.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.8,
+     7.2
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_765LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       2.8,
+       7.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       2.7,
+       2.7
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       2.8,
+       2.8
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1229,
+     1278
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_765LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       1339.0,
+       1339.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       1339.0,
+       1339.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       1229.0,
+       1278.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       765.0,
+       765.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       765.0,
+       765.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       765.0,
+       765.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_765LT",
+      "valeur": [
+       765.0,
+       765.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       11,
+       11
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     4.0,
+     4.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_765LT",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.99,
+       3.99
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Robotisée 7 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_765LT",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-artura": {
+  "nom": "McLaren Artura",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     680,
+     700
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Artura",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_Artura",
+      "valeur": [
+       585.0,
+       680.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Artura",
+      "valeur": [
+       585.0,
+       605.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       585.0,
+       585.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     720
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Artura",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Artura",
+      "valeur": [
+       225.0,
+       225.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     330
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Artura",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_Artura",
+      "valeur": [
+       330.0,
+       330.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Artura",
+      "valeur": [
+       330.0,
+       330.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_Artura",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Artura",
+      "valeur": [
+       3.0,
+       8.3
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Artura",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Artura",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1498,
+     1560
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Artura",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Artura",
+      "valeur": [
+       1395.0,
+       1457.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Artura",
+      "valeur": [
+       1498.0,
+       1498.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_Artura",
+      "valeur": [
+       1395.0,
+       1498.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Artura",
+      "valeur": [
+       1395.0,
+       1457.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       11,
+       11
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     2.993,
+     2.993
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Artura",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       2.99,
+       2.99
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Hybride": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 8 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Artura",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 8": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-elva": {
+  "nom": "McLaren Elva",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     815
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Elva",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       815.0,
+       815.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       815.0,
+       815.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       815.0,
+       815.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       815.0,
+       815.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     800
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Elva",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     327
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Elva",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       327.0,
+       327.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.7
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Elva",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       2.8,
+       2.8
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1269
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Elva",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       1269.0,
+       1269.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 149,
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Elva",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       399.0,
+       399.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       249.0,
+       249.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       149.0,
+       149.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       399.0,
+       399.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       249.0,
+       249.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       149.0,
+       149.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       399.0,
+       399.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       249.0,
+       249.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       149.0,
+       149.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%A9%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%BB%E3%82%A8%E3%83%AB%E3%83%90",
+      "valeur": [
+       149.0,
+       149.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Elva",
+      "valeur": [
+       149.0,
+       149.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-f1": {
+  "nom": "McLaren F1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       627.0,
+       627.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       557.0,
+       680.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       607.0,
+       627.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     391
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_F1",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       356.0,
+       386.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       362.0,
+       391.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       3.2,
+       3.2
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       3.4,
+       3.4
+      ]
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       1140.0,
+       1260.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       1140.0,
+       1140.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       106.0,
+       106.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%A9%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%BBF1",
+      "valeur": [
+       64.0,
+       64.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%A9%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%BBF1",
+      "valeur": [
+       6.0,
+       6.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%A9%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%BBF1",
+      "valeur": [
+       5.0,
+       5.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%A9%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%BBF1",
+      "valeur": [
+       3.0,
+       3.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       16.0,
+       16.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       69.0,
+       69.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       28.0,
+       28.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       6.0,
+       6.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_F1",
+      "valeur": [
+       3.0,
+       3.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     6.064,
+     6.064
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_F1",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       6.06,
+       6.06
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-f1gtr": {
+  "nom": "McLaren F1 GTR",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     600
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_F1_GTR",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1_GTR",
+      "valeur": [
+       600.0,
+       600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_F1_GTR",
+      "valeur": [
+       600.0,
+       600.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     281,
+     290
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_F1_GTR",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1_GTR",
+      "valeur": [
+       281.0,
+       281.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_F1_GTR",
+      "valeur": [
+       290.0,
+       290.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_F1_GTR",
+      "valeur": [
+       10.0,
+       10.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_F1_GTR",
+      "valeur": [
+       9.0,
+       9.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_F1_GTR",
+      "valeur": [
+       9.0,
+       9.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-f1lm": {
+  "nom": "McLaren F1 LM",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1_LM",
+      "valeur": [
+       627.0,
+       627.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1_LM",
+      "valeur": [
+       557.0,
+       680.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1_LM",
+      "valeur": [
+       356.0,
+       386.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_F1_LM",
+      "valeur": [
+       3.2,
+       3.2
+      ]
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1_LM",
+      "valeur": [
+       1140.0,
+       1260.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1_LM",
+      "valeur": [
+       106.0,
+       106.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_F1_LM",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_F1_LM",
+      "valeur": [
+       16.0,
+       16.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-gt": {
+  "nom": "McLaren GT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     620
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       620.0,
+       635.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       620.0,
+       620.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       620.0,
+       635.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       620.0,
+       620.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       620.0,
+       620.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       620.0,
+       620.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     630
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       630.0,
+       630.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     326
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       327.0,
+       327.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       326.0,
+       326.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.1
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       3.2,
+       3.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       3.2,
+       3.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       3.2,
+       3.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1530
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       1530.0,
+       1530.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       1520.0,
+       1520.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_GT",
+      "valeur": [
+       1530.0,
+       1530.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       17,
+       17
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     4.0,
+     4.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_GT",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.99,
+       3.99
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 7 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_GT",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-m1": {
+  "nom": "McLaren M1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     310,
+     558
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_M1A",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_M1A",
+      "valeur": [
+       314.0,
+       558.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_M1",
+      "valeur": [
+       310.0,
+       550.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_M1A",
+      "valeur": [
+       25.0,
+       25.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_M1A",
+      "valeur": [
+       24.0,
+       24.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_M1",
+      "valeur": [
+       24.0,
+       24.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-m12": {
+  "nom": "McLaren M12",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-m16": {
+  "nom": "McLaren M16",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     700,
+     710
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_M16",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_M16",
+      "valeur": [
+       710.0,
+       710.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_M16",
+      "valeur": [
+       700.0,
+       700.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-m19a": {
+  "nom": "McLaren M19A",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     560
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_M19A",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-m20": {
+  "nom": "McLaren M20",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     750
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/McLaren_M20",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_M20",
+      "valeur": [
+       750.0,
+       750.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     690
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/McLaren_M20",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-m23": {
+  "nom": "McLaren M23",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     471
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_M23",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_M23",
+      "valeur": [
+       490.0,
+       490.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     575
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_M23",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-m26": {
+  "nom": "McLaren M26",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     485
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/McLaren_M26",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     585
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_M26",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-m2b": {
+  "nom": "McLaren M2B",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_M2B",
+      "valeur": [
+       264.0,
+       477.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-m4a": {
+  "nom": "McLaren M4A",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-m6a": {
+  "nom": "McLaren M6A",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     800
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/McLaren_M6A",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 2,
+    "source_carte": "https://it.wikipedia.org/wiki/McLaren_M6A",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_M6A",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_M6A",
+      "valeur": [
+       26.0,
+       26.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_M6A",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-m7a": {
+  "nom": "McLaren M7A",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_M7A",
+      "valeur": [
+       416.0,
+       436.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-m8a": {
+  "nom": "McLaren M8A",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     426,
+     750
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_M8A",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_M8A",
+      "valeur": [
+       598.0,
+       679.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_M8",
+      "valeur": [
+       620.0,
+       670.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     366,
+     888
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_M8A",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     544,
+     700
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_M8A",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mclhy": {
+  "nom": "McLaren MCL-HY",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     707
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MCL-HY",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1030
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MCL-HY",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mcl35m": {
+  "nom": "McLaren MCL35M",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mcl38": {
+  "nom": "McLaren MCL38",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     798
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MCL38",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mcl39": {
+  "nom": "McLaren MCL39",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     800
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MCL39",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mcl40": {
+  "nom": "McLaren MCL40",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_MCL40",
+      "valeur": [
+       136.0,
+       136.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp41": {
+  "nom": "McLaren MP4-1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     517,
+     710
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MP4%2F1",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_MP4%2F1",
+      "valeur": [
+       517.0,
+       517.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp412": {
+  "nom": "McLaren MP4-12",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     750
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MP4%2F12",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp412c": {
+  "nom": "McLaren MP4-12C",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     608,
+     625
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/McLaren_MP4-12C",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_12C",
+      "valeur": [
+       500.0,
+       616.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_MP4-12C",
+      "valeur": [
+       600.0,
+       625.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       600.0,
+       626.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       625.0,
+       625.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     572,
+     600
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/McLaren_MP4-12C",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     330,
+     333
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/McLaren_MP4-12C",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_12C",
+      "valeur": [
+       315.0,
+       333.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_MP4-12C",
+      "valeur": [
+       330.0,
+       333.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.3
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_MP4-12C",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_MP4-12C",
+      "valeur": [
+       3.1,
+       3.3
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1434
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_12C",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_MP4-12C",
+      "valeur": [
+       1434.0,
+       1434.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_MP4-12C",
+      "valeur": [
+       1434.0,
+       1474.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_12C",
+      "valeur": [
+       3400.0,
+       3400.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_12C",
+      "valeur": [
+       1000.0,
+       1000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_12C",
+      "valeur": [
+       10.0,
+       10.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_MP4-12C",
+      "valeur": [
+       25.0,
+       25.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_MP4-12C",
+      "valeur": [
+       4000.0,
+       4000.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_MP4-12C",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       22,
+       22
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     3.8,
+     3.8
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_12C",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.79,
+       3.8
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 7 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_12C",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-mp413": {
+  "nom": "McLaren MP4-13",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     771
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MP4%2F13",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp414": {
+  "nom": "McLaren MP4-14",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     600
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_MP4%2F14",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp415": {
+  "nom": "McLaren MP4-15",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp416": {
+  "nom": "McLaren MP4-16",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp417": {
+  "nom": "McLaren MP4-17",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_MP4-17",
+      "valeur": [
+       862.0,
+       862.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp419": {
+  "nom": "McLaren MP4-19",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp42": {
+  "nom": "McLaren MP4-2",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_MP4%2F2",
+      "valeur": [
+       659.0,
+       913.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_MP4%2F2",
+      "valeur": [
+       550.0,
+       850.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     540
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MP4%2F2",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_MP4%2F2",
+      "valeur": [
+       540.0,
+       540.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp420": {
+  "nom": "McLaren MP4-20",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_MP4-20",
+      "valeur": [
+       29.0,
+       29.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-mp422": {
+  "nom": "McLaren MP4-22",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp423": {
+  "nom": "McLaren MP4-23",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_MP4-23",
+      "valeur": [
+       765.0,
+       765.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp424": {
+  "nom": "McLaren MP4-24",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp425": {
+  "nom": "McLaren MP4-25",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp426": {
+  "nom": "McLaren MP4-26",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp427": {
+  "nom": "McLaren MP4-27",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp43": {
+  "nom": "McLaren MP4-3",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     862
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MP4%2F3",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_MP4%2F3",
+      "valeur": [
+       659.0,
+       862.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     540
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MP4%2F3",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_MP4%2F3",
+      "valeur": [
+       3.0,
+       3.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_MP4%2F3",
+      "valeur": [
+       137.0,
+       137.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-mp44": {
+  "nom": "McLaren MP4-4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     684
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MP4%2F4",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     540
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MP4%2F4",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_MP4%2F4",
+      "valeur": [
+       4.0,
+       4.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-mp45": {
+  "nom": "McLaren MP4-5",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_MP4%2F5",
+      "valeur": [
+       700.0,
+       700.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp46": {
+  "nom": "McLaren MP4-6",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     735,
+     791
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MP4%2F6",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp48": {
+  "nom": "McLaren MP4-8",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_MP4%2F8",
+      "valeur": [
+       689.0,
+       710.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     505
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_MP4%2F8",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_MP4%2F8",
+      "valeur": [
+       505.0,
+       505.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-mp47a": {
+  "nom": "McLaren MP4/7A",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_MP4%2F7A",
+      "valeur": [
+       49.0,
+       49.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%A9%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%BBMP4%2F7A",
+      "valeur": [
+       3.0,
+       3.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-maclaren675lt": {
+  "nom": "McLaren MacLaren 675LT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     675
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_675LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_675_LT",
+      "valeur": [
+       675.0,
+       675.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_675LT",
+      "valeur": [
+       675.0,
+       675.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     700
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_675LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_675LT",
+      "valeur": [
+       700.0,
+       700.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     326,
+     330
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_675LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_675_LT",
+      "valeur": [
+       327.0,
+       330.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_675LT",
+      "valeur": [
+       330.0,
+       330.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_675LT",
+      "valeur": [
+       326.0,
+       330.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_675LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_675LT",
+      "valeur": [
+       2.9,
+       2.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1358
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_675LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_675_LT",
+      "valeur": [
+       1358.0,
+       1358.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_675LT",
+      "valeur": [
+       1328.0,
+       1368.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_675LT",
+      "valeur": [
+       1328.0,
+       1368.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_675LT",
+      "valeur": [
+       1328.0,
+       1368.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 500,
+    "source_carte": "https://it.wikipedia.org/wiki/McLaren_675_LT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_675_LT",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_675LT",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%A9%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%BB675LT",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_675LT",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_675LT",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-mcl6gt": {
+  "nom": "McLaren McL 6GT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "mclaren-p1": {
+  "nom": "McLaren P1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     737
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/McLaren_P1",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       917.0,
+       917.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       916.0,
+       916.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     720
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/McLaren_P1",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     350
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/McLaren_P1",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_P1",
+      "valeur": [
+       349.0,
+       362.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_P1",
+      "valeur": [
+       350.0,
+       400.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.4
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_P1",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_P1",
+      "valeur": [
+       2.8,
+       2.8
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1490
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/McLaren_P1",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_P1",
+      "valeur": [
+       1309.0,
+       1309.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_P1",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_P1",
+      "valeur": [
+       375.0,
+       375.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_P1",
+      "valeur": [
+       58.0,
+       58.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_P1",
+      "valeur": [
+       12.0,
+       12.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_P1",
+      "valeur": [
+       375.0,
+       375.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_P1",
+      "valeur": [
+       35.0,
+       35.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%A9%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%BBP1",
+      "valeur": [
+       375.0,
+       375.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_P1",
+      "valeur": [
+       375.0,
+       375.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_P1",
+      "valeur": [
+       35.0,
+       35.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_P1",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.8,
+       3.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-sabre": {
+  "nom": "McLaren Sabre",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     835
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Sabre",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_Sabre",
+      "valeur": [
+       824.0,
+       824.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     800
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Sabre",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     351
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Sabre",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_Sabre",
+      "valeur": [
+       351.0,
+       351.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Sabre",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Sabre",
+      "valeur": [
+       15.0,
+       15.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_Sabre",
+      "valeur": [
+       15.0,
+       15.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_Sabre",
+      "valeur": [
+       15.0,
+       15.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Sabre",
+      "valeur": [
+       15.0,
+       15.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-senna": {
+  "nom": "McLaren Senna",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     799
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Senna",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       799.0,
+       799.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     800
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       800.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     340
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       351.0,
+       351.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       335.0,
+       335.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.8
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_Senna",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       2.8,
+       2.8
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       2.8,
+       2.8
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       2.8,
+       2.8
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1374
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Senna",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       1288.0,
+       1288.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       1309.0,
+       1309.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 499,
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       35.0,
+       35.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       5.0,
+       5.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       20.0,
+       20.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       15.0,
+       15.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       5.0,
+       5.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Senna",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       7,
+       7
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     4.0,
+     4.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Senna",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       3.99,
+       3.99
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Essence": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 7 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Senna",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-solusgt": {
+  "nom": "McLaren Solus GT",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     840
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Solus_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Solus_GT",
+      "valeur": [
+       840.0,
+       840.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Solus_GT",
+      "valeur": [
+       840.0,
+       840.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     650
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/McLaren_Solus_GT",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     322
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/McLaren_Solus_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Solus_GT",
+      "valeur": [
+       322.0,
+       322.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_Solus_GT",
+      "valeur": [
+       322.0,
+       322.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/McLaren_Solus_GT",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1000
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Solus_GT",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Solus_GT",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Solus_GT",
+      "valeur": [
+       25.0,
+       25.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/McLaren_Solus_GT",
+      "valeur": [
+       25.0,
+       25.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Solus_GT",
+      "valeur": [
+       25.0,
+       25.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-speedtail": {
+  "nom": "McLaren Speedtail",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     1050
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Speedtail",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       1070.0,
+       1070.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       1070.0,
+       1070.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       1070.0,
+       1070.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base epa",
+      "url": "https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy",
+      "valeur": [
+       757.0,
+       757.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       1050.0,
+       1050.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     1150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Speedtail",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       1150.0,
+       1150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     403
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Speedtail",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       403.0,
+       403.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       403.0,
+       403.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     12.8
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_Speedtail",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1430,
+     1597
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Speedtail",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       1430.0,
+       1430.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       1430.0,
+       1430.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 106,
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_Speedtail",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       106.0,
+       106.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_Speedtail",
+      "valeur": [
+       106.0,
+       106.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     4.0,
+     4.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Speedtail",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": [
+       4.0,
+       4.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "",
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Hybride": 100
+      },
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Double embrayage 7 rapports",
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_Speedtail",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base nz",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets/",
+      "valeur": {
+       "Automatique 7": 100
+      },
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "mclaren-w1": {
+  "nom": "McLaren W1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     1275
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_W1",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       911.0,
+       1275.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       928.0,
+       928.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     1340
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_W1",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       900.0,
+       900.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     350
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_W1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       350.0,
+       354.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       350.0,
+       350.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.7
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/McLaren_W1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       2.7,
+       2.7
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       2.7,
+       2.7
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       2.7,
+       2.7
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1399
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/McLaren_W1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       1399.0,
+       1399.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       1399.0,
+       1399.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       1399.0,
+       1399.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 399,
+    "source_carte": "https://fr.wikipedia.org/wiki/McLaren_W1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       399.0,
+       399.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/McLaren_W1",
+      "valeur": [
+       399.0,
+       399.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AF%E3%83%A9%E3%83%BC%E3%83%AC%E3%83%B3%E3%83%BBW1",
+      "valeur": [
+       399.0,
+       399.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ }
+}

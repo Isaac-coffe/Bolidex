@@ -1,0 +1,741 @@
+{
+ "humber-15": {
+  "nom": "Humber 15",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1575
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Humber_15",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "humber-hawk": {
+  "nom": "Humber Hawk",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       56.0,
+       56.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     97,
+     135
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Humber_Hawk",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       105.0,
+       135.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       97.0,
+       135.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       18836.0,
+       18836.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       10040.0,
+       10040.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       18836.0,
+       18836.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       14300.0,
+       14300.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       10040.0,
+       10040.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       9614.0,
+       9614.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       6813.0,
+       6813.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       6492.0,
+       6492.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       6109.0,
+       6109.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Hawk",
+      "valeur": [
+       3754.0,
+       3754.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "humber-newsceptre": {
+  "nom": "Humber New Sceptre",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "humber-pullman": {
+  "nom": "Humber Pullman",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     81,
+     118
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Humber_Pullman",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Humber_Pullman",
+      "valeur": [
+       81.0,
+       118.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Pullman",
+      "valeur": [
+       81.0,
+       118.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     117,
+     130
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Humber_Pullman",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Humber_Pullman",
+      "valeur": [
+       117.0,
+       130.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Pullman",
+      "valeur": [
+       130.0,
+       130.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Pullman",
+      "valeur": [
+       2200.0,
+       2200.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Pullman",
+      "valeur": [
+       1526.0,
+       1526.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "humber-sceptre": {
+  "nom": "Humber Sceptre",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Sceptre",
+      "valeur": [
+       145.0,
+       145.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Humber_Sceptre",
+      "valeur": [
+       43951.0,
+       43951.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Humber_Sceptre",
+      "valeur": [
+       17011.0,
+       17011.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Humber_Sceptre",
+      "valeur": [
+       11983.0,
+       11983.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Sceptre",
+      "valeur": [
+       43951.0,
+       43951.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Sceptre",
+      "valeur": [
+       17011.0,
+       17011.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Sceptre",
+      "valeur": [
+       11985.0,
+       11985.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "humber-snipe": {
+  "nom": "Humber Snipe",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Snipe",
+      "valeur": [
+       65.0,
+       100.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     116,
+     135
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Humber_Snipe",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Humber_Snipe",
+      "valeur": [
+       127.0,
+       135.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Snipe",
+      "valeur": [
+       116.0,
+       135.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Humber_Snipe",
+      "valeur": [
+       1205.0,
+       1205.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Snipe",
+      "valeur": [
+       2706.0,
+       2706.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Snipe",
+      "valeur": [
+       2652.0,
+       2652.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Snipe",
+      "valeur": [
+       1205.0,
+       1205.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "humber-supersnipe": {
+  "nom": "Humber Super Snipe",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     122,
+     138
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Humber_Super_Snipe",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       101.0,
+       134.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       122.0,
+       138.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       130.0,
+       130.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     97,
+     152
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Humber_Super_Snipe",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       131.0,
+       159.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       97.0,
+       152.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       97.0,
+       152.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       7257.0,
+       7257.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       7175.0,
+       7175.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       6495.0,
+       6495.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       6072.0,
+       6072.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%8A%E3%82%A4%E3%83%97",
+      "valeur": [
+       7257.0,
+       7257.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%8A%E3%82%A4%E3%83%97",
+      "valeur": [
+       7175.0,
+       7175.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%8A%E3%82%A4%E3%83%97",
+      "valeur": [
+       6495.0,
+       6495.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%90%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%8A%E3%82%A4%E3%83%97",
+      "valeur": [
+       6072.0,
+       6072.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       8703.0,
+       8703.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       6072.0,
+       6072.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       3909.0,
+       3909.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Humber_Super_Snipe",
+      "valeur": [
+       1500.0,
+       1500.0
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

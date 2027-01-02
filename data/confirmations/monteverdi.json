@@ -1,0 +1,931 @@
+{
+ "monteverdi-375lfrua": {
+  "nom": "Monteverdi 375 L (Frua)",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     379
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Monteverdi_High_Speed_375_L_(Frua)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Monteverdi_High_Speed_375_L_(Frua)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     6.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Monteverdi_High_Speed_375_L_(Frua)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1815
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Monteverdi_High_Speed_375_L_(Frua)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "monteverdi-berlinetta": {
+  "nom": "Monteverdi Berlinetta",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Monteverdi_Berlinetta",
+      "valeur": [
+       340.0,
+       390.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1805
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Monteverdi_Berlinetta",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Monteverdi_Berlinetta",
+      "valeur": [
+       10.0,
+       10.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "monteverdi-hai450": {
+  "nom": "Monteverdi Hai 450",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     355,
+     450
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Monteverdi_Hai_450",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     664
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Monteverdi_Hai_450",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     289
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Monteverdi_Hai_450",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Hai_450",
+      "valeur": [
+       271.0,
+       280.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.8
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Monteverdi_Hai_450",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1350
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Monteverdi_Hai_450",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Monteverdi_Hai_450",
+      "valeur": [
+       1350.0,
+       1350.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Hai_450",
+      "valeur": [
+       1756.0,
+       1756.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Hai_450",
+      "valeur": [
+       1247.0,
+       1247.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2,
+    "source_carte": "https://fr.wikipedia.org/wiki/Monteverdi_Hai_450",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Monteverdi_Hai_450",
+      "valeur": [
+       49.0,
+       49.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "monteverdi-hai650f1": {
+  "nom": "Monteverdi Hai 650 F1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     650
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Monteverdi_Hai_650_F1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Hai_650_F1",
+      "valeur": [
+       658.0,
+       658.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Monteverdi_Hai_650_F1",
+      "valeur": [
+       578.0,
+       578.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     334
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Monteverdi_Hai_650_F1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Hai_650_F1",
+      "valeur": [
+       335.0,
+       335.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Monteverdi_Hai_650_F1",
+      "valeur": [
+       335.0,
+       335.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.1
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Monteverdi_Hai_650_F1",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     850
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Monteverdi_Hai_650_F1",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Hai_650_F1",
+      "valeur": [
+       850.0,
+       850.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Monteverdi_Hai_650_F1",
+      "valeur": [
+       850.0,
+       850.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2,
+    "source_carte": "https://fr.wikipedia.org/wiki/Monteverdi_Hai_650_F1",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Monteverdi_Hai_650_F1",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "monteverdi-highspeed": {
+  "nom": "Monteverdi High Speed",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     340,
+     450
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Monteverdi_High_Speed_375",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     572,
+     657
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Monteverdi_High_Speed_375",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Monteverdi_High_Speed",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_High_Speed",
+      "valeur": [
+       200.0,
+       229.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Monteverdi_High_Speed_375",
+      "valeur": [
+       235.0,
+       295.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.9,
+     7.9
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Monteverdi_High_Speed_375",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1350,
+     1940
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Monteverdi_High_Speed_375",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 168,
+    "source_carte": "https://fr.wikipedia.org/wiki/Monteverdi_High_Speed",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Monteverdi_High_Speed",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Monteverdi_High_Speed",
+      "valeur": [
+       28.0,
+       28.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Monteverdi_High_Speed",
+      "valeur": [
+       25.0,
+       25.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Monteverdi_High_Speed",
+      "valeur": [
+       13.0,
+       13.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_High_Speed",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_High_Speed",
+      "valeur": [
+       6.0,
+       6.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Monteverdi_High_Speed_375",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Monteverdi_High_Speed_375",
+      "valeur": [
+       10.0,
+       10.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "monteverdi-mbmtourismo": {
+  "nom": "Monteverdi MBM Tourismo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     85
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MBM_Tourismo",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MBM_Tourismo",
+      "valeur": [
+       45.0,
+       85.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1100
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/MBM_Tourismo",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 2,
+    "source_carte": "https://fr.wikipedia.org/wiki/MBM_Tourismo",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/MBM_Tourismo",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "monteverdi-palmbeach": {
+  "nom": "Monteverdi Palm Beach",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Palm_Beach",
+      "valeur": [
+       304.0,
+       304.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1805
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Monteverdi_Palm_Beach",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "monteverdi-safari": {
+  "nom": "Monteverdi Safari",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Safari",
+      "valeur": [
+       152.0,
+       152.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Monteverdi_Safari",
+      "valeur": [
+       100.0,
+       165.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Safari",
+      "valeur": [
+       100.0,
+       200.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     2120,
+     2200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Monteverdi_Safari",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Safari",
+      "valeur": [
+       2120.0,
+       2120.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 2700,
+    "source_carte": "https://fr.wikipedia.org/wiki/Monteverdi_Safari",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Monteverdi_Safari",
+      "valeur": [
+       3000.0,
+       3000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Monteverdi_Safari",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Monteverdi_Safari",
+      "valeur": [
+       20.0,
+       20.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "monteverdi-sahara": {
+  "nom": "Monteverdi Sahara",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "monteverdi-sierra": {
+  "nom": "Monteverdi Sierra",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     168,
+     180
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Monteverdi_Sierra",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     339,
+     398
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Monteverdi_Sierra",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     180,
+     200
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Monteverdi_Sierra",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     10.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Monteverdi_Sierra",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1400,
+     1650
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Monteverdi_Sierra",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Monteverdi_Sierra",
+      "valeur": [
+       1400.0,
+       1650.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 41,
+    "source_carte": "https://fr.wikipedia.org/wiki/Monteverdi_Sierra",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Monteverdi_Sierra",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Sierra",
+      "valeur": [
+       20.0,
+       20.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Sierra",
+      "valeur": [
+       20.0,
+       20.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Monteverdi_Sierra",
+      "valeur": [
+       20.0,
+       20.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "monteverdi-tiara": {
+  "nom": "Monteverdi Tiara",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Tiara",
+      "valeur": [
+       207.0,
+       234.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1650,
+     1690
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Monteverdi_Tiara",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 3,
+    "source_carte": "https://it.wikipedia.org/wiki/Monteverdi_Tiara",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Monteverdi_Tiara",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Monteverdi_Tiara",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ }
+}

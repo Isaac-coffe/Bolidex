@@ -1,0 +1,1496 @@
+{
+ "morgan-4": {
+  "nom": "Morgan +4+",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Morgan_Plus_4_Plus",
+      "valeur": [
+       105.0,
+       105.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_%2B4%2B",
+      "valeur": [
+       179.0,
+       185.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 26,
+    "source_carte": "https://it.wikipedia.org/wiki/Morgan_Plus_4_Plus",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_4_Plus",
+      "valeur": [
+       26.0,
+       26.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_4_Plus",
+      "valeur": [
+       23.0,
+       23.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "morgan-3wheeler": {
+  "nom": "Morgan 3-Wheeler",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     90
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_3-Wheeler",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_3-Wheeler",
+      "valeur": [
+       102.0,
+       102.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     140,
+     190
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_3-Wheeler",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Threewheeler",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     185
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_3-Wheeler",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_3-Wheeler",
+      "valeur": [
+       185.0,
+       185.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Threewheeler",
+      "valeur": [
+       145.0,
+       185.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.0,
+     6.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_3-Wheeler",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Threewheeler",
+      "valeur": [
+       6.0,
+       9.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     490,
+     525
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_3-Wheeler",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_3-Wheeler",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_3-Wheeler",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_3-Wheeler",
+      "valeur": [
+       33.0,
+       33.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Threewheeler",
+      "valeur": [
+       632.0,
+       632.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Threewheeler",
+      "valeur": [
+       33.0,
+       33.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Threewheeler",
+      "valeur": [
+       19.0,
+       19.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "morgan-44": {
+  "nom": "Morgan 4/4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     36,
+     116
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_4%2F4",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     185,
+     225
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_4%2F4",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_4%2F4",
+      "valeur": [
+       121.0,
+       129.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_4%2F4",
+      "valeur": [
+       97.0,
+       130.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.5,
+     9.1
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_4%2F4",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     795,
+     940
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_4%2F4",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_4%2F4",
+      "valeur": [
+       99.0,
+       99.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%BC%E3%82%AC%E3%83%B3%E3%83%BB4%2F4",
+      "valeur": [
+       667.0,
+       667.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%BC%E3%82%AC%E3%83%B3%E3%83%BB4%2F4",
+      "valeur": [
+       99.0,
+       99.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%BC%E3%82%AC%E3%83%B3%E3%83%BB4%2F4",
+      "valeur": [
+       58.0,
+       58.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "morgan-aero8": {
+  "nom": "Morgan Aero 8",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     367
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Morgan_Aero_8",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Aero_8",
+      "valeur": [
+       286.0,
+       338.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Morgan_Aero_8",
+      "valeur": [
+       300.0,
+       367.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     490
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Morgan_Aero_8",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     273
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Morgan_Aero_8",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Aero_8",
+      "valeur": [
+       100.0,
+       282.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Morgan_Aero_8",
+      "valeur": [
+       260.0,
+       260.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Morgan_Aero_8",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Aero_8",
+      "valeur": [
+       1178.0,
+       1180.0
+      ]
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Morgan_Aero_8",
+      "valeur": [
+       1132.0,
+       1132.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Aero_8",
+      "valeur": [
+       200.0,
+       200.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Aero_8",
+      "valeur": [
+       15.0,
+       15.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Aero_8",
+      "valeur": [
+       8.0,
+       8.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%BC%E3%82%AC%E3%83%B3%E3%83%BB%E3%82%A8%E3%82%A2%E3%83%AD8",
+      "valeur": [
+       8.0,
+       8.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Morgan_Aero_8",
+      "valeur": [
+       15.0,
+       15.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Aero_8",
+      "valeur": [
+       700.0,
+       700.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "morgan-aeromax": {
+  "nom": "Morgan Aeromax",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Aeromax",
+      "valeur": [
+       286.0,
+       338.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Aeromax",
+      "valeur": [
+       100.0,
+       282.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Aeromax",
+      "valeur": [
+       1178.0,
+       1180.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "morgan-fseries3wheeler": {
+  "nom": "Morgan F-Series 3-wheeler",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "morgan-lifecar": {
+  "nom": "Morgan LIFEcar",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://it.wikipedia.org/wiki/Morgan_LIFEcar",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "morgan-midsummer": {
+  "nom": "Morgan Midsummer",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1000
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Morgan_Midsummer",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 59,
+    "source_carte": "https://en.wikipedia.org/wiki/Morgan_Midsummer",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "morgan-plus4": {
+  "nom": "Morgan Plus 4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     156,
+     183
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Plus_4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_4",
+      "valeur": [
+       156.0,
+       183.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     187
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Plus_4",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     190
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Plus_4",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_%2B4",
+      "valeur": [
+       161.0,
+       161.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     5.0,
+     7.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Plus_4",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     838
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Morgan_%2B4",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Morgan_Plus_4",
+      "valeur": [
+       838.0,
+       838.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_4",
+      "valeur": [
+       877.0,
+       877.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_%2B4",
+      "valeur": [
+       556.0,
+       556.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_%2B4",
+      "valeur": [
+       51.0,
+       51.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_4",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "morgan-plus6": {
+  "nom": "Morgan Plus 6",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     340
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Morgan_Plus_Six",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       340.0,
+       340.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       335.0,
+       335.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       340.0,
+       340.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     500
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Plus_Six",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     267
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Plus_Six",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       267.0,
+       267.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       267.0,
+       267.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Plus_Six",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       4.2,
+       4.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1075
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Morgan_Plus_Six",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       1075.0,
+       1075.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 900,
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Plus_Six",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       300.0,
+       300.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_Six",
+      "valeur": [
+       30.0,
+       30.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "morgan-plus8": {
+  "nom": "Morgan Plus 8",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": [
+     284,
+     490
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Morgan_Plus_8",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     200,
+     249
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Morgan_Plus_8",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     4.5,
+     7.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Morgan_Plus_8",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     851
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Morgan_Plus_8",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Morgan_Plus_8",
+      "valeur": [
+       851.0,
+       851.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_8",
+      "valeur": [
+       935.0,
+       1110.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Plus_8",
+      "valeur": [
+       100.0,
+       100.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Plus_8",
+      "valeur": [
+       60.0,
+       60.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_8",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_8",
+      "valeur": [
+       9.0,
+       9.0
+      ]
+     },
+     {
+      "source": "texte ja",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%BC%E3%82%AC%E3%83%B3%E3%83%BB%E3%83%97%E3%83%A9%E3%82%B98",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Morgan_Plus_8",
+      "valeur": [
+       6000.0,
+       6000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "morgan-pluse": {
+  "nom": "Morgan Plus E",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1250
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Morgan_Plus_E",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "morgan-plusfour": {
+  "nom": "Morgan Plus Four",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     259
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Morgan_Plus_Four",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Plus_Four",
+      "valeur": [
+       259.0,
+       259.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_Four",
+      "valeur": [
+       255.0,
+       255.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_Four",
+      "valeur": [
+       255.0,
+       255.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     350,
+     400
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Plus_Four",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_Four",
+      "valeur": [
+       350.0,
+       400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     240
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Plus_Four",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_Four",
+      "valeur": [
+       240.0,
+       240.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.8,
+     5.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Plus_Four",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_Four",
+      "valeur": [
+       4.8,
+       5.2
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1009,
+     1013
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Morgan_Plus_Four",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_Four",
+      "valeur": [
+       1009.0,
+       1013.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_Four",
+      "valeur": [
+       1009.0,
+       1013.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_Four",
+      "valeur": [
+       62.0,
+       62.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Plus_Four",
+      "valeur": [
+       7.0,
+       7.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Plus_Four",
+      "valeur": [
+       62.0,
+       62.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "morgan-roadster": {
+  "nom": "Morgan Roadster",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     220
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Roadster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Morgan_Roadster",
+      "valeur": [
+       220.0,
+       220.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Roadster",
+      "valeur": [
+       284.0,
+       284.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     206
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Roadster",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Roadster",
+      "valeur": [
+       352.0,
+       380.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     215
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Roadster",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Roadster",
+      "valeur": [
+       217.0,
+       225.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Roadster",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Roadster",
+      "valeur": [
+       5.5,
+       5.5
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     940
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Morgan_Roadster",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "morgan-supersport": {
+  "nom": "Morgan Supersport",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     340
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Morgan_Supersport",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Morgan_Supersport",
+      "valeur": [
+       340.0,
+       408.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     500
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Morgan_Supersport",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     267,
+     290
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Morgan_Supersport",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Morgan_Supersport",
+      "valeur": [
+       267.0,
+       267.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.6,
+     3.9
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Morgan_Supersport",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1170
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Morgan_Supersport",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

@@ -1,0 +1,576 @@
+{
+ "noble-m12": {
+  "nom": "Noble M12",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     314,
+     456
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Noble_M12",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     434,
+     529
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Noble_M12",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     298
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Noble_M12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Noble_M12",
+      "valeur": [
+       298.0,
+       298.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1080
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Noble_M12",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Noble_M12",
+      "valeur": [
+       1080.0,
+       1080.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Noble_M12",
+      "valeur": [
+       1050.0,
+       1050.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "noble-m14": {
+  "nom": "Noble M14",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     405
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Noble_M14",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Noble_M14",
+      "valeur": [
+       406.0,
+       406.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Noble_M14",
+      "valeur": [
+       406.0,
+       406.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Noble_M14",
+      "valeur": [
+       400.0,
+       400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     522
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Noble_M14",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     306
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Noble_M14",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Noble_M14",
+      "valeur": [
+       306.0,
+       306.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     4.3
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Noble_M14",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1150
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Noble_M14",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Noble_M14",
+      "valeur": [
+       1150.0,
+       1150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Noble_M14",
+      "valeur": [
+       1150.0,
+       1150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://it.wikipedia.org/wiki/Noble_M14",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "noble-m15": {
+  "nom": "Noble M15",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     461
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Noble_M15",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Noble_M15",
+      "valeur": [
+       461.0,
+       461.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Noble_M15",
+      "valeur": [
+       298.0,
+       298.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1250
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Noble_M15",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Noble_M15",
+      "valeur": [
+       1225.0,
+       1225.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "noble-m400": {
+  "nom": "Noble M400",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     425,
+     456
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Noble_M400",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Noble_M400",
+      "valeur": [
+       456.0,
+       456.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Noble_M400",
+      "valeur": [
+       400.0,
+       425.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Noble_M400",
+      "valeur": [
+       425.0,
+       425.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     301,
+     304
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Noble_M400",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Noble_M400",
+      "valeur": [
+       304.0,
+       304.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Noble_M400",
+      "valeur": [
+       301.0,
+       301.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1060
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Noble_M400",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Noble_M400",
+      "valeur": [
+       1060.0,
+       1060.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Noble_M400",
+      "valeur": [
+       1060.0,
+       1060.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Noble_M400",
+      "valeur": [
+       75.0,
+       75.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "noble-m600": {
+  "nom": "Noble M600",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     659
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Noble_M600",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Noble_M600",
+      "valeur": [
+       450.0,
+       650.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Noble_M600",
+      "valeur": [
+       450.0,
+       550.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Noble_M600",
+      "valeur": [
+       450.0,
+       650.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     819
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Noble_M600",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Noble_M600",
+      "valeur": [
+       820.0,
+       820.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     362
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Noble_M600",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Noble_M600",
+      "valeur": [
+       346.0,
+       346.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Noble_M600",
+      "valeur": [
+       362.0,
+       362.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Noble_M600",
+      "valeur": [
+       362.0,
+       362.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     3.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Noble_M600",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Noble_M600",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Noble_M600",
+      "valeur": [
+       3.0,
+       3.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1250
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Noble_M600",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Noble_M600",
+      "valeur": [
+       1198.0,
+       1198.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Noble_M600",
+      "valeur": [
+       1198.0,
+       1198.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Noble_M600",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

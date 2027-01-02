@@ -1,0 +1,779 @@
+{
+ "daf-600": {
+  "nom": "DAF 600",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     22
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_600",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     96
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_600",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 30563,
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_600",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DAF_600",
+      "valeur": [
+       30591.0,
+       30591.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/DAF_600",
+      "valeur": [
+       30563.0,
+       30563.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "daf-30": {
+  "nom": "DAF 30",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     26
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DAF_30",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     57
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DAF_30",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     105
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DAF_30",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     665
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/DAF_Daffodil_30",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DAF_30",
+      "valeur": [
+       675.0,
+       675.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "daf-33": {
+  "nom": "DAF 33",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     28
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_33",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DAF_33",
+      "valeur": [
+       113.0,
+       113.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     665
+    ],
+    "source_carte": "https://ja.wikipedia.org/wiki/DAF%E3%83%BB33",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 131621,
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_33",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "daf-44": {
+  "nom": "DAF 44",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     34
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DAF_44",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     64
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DAF_44",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     123
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/DAF_44",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     724
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/DAF_44",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/DAF_44",
+      "valeur": [
+       740.0,
+       740.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/DAF_44",
+      "valeur": [
+       724.0,
+       724.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/DAF_44",
+      "valeur": [
+       726.0,
+       726.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/DAF_44",
+      "valeur": [
+       167902.0,
+       167902.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "daf-46": {
+  "nom": "DAF 46",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     34
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Daf_46",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Daf_46",
+      "valeur": [
+       123.0,
+       123.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     724
+    ],
+    "source_carte": "https://ja.wikipedia.org/wiki/DAF%E3%83%BB46",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/DAF_46",
+      "valeur": [
+       724.0,
+       724.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/DAF_46",
+      "valeur": [
+       724.0,
+       724.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Daf_46",
+      "valeur": [
+       770.0,
+       770.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 32353,
+    "source_carte": "https://fr.wikipedia.org/wiki/Daf_46",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Daf_46",
+      "valeur": [
+       32353.0,
+       32353.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "daf-55": {
+  "nom": "DAF 55",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     45
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_55",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/DAF_55",
+      "valeur": [
+       50.0,
+       50.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     77
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_55",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     136,
+     140
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_55",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DAF_55",
+      "valeur": [
+       136.0,
+       145.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     23.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_55",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     765
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/DAF_55",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/DAF_55",
+      "valeur": [
+       820.0,
+       820.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/DAF_55",
+      "valeur": [
+       785.0,
+       800.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/DAF_55",
+      "valeur": [
+       785.0,
+       785.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 153263,
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_55",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/DAF_55",
+      "valeur": [
+       150000.0,
+       150000.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/DAF_55",
+      "valeur": [
+       164231.0,
+       164231.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/DAF_55",
+      "valeur": [
+       164000.0,
+       164000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "daf-66": {
+  "nom": "DAF 66",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     780
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/DAF_66",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/DAF_66",
+      "valeur": [
+       820.0,
+       820.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/DAF_66",
+      "valeur": [
+       820.0,
+       820.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/DAF_66",
+      "valeur": [
+       1200.0,
+       1200.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/DAF_66",
+      "valeur": [
+       101967.0,
+       101967.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/DAF_66",
+      "valeur": [
+       1200.0,
+       1200.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/DAF_66",
+      "valeur": [
+       1201.0,
+       1201.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "daf-750": {
+  "nom": "DAF 750",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     660
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/DAF_750",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "daf-77": {
+  "nom": "DAF 77",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "daf-daffodil": {
+  "nom": "DAF Daffodil",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     26
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_Daffodil",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DAF_Daffodil",
+      "valeur": [
+       22.0,
+       30.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     105
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_Daffodil",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/DAF_Daffodil",
+      "valeur": [
+       105.0,
+       105.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     665
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_Daffodil",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 23045,
+    "source_carte": "https://fr.wikipedia.org/wiki/DAF_Daffodil",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia ja",
+      "url": "https://ja.wikipedia.org/wiki/DAF%E3%83%BB%E3%83%80%E3%83%95%E3%82%A9%E3%83%87%E3%82%A3%E3%83%AB",
+      "valeur": [
+       16767.0,
+       16767.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "daf-siluro": {
+  "nom": "DAF Siluro",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

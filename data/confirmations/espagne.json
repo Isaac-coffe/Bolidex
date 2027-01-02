@@ -1,0 +1,1763 @@
+{
+ "aspid-ss": {
+  "nom": "Aspid SS",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     400
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Aspid_SS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Aspid_SS",
+      "valeur": [
+       400.0,
+       400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Aspid_SS",
+      "valeur": [
+       269.0,
+       402.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     325
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Aspid_SS",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Aspid_SS",
+      "valeur": [
+       225.0,
+       326.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     250
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Aspid_SS",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/IFR_Aspid",
+      "valeur": [
+       160.0,
+       250.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Aspid_SS",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Aspid_SS",
+      "valeur": [
+       250.0,
+       250.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.8
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Aspid_SS",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Aspid_SS",
+      "valeur": [
+       2.8,
+       3.7
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     740
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/IFR_Aspid",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "biscuter-serie100": {
+  "nom": "Biscúter Série 100",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "dinalpin-dinalpin": {
+  "nom": "Dinalpin Dinalpin",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Dinalpin",
+      "valeur": [
+       508.0,
+       508.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Dinalpin",
+      "valeur": [
+       138.0,
+       138.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Dinalpin",
+      "valeur": [
+       67.0,
+       67.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "ebro-s700": {
+  "nom": "Ebro S700",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     143,
+     147
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Ebro_S700",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     215,
+     275
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Ebro_S700",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     175,
+     180
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Ebro_S700",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     8.4,
+     8.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Ebro_S700",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ebro-s800": {
+  "nom": "Ebro S800",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     143,
+     147
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Ebro_S800",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     215,
+     275
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Ebro_S800",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     180
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Ebro_S800",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     8.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Ebro_S800",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "elizalde-type20": {
+  "nom": "Elizalde Type 20",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Elizalde_Type_20",
+      "valeur": [
+       16.0,
+       16.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "elizalde-type25": {
+  "nom": "Elizalde Type 25",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "epsilon-euskadiee1": {
+  "nom": "Epsilon Euskadi ee1",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     900
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Epsilon_Euskadi_EE1",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "fadisa-romeo": {
+  "nom": "Fadisa Romeo",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     30,
+     42
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fadisa_Romeo",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     94
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fadisa_Romeo",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1400
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Fadisa_Romeo",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "falcata-falcata": {
+  "nom": "Falcata Falcata",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Falcata_(v%C3%A9hicule)",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "gta-mycar": {
+  "nom": "GTA Mycar",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GTA_MyCar",
+      "valeur": [
+       100000.0,
+       100000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/GTA_MyCar",
+      "valeur": [
+       30000.0,
+       30000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "gta-spano": {
+  "nom": "GTA Spano",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     780,
+     925
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Spania_GTA_Spano",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Spania_GTA_Spano",
+      "valeur": [
+       780.0,
+       925.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/GTA_Spano",
+      "valeur": [
+       938.0,
+       938.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GTA_Spano",
+      "valeur": [
+       938.0,
+       938.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/GTA_Spano",
+      "valeur": [
+       840.0,
+       925.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     920,
+     1220
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Spania_GTA_Spano",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/GTA_Spano",
+      "valeur": [
+       1220.0,
+       1220.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/GTA_Spano",
+      "valeur": [
+       920.0,
+       1220.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     370
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/GTA_Spano",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/GTA_Spano",
+      "valeur": [
+       350.0,
+       370.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/GTA_Spano",
+      "valeur": [
+       350.0,
+       370.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     2.9
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Spania_GTA_Spano",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/GTA_Spano",
+      "valeur": [
+       2.9,
+       2.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/GTA_Spano",
+      "valeur": [
+       2.9,
+       3.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1350,
+     1400
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Spania_GTA_Spano",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/GTA_Spano",
+      "valeur": [
+       1350.0,
+       1350.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/GTA_Spano",
+      "valeur": [
+       1350.0,
+       1400.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Spania_GTA_Spano",
+      "valeur": [
+       99.0,
+       99.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Spania_GTA_Spano",
+      "valeur": [
+       99.0,
+       99.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "hrt-hispaniaf110": {
+  "nom": "HRT Hispania F110",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "halcon-falcarto": {
+  "nom": "Halcón Falcarto",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     528
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Halc%C3%B3n_Falcarto",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     645
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Halc%C3%B3n_Falcarto",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     300
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Halc%C3%B3n_Falcarto",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     3.6
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Halc%C3%B3n_Falcarto",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "hiriko-hiriko": {
+  "nom": "Hiriko Hiriko",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Hiriko",
+      "valeur": [
+       50.0,
+       50.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Hiriko",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "hurtan-albaycin": {
+  "nom": "Hurtan Albaycín",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "hurtan-grandalbaycin": {
+  "nom": "Hurtan Grand Albaycín",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     132,
+     184
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Hurtan_Grand_Albayc%C3%ADn",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     152,
+     205
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Hurtan_Grand_Albayc%C3%ADn",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     204,
+     219
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Hurtan_Grand_Albayc%C3%ADn",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     6.8,
+     8.3
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Hurtan_Grand_Albayc%C3%ADn",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     990,
+     1070
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Hurtan_Grand_Albayc%C3%ADn",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Hurtan_Grand_Albayc%C3%ADn",
+      "valeur": [
+       990.0,
+       1070.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Hurtan_Grand_Albayc%C3%ADn",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Hurtan_Grand_Albayc%C3%ADn",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Hurtan_Grand_Albayc%C3%ADn",
+      "valeur": [
+       30.0,
+       30.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "lacuadra-centauro": {
+  "nom": "La Cuadra Centauro",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     8
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/La_Cuadra_Centauro",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/La_Cuadra_Centauro",
+      "valeur": [
+       6.0,
+       6.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "nacionalpesc-8cylindres": {
+  "nom": "Nacional Pescara 8 cylindres",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "ptv-250": {
+  "nom": "PTV 250",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "pegaso-z102": {
+  "nom": "Pegaso Z-102",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     170
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Pegaso_Z-102",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Pegaso_Z-102",
+      "valeur": [
+       165.0,
+       289.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Pegaso_Z-102",
+      "valeur": [
+       170.0,
+       170.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     220
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pegaso_Z-102",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     225
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Pegaso_Z-102",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pegaso_Z-102",
+      "valeur": [
+       192.0,
+       243.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Pegaso_Z-102",
+      "valeur": [
+       225.0,
+       225.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     8.5
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Pegaso_Z-102",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1280
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Pegaso_Z-102",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Pegaso_Z-102",
+      "valeur": [
+       990.0,
+       990.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Pegaso_Z-102",
+      "valeur": [
+       990.0,
+       990.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Pegaso_Z-102",
+      "valeur": [
+       86.0,
+       86.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Pegaso_Z-102",
+      "valeur": [
+       3.0,
+       3.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Pegaso_Z-102",
+      "valeur": [
+       86.0,
+       86.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Pegaso_Z-102",
+      "valeur": [
+       45.0,
+       45.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pegaso_Z-102",
+      "valeur": [
+       102.0,
+       102.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pegaso_Z-102",
+      "valeur": [
+       19.0,
+       19.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "pegaso-z103": {
+  "nom": "Pegaso Z-103",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pegaso_Z-103",
+      "valeur": [
+       355.0,
+       355.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Pegaso_Z-103",
+      "valeur": [
+       275.0,
+       275.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "santana-anibal": {
+  "nom": "Santana Aníbal",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     2050
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/An%C3%ADbal",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/An%C3%ADbal",
+      "valeur": [
+       750.0,
+       750.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "santana-ps10": {
+  "nom": "Santana PS-10",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     106,
+     126
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Santana_PS10_Anibal",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     284
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Santana_PS10_Anibal",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     147
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Santana_PS10_Anibal",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     2410
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Santana_An%C3%ADbal",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Santana_PS10_Anibal",
+      "valeur": [
+       2050.0,
+       2050.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Santana_An%C3%ADbal",
+      "valeur": [
+       6000.0,
+       6000.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Santana_An%C3%ADbal",
+      "valeur": [
+       1700.0,
+       1700.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "sava-j4": {
+  "nom": "Sava J4",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     95
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/SAVA_J4",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     990,
+     1350
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/SAVA_J4",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/SAVA_J4",
+      "valeur": [
+       1130.0,
+       1230.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/SAVA_J4",
+      "valeur": [
+       26000.0,
+       26000.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/SAVA_J4",
+      "valeur": [
+       10.0,
+       10.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "silence-s04": {
+  "nom": "Silence S04",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Silence_S04",
+      "valeur": [
+       8.0,
+       19.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Silence_S04",
+      "valeur": [
+       45.0,
+       85.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Silence_S04",
+      "valeur": [
+       45.0,
+       45.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "tramontana-tramontana": {
+  "nom": "Tramontana Tramontana",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     720
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Tramontana_(automobile)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Tramontana_(sports_car)",
+      "valeur": [
+       720.0,
+       720.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     1100
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Tramontana_(automobile)",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     365
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Tramontana_(automobile)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Tramontana_(automobile)",
+      "valeur": [
+       365.0,
+       365.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1250
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Tramontana_(autom%C3%B3vil)",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Tramontana_(sports_car)",
+      "valeur": [
+       1268.0,
+       1268.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Tramontana_(automobile)",
+      "valeur": [
+       1268.0,
+       1268.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Tramontana_(autom%C3%B3vil)",
+      "valeur": [
+       20.0,
+       20.0
+      ]
+     },
+     {
+      "source": "texte es",
+      "url": "https://es.wikipedia.org/wiki/Tramontana_(autom%C3%B3vil)",
+      "valeur": [
+       6.0,
+       6.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Tramontana_(automobile)",
+      "valeur": [
+       12.0,
+       12.0
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

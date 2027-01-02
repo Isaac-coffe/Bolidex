@@ -1,0 +1,849 @@
+{
+ "autounion-1000": {
+  "nom": "Auto Union 1000",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     44,
+     55
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Auto_Union_1000",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       44.0,
+       50.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       45.0,
+       51.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       45.0,
+       56.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       44.0,
+       50.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       44.0,
+       44.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     78,
+     88
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Auto_Union_1000",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       76.0,
+       86.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       78.0,
+       88.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     120,
+     140
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Auto_Union_1000",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       130.0,
+       140.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       120.0,
+       140.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       120.0,
+       135.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       120.0,
+       135.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       120.0,
+       140.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     950
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Auto_Union_1000",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       930.0,
+       980.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       930.0,
+       970.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       930.0,
+       970.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       950.0,
+       950.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       930.0,
+       970.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 171008,
+    "source_carte": "https://en.wikipedia.org/wiki/Auto_Union_1000",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       1000.0,
+       1000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       52000.0,
+       52000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       21797.0,
+       21797.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       7923.0,
+       7923.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       6396.0,
+       6396.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       2489.0,
+       2489.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       200.0,
+       200.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       32698.0,
+       32698.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       21797.0,
+       21797.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       6396.0,
+       6396.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000",
+      "valeur": [
+       700.0,
+       700.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "autounion-1000sp": {
+  "nom": "Auto Union 1000 SP",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     55
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Auto_Union_1000_Sp",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_1000_Sp",
+      "valeur": [
+       55.0,
+       55.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000_SP",
+      "valeur": [
+       55.0,
+       55.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_1000_Sp",
+      "valeur": [
+       55.0,
+       55.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_1000_Sp",
+      "valeur": [
+       55.0,
+       55.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     93
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Auto_Union_1000_Sp",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     140
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Auto_Union_1000_Sp",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000_SP",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_1000_Sp",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     23.0
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Auto_Union_1000_SP",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     930,
+     970
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Auto_Union_1000_Sp",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000_SP",
+      "valeur": [
+       950.0,
+       950.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_1000_Sp",
+      "valeur": [
+       950.0,
+       950.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_1000_Sp",
+      "valeur": [
+       950.0,
+       950.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 6650,
+    "source_carte": "https://fr.wikipedia.org/wiki/Auto_Union_1000_SP",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_1000_SP",
+      "valeur": [
+       6650.0,
+       6650.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "autounion-typea": {
+  "nom": "Auto Union Type A",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_A",
+      "valeur": [
+       295.0,
+       520.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_A",
+      "valeur": [
+       295.0,
+       527.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_Type_A",
+      "valeur": [
+       295.0,
+       295.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_Type_A",
+      "valeur": [
+       295.0,
+       295.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_A",
+      "valeur": [
+       530.0,
+       1182.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_A",
+      "valeur": [
+       280.0,
+       340.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_Type_A",
+      "valeur": [
+       280.0,
+       280.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_A",
+      "valeur": [
+       824.0,
+       850.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_Type_A",
+      "valeur": [
+       825.0,
+       825.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 5,
+    "source_carte": "https://fr.wikipedia.org/wiki/Auto_Union_Type_A",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "autounion-typec": {
+  "nom": "Auto Union Type C",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_C",
+      "valeur": [
+       295.0,
+       520.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_C",
+      "valeur": [
+       295.0,
+       527.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_Type_C",
+      "valeur": [
+       520.0,
+       520.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_Type_C",
+      "valeur": [
+       520.0,
+       520.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_C",
+      "valeur": [
+       530.0,
+       1182.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_Type_C",
+      "valeur": [
+       780.0,
+       780.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_C",
+      "valeur": [
+       280.0,
+       340.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_C",
+      "valeur": [
+       824.0,
+       850.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_Type_C",
+      "valeur": [
+       824.0,
+       824.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "autounion-typed": {
+  "nom": "Auto Union Type D",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_D",
+      "valeur": [
+       295.0,
+       520.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_D",
+      "valeur": [
+       295.0,
+       527.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_Type_D",
+      "valeur": [
+       420.0,
+       485.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_Type_D",
+      "valeur": [
+       485.0,
+       485.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Auto_Union_Type_D",
+      "valeur": [
+       485.0,
+       485.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_D",
+      "valeur": [
+       530.0,
+       1182.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_Type_D",
+      "valeur": [
+       550.0,
+       550.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_D",
+      "valeur": [
+       280.0,
+       340.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_Type_D",
+      "valeur": [
+       312.0,
+       330.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Auto_Union_Type_D",
+      "valeur": [
+       824.0,
+       850.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Auto_Union_Type_D",
+      "valeur": [
+       850.0,
+       850.0
+      ]
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ }
+}

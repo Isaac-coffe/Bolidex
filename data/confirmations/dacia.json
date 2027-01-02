@@ -1,0 +1,4012 @@
+{
+ "dacia-1100": {
+  "nom": "Dacia 1100",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1100",
+      "valeur": [
+       47.0,
+       48.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": [
+     133
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_1100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1100",
+      "valeur": [
+       132.0,
+       132.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     760
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_1100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_1100",
+      "valeur": [
+       770.0,
+       770.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Dacia_1100",
+      "valeur": [
+       760.0,
+       760.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 37646,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_1100",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1100",
+      "valeur": [
+       50000.0,
+       50000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1100",
+      "valeur": [
+       37546.0,
+       37546.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1100",
+      "valeur": [
+       1100.0,
+       1100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_1100",
+      "valeur": [
+       37646.0,
+       37646.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_1100",
+      "valeur": [
+       100.0,
+       100.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "dacia-1300": {
+  "nom": "Dacia 1300",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     54
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_1300",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       49.0,
+       73.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       54.0,
+       54.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       51.0,
+       51.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     80,
+     122
+    ],
+    "source_carte": "https://it.wikipedia.org/wiki/Dacia_1300",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       94.0,
+       94.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     140
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_1300",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       145.0,
+       145.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       142.0,
+       150.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       144.0,
+       144.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       140.0,
+       140.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     15.6
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Dacia_1300",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       15.6,
+       17.9
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       16.5,
+       16.5
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     900,
+     980
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_1300",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       900.0,
+       900.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       900.0,
+       900.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       900.0,
+       900.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       830.0,
+       830.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       5000.0,
+       5000.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       631.0,
+       631.0
+      ]
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       7800.0,
+       7800.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_1300",
+      "valeur": [
+       1000.0,
+       1000.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3,
+       3
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.2,
+     1.6
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Dacia_1300",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.29,
+       1.29
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "dacia-1310": {
+  "nom": "Dacia 1310",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1310",
+      "valeur": [
+       66.0,
+       101.0
+      ]
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       58.0,
+       58.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1310",
+      "valeur": [
+       80.0,
+       123.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1310",
+      "valeur": [
+       135.0,
+       150.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1310",
+      "valeur": [
+       152.0,
+       154.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_1310",
+      "valeur": [
+       145.0,
+       145.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1310",
+      "valeur": [
+       17.1,
+       18.0
+      ]
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     900
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_1310",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       960.0,
+       960.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 1959730,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_1310",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1310",
+      "valeur": [
+       2278691.0,
+       2278691.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1310",
+      "valeur": [
+       6000.0,
+       6000.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1310",
+      "valeur": [
+       2567.0,
+       2567.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_1310",
+      "valeur": [
+       1959730.0,
+       1959730.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_1310",
+      "valeur": [
+       2567.0,
+       2567.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.4,
+     1.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_1310",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.29,
+       1.29
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "dacia-1320": {
+  "nom": "Dacia 1320",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1320",
+      "valeur": [
+       66.0,
+       101.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1320",
+      "valeur": [
+       80.0,
+       123.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1320",
+      "valeur": [
+       135.0,
+       150.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1320",
+      "valeur": [
+       152.0,
+       154.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1320",
+      "valeur": [
+       17.1,
+       18.0
+      ]
+     }
+    ]
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1320",
+      "valeur": [
+       2278691.0,
+       2278691.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1320",
+      "valeur": [
+       6000.0,
+       6000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1320",
+      "valeur": [
+       2567.0,
+       2567.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "dacia-1325": {
+  "nom": "Dacia 1325",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     54,
+     73
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_1325",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     88,
+     125
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_1325",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_1325",
+      "valeur": [
+       88.0,
+       125.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     140,
+     160
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_1325",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_1325",
+      "valeur": [
+       140.0,
+       160.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     935
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_1325",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_1325",
+      "valeur": [
+       935.0,
+       1360.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 172000,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_1325",
+    "statut": "source unique",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_1325",
+      "valeur": [
+       7800.0,
+       7800.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_1325",
+      "valeur": [
+       7800.0,
+       7800.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "dacia-2000": {
+  "nom": "Dacia 2000",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     96,
+     115
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_2000",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 256,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_2000",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_2000",
+      "valeur": [
+       642.0,
+       642.0
+      ],
+      "accord": "piste",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_2000",
+      "valeur": [
+       256.0,
+       256.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_2000",
+      "valeur": [
+       6.0,
+       6.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "dacia-bigster": {
+  "nom": "Dacia Bigster",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     140,
+     155
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Bigster",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Bigster",
+      "valeur": [
+       154.0,
+       154.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Dacia_Bigster",
+      "valeur": [
+       155.0,
+       155.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Dacia_Bigster",
+      "valeur": [
+       103.0,
+       138.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       20.0,
+       141.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     170
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Bigster",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Bigster",
+      "valeur": [
+       87.0,
+       230.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     180
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Dacia_Bigster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Bigster",
+      "valeur": [
+       180.0,
+       180.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.7
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Bigster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Dacia_Bigster",
+      "valeur": [
+       9.7,
+       9.7
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Dacia_Bigster",
+      "valeur": [
+       9.7,
+       11.6
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Bigster",
+      "valeur": [
+       9.7,
+       11.2
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1364,
+     1440
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Bigster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_Bigster",
+      "valeur": [
+       1364.0,
+       1440.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1325.0,
+       1511.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3384,
+       3384
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Bigster",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       1.8
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "dacia-bigsterconcept": {
+  "nom": "Dacia Bigster Concept",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Bigster_concept",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "dacia-dokker": {
+  "nom": "Dacia Dokker",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     75,
+     130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Dokker",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       76.0,
+       132.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       75.0,
+       115.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       75.0,
+       131.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       75.0,
+       116.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       79.0,
+       131.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     134,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Dokker",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       134.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       131.0,
+       200.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       131.0,
+       240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     150,
+     193
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Dokker",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       160.0,
+       189.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       150.0,
+       179.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       150.0,
+       189.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.3,
+     15.9
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Dokker",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       10.6,
+       14.5
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       10.7,
+       15.9
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       9.2,
+       15.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1095,
+     1205
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Dokker",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       1165.0,
+       1405.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_Dokker",
+      "valeur": [
+       1280.0,
+       1280.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1090.0,
+       1351.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1065.0,
+       1300.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1877,
+       1877
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Dokker",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       1.6
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Diesel": 50,
+       "Essence": 36,
+       "GPL": 14
+      },
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 ou 6 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Dokker",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Manuelle 5": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "dacia-dusterconcept": {
+  "nom": "Dacia Duster Concept",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     105
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_Concept",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     240
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_Concept",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": [
+     9.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_Concept",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1300
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Duster_Concept",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Duster_Concept",
+      "valeur": [
+       1300.0,
+       1300.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "dacia-dusteri": {
+  "nom": "Dacia Duster I",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     86,
+     135
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     140,
+     260
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     156,
+     186
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     10.4,
+     14.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1160,
+     1280
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Duster_I",
+      "valeur": [
+       3500.0,
+       3500.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Duster_I",
+      "valeur": [
+       1000.0,
+       1000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "dacia-dusterii": {
+  "nom": "Dacia Duster II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     90,
+     150
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_II",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Duster_II",
+      "valeur": [
+       95.0,
+       115.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       20.0,
+       146.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     140,
+     260
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     156,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     10.4,
+     14.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1179,
+     1405
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_II",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1221.0,
+       1365.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Duster_II",
+      "valeur": [
+       500.0,
+       500.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Duster_II",
+      "valeur": [
+       400.0,
+       400.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3611,
+       3611
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_II",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.0,
+       1.79
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "dacia-dusteriii": {
+  "nom": "Dacia Duster III",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     86,
+     164
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Duster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Duster_(third_generation)",
+      "valeur": [
+       86.0,
+       164.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Duster_III",
+      "valeur": [
+       100.0,
+       155.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     142,
+     280
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Duster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Duster_(third_generation)",
+      "valeur": [
+       142.0,
+       280.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Duster_III",
+      "valeur": [
+       197.0,
+       197.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     156,
+     202
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Duster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Duster_(third_generation)",
+      "valeur": [
+       156.0,
+       202.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Duster_III",
+      "valeur": [
+       160.0,
+       180.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.7,
+     14.4
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Duster",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Duster_(third_generation)",
+      "valeur": [
+       9.7,
+       14.4
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Duster_III",
+      "valeur": [
+       9.9,
+       11.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1304,
+     1390
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Duster_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Duster_(third_generation)",
+      "valeur": [
+       40710.0,
+       40710.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "dacia-jogger": {
+  "nom": "Dacia Jogger",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     100,
+     140
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Jogger",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Jogger",
+      "valeur": [
+       91.0,
+       140.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_Jogger",
+      "valeur": [
+       91.0,
+       110.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Jogger",
+      "valeur": [
+       49.0,
+       158.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       20.0,
+       130.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     170,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Jogger",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Jogger",
+      "valeur": [
+       170.0,
+       205.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     167,
+     183
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Jogger",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Jogger",
+      "valeur": [
+       167.0,
+       183.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     9.8,
+     13.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Jogger",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Jogger",
+      "valeur": [
+       8.9,
+       13.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1176,
+     1385
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Jogger",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Jogger",
+      "valeur": [
+       1176.0,
+       1385.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_Jogger",
+      "valeur": [
+       1176.0,
+       1385.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1151.0,
+       1363.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       8785,
+       8785
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Jogger",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.0,
+       1.79
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "dacia-lodgy": {
+  "nom": "Dacia Lodgy",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     85,
+     130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Lodgy",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Lodgy",
+      "valeur": [
+       85.0,
+       130.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Lodgy",
+      "valeur": [
+       360.0,
+       360.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Lodgy",
+      "valeur": [
+       80.0,
+       131.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       80.0,
+       116.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       86.0,
+       127.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     134,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Lodgy",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Lodgy",
+      "valeur": [
+       134.0,
+       240.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Lodgy",
+      "valeur": [
+       131.0,
+       260.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     160,
+     179
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Lodgy",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Lodgy",
+      "valeur": [
+       160.0,
+       193.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Lodgy",
+      "valeur": [
+       158.0,
+       194.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     11.1,
+     14.5
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Lodgy",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Lodgy",
+      "valeur": [
+       9.3,
+       14.5
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Dacia_Lodgy",
+      "valeur": [
+       10.6,
+       10.6
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Lodgy",
+      "valeur": [
+       9.2,
+       15.1
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1090,
+     1240
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Lodgy",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "wikipedia en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Lodgy",
+      "valeur": [
+       1165.0,
+       1337.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": [
+       1090.0,
+       1350.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1145.0,
+       1274.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       3517,
+       3517
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Lodgy",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       1.6
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Diesel": 50,
+       "Essence": 36,
+       "GPL": 14
+      },
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle 5 ou 6 rapports",
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Lodgy",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe_archives",
+      "url": "https://www.data.gouv.fr/datasets/53ba4c07a3a729219b7bead3",
+      "valeur": {
+       "Manuelle 5": 70,
+       "Manuelle 6": 30
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "dacia-logani": {
+  "nom": "Dacia Logan I",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       65.0,
+       145.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       76.0,
+       106.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       65.0,
+       105.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       99.0,
+       200.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       107.0,
+       200.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       155.0,
+       185.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       183.0,
+       183.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       215.0,
+       215.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     13.6
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Logan_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     975,
+     1265
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Logan_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       53000.0,
+       53000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       44000.0,
+       44000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       2600.0,
+       2600.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       300000.0,
+       300000.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       50000.0,
+       50000.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       49323.0,
+       49323.0
+      ]
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Logan_I",
+      "valeur": [
+       44000.0,
+       44000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "dacia-loganii": {
+  "nom": "Dacia Logan II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     75,
+     100
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Logan_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     107
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Logan_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     175
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Logan_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     11.2
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Logan_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     998
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Logan_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "dacia-loganiii": {
+  "nom": "Dacia Logan III",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Renault_Taliant",
+      "valeur": [
+       65.0,
+       145.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Renault_Taliant",
+      "valeur": [
+       76.0,
+       106.0
+      ]
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Logan_III",
+      "valeur": [
+       65.0,
+       100.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Renault_Taliant",
+      "valeur": [
+       65.0,
+       100.0
+      ]
+     }
+    ]
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Renault_Taliant",
+      "valeur": [
+       99.0,
+       200.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Renault_Taliant",
+      "valeur": [
+       95.0,
+       160.0
+      ]
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Renault_Taliant",
+      "valeur": [
+       155.0,
+       185.0
+      ]
+     },
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Renault_Taliant",
+      "valeur": [
+       157.0,
+       190.0
+      ]
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     11.5,
+     17.0
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Renault_Taliant",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Renault_Taliant",
+      "valeur": [
+       53000.0,
+       53000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Renault_Taliant",
+      "valeur": [
+       44000.0,
+       44000.0
+      ]
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Renault_Taliant",
+      "valeur": [
+       2600.0,
+       2600.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "dacia-lastun": {
+  "nom": "Dacia Lăstun",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     22
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_L%C4%83stun",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_L%C4%83stun",
+      "valeur": [
+       22.0,
+       22.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_500",
+      "valeur": [
+       31.0,
+       31.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_L%C4%83stun",
+      "valeur": [
+       22.0,
+       22.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     34
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_L%C4%83stun",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     106
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_L%C4%83stun",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_L%C4%83stun",
+      "valeur": [
+       106.0,
+       106.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_500",
+      "valeur": [
+       106.0,
+       106.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_L%C4%83stun",
+      "valeur": [
+       100.0,
+       106.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     26.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_L%C4%83stun",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     590
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_L%C4%83stun",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_500",
+      "valeur": [
+       525.0,
+       525.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_L%C4%83stun",
+      "valeur": [
+       500.0,
+       500.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 6532,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_L%C4%83stun",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_L%C4%83stun",
+      "valeur": [
+       6532.0,
+       6532.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_500",
+      "valeur": [
+       6532.0,
+       6532.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_L%C4%83stun",
+      "valeur": [
+       6532.0,
+       6532.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "dacia-manifesto": {
+  "nom": "Dacia Manifesto",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     720
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Manifesto",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": 1,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Manifesto",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "dacia-nova": {
+  "nom": "Dacia Nova",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     63,
+     73
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Nova",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Nova",
+      "valeur": [
+       65.0,
+       72.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     102,
+     125
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Nova",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     150,
+     165
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Nova",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "tableau es",
+      "url": "https://es.wikipedia.org/wiki/Dacia_Nova",
+      "valeur": [
+       150.0,
+       160.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Nova",
+      "valeur": [
+       160.0,
+       160.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     15.9,
+     17.0
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Dacia_Nova",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Nova",
+      "valeur": [
+       15.9,
+       15.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     940
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Nova",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Nova",
+      "valeur": [
+       940.0,
+       940.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_Nova",
+      "valeur": [
+       940.0,
+       940.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 38063,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Nova",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Nova",
+      "valeur": [
+       38063.0,
+       38063.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "dacia-pickup": {
+  "nom": "Dacia Pick-up",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     55,
+     73
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Pick-Up",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Pick-Up",
+      "valeur": [
+       55.0,
+       73.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     95,
+     122
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Pick-Up",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Pick-Up",
+      "valeur": [
+       95.0,
+       122.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     138,
+     150
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Pick-Up",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Pick-Up",
+      "valeur": [
+       138.0,
+       150.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     1125,
+     1270
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Pick-Up",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Pick-Up",
+      "valeur": [
+       318969.0,
+       318969.0
+      ]
+     },
+     {
+      "source": "texte de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Pick-Up",
+      "valeur": [
+       320000.0,
+       320000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "dacia-sanderoi": {
+  "nom": "Dacia Sandero I",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     70,
+     90
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Sandero_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "couple": {
+    "valeur": [
+     107,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Sandero_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     161,
+     162
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Sandero_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     975,
+     1105
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Sandero_I",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Sandero_I",
+      "valeur": [
+       160000.0,
+       160000.0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "dacia-sanderoii": {
+  "nom": "Dacia Sandero II",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     75,
+     100
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Sandero_II",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Sandero_II",
+      "valeur": [
+       95.0,
+       95.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     97,
+     220
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Sandero_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     158,
+     181
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Sandero_II",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "prod": {
+    "valeur": 2260259,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Sandero_II",
+    "statut": "source unique",
+    "avis": []
+   }
+  }
+ },
+ "dacia-sanderoiii": {
+  "nom": "Dacia Sandero III",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     73,
+     114
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Sandero",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Sandero_III",
+      "valeur": [
+       73.0,
+       114.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Sandero_III",
+      "valeur": [
+       65.0,
+       110.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Sandero_III",
+      "valeur": [
+       67.0,
+       110.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Sandero_III",
+      "valeur": [
+       65.0,
+       100.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       67.0,
+       101.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     95,
+     200
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Sandero_III",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     154,
+     195
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Sandero",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Sandero_III",
+      "valeur": [
+       154.0,
+       195.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Sandero_III",
+      "valeur": [
+       202.0,
+       203.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Sandero_III",
+      "valeur": [
+       158.0,
+       183.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     10.8,
+     16.7
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Sandero",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Sandero_III",
+      "valeur": [
+       10.8,
+       16.7
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "tableau fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Sandero_III",
+      "valeur": [
+       10.0,
+       16.7
+      ],
+      "accord": "partiel",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1036,
+     1130
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Sandero_III",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1015.0,
+       1154.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Sandero_III",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       1.0,
+       1.0
+      ],
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Essence",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Essence": 64,
+       "GPL": 36
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "boite": {
+    "valeur": "Manuelle",
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Sandero_III",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Manuelle 6": 55,
+       "Manuelle 5": 27,
+       "Variation continue": 18
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "dacia-sandrider": {
+  "nom": "Dacia Sandrider",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "couple": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "vmax": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "acc": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   },
+   "poids": {
+    "valeur": [
+     2010
+    ],
+    "source_carte": "https://es.wikipedia.org/wiki/Dacia_Sandrider",
+    "statut": "source unique",
+    "avis": []
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": []
+   }
+  }
+ },
+ "dacia-solenza": {
+  "nom": "Dacia Solenza",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     64,
+     76
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Solenza",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Solenza",
+      "valeur": [
+       63.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     114,
+     120
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Solenza",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     155,
+     165
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Solenza",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Solenza",
+      "valeur": [
+       170.0,
+       170.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     13.1,
+     16.9
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Solenza",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Solenza",
+      "valeur": [
+       13.1,
+       16.9
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     1035
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Solenza",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Solenza",
+      "valeur": [
+       980.0,
+       980.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_Solenza",
+      "valeur": [
+       1035.0,
+       1035.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 79209,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Solenza",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_Solenza",
+      "valeur": [
+       79209.0,
+       79209.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "dacia-spring": {
+  "nom": "Dacia Spring",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     31,
+     102
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Dacia_Spring",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_Spring",
+      "valeur": [
+       71.0,
+       102.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       27.0,
+       44.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     113,
+     175
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Dacia_Spring",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     125,
+     130
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Dacia_Spring",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     3.9,
+     12.1
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Dacia_Spring",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1045,
+     1287
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Dacia_Spring",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": [
+       937.0,
+       937.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       909.0,
+       970.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "texte en",
+      "url": "https://en.wikipedia.org/wiki/Dacia_Spring",
+      "valeur": [
+       17398.0,
+       17398.0
+      ]
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       6591,
+       6591
+      ]
+     }
+    ]
+   },
+   "energie": {
+    "valeur": "Électrique",
+    "source_carte": "",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Électrique": 100
+      },
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "boite": {
+    "valeur": null,
+    "source_carte": "",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base ademe",
+      "url": "https://www.data.gouv.fr/datasets/ademe-car-labelling",
+      "valeur": {
+       "Variation continue": 100
+      },
+      "accord": "piste",
+      "registre": false
+     }
+    ]
+   }
+  }
+ },
+ "dacia-striker": {
+  "nom": "Dacia Striker",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     140,
+     155
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Striker",
+    "statut": "partiel",
+    "avis": [
+     {
+      "source": "texte it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_Striker",
+      "valeur": [
+       148.0,
+       153.0
+      ],
+      "accord": "partiel",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       101.0,
+       145.0
+      ],
+      "accord": "partiel",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     800
+    ],
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Striker",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_Striker",
+      "valeur": [
+       172.0,
+       230.0
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "vmax": {
+    "valeur": [
+     180
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Dacia_Striker",
+    "statut": "source unique",
+    "avis": []
+   },
+   "acc": {
+    "valeur": [
+     9.5,
+     10.8
+    ],
+    "source_carte": "https://de.wikipedia.org/wiki/Dacia_Striker",
+    "statut": "source unique",
+    "avis": []
+   },
+   "poids": {
+    "valeur": [
+     1400
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_Striker",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1375.0,
+       1423.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": null,
+    "statut": "vide",
+    "pistes": [
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       38,
+       38
+      ]
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": null,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_Striker",
+    "statut": "vide",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.2,
+       1.79
+      ],
+      "accord": "piste",
+      "registre": true
+     }
+    ]
+   }
+  }
+ },
+ "dacia-supernova": {
+  "nom": "Dacia SupeRNova",
+  "verifie_par_isaac": false,
+  "chiffres": {
+   "puissance": {
+    "valeur": [
+     75
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_SupeRNova",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_SupeRNova",
+      "valeur": [
+       75.0,
+       75.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       77.0,
+       77.0
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   },
+   "couple": {
+    "valeur": [
+     114
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_SupeRNova",
+    "statut": "source unique",
+    "avis": []
+   },
+   "vmax": {
+    "valeur": [
+     162
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_SupeRNova",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_SupeRNova",
+      "valeur": [
+       162.0,
+       162.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     }
+    ]
+   },
+   "acc": {
+    "valeur": [
+     13.0
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_SupeRNova",
+    "statut": "contredit",
+    "avis": [
+     {
+      "source": "tableau de",
+      "url": "https://de.wikipedia.org/wiki/Dacia_SupeRNova",
+      "valeur": [
+       11.4,
+       11.4
+      ],
+      "accord": "contredit",
+      "registre": false
+     }
+    ]
+   },
+   "poids": {
+    "valeur": [
+     950
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_SupeRNova",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "wikipedia fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_SupeRNova",
+      "valeur": [
+       950.0,
+       950.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia es",
+      "url": "https://es.wikipedia.org/wiki/Dacia_SupeRNova",
+      "valeur": [
+       950.0,
+       950.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "wikipedia it",
+      "url": "https://it.wikipedia.org/wiki/Dacia_SupeRNova",
+      "valeur": [
+       950.0,
+       950.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       850.0,
+       850.0
+      ],
+      "accord": "contredit",
+      "registre": true
+     }
+    ]
+   },
+   "prod": {
+    "valeur": 57465,
+    "source_carte": "https://fr.wikipedia.org/wiki/Dacia_SupeRNova",
+    "statut": "confirmé",
+    "avis": [
+     {
+      "source": "texte fr",
+      "url": "https://fr.wikipedia.org/wiki/Dacia_SupeRNova",
+      "valeur": [
+       57465.0,
+       57465.0
+      ],
+      "accord": "confirme",
+      "registre": false
+     },
+     {
+      "source": "registres (minimum)",
+      "url": "",
+      "valeur": [
+       1,
+       1
+      ],
+      "registre": true,
+      "accord": "piste"
+     }
+    ]
+   },
+   "cylindree": {
+    "valeur": [
+     1.4,
+     1.4
+    ],
+    "source_carte": "https://en.wikipedia.org/wiki/Dacia_SupeRNova",
+    "statut": "registre",
+    "avis": [
+     {
+      "source": "base rdw",
+      "url": "https://opendata.rdw.nl/d/m9d7-ebf2",
+      "valeur": [
+       1.39,
+       1.39
+      ],
+      "accord": "confirme",
+      "registre": true
+     }
+    ]
+   }
+  }
+ }
+}
