@@ -531,7 +531,7 @@ addEventListener('resize', () => { if (!$('ov').hidden) fit(); });
 
 // ===== Jeu (version joueur) : barre du bas, paquets, paramètres. Écrit par Claude (IA), décembre 2026. =====
 // Tout est gardé sur le téléphone (localStorage) : la collection, les paquets en réserve, l'heure du suivant.
-const PAQUET = {cartes: 5, delai: 20 * 60e3, max: 3, offerts: 3}; // 1 paquet toutes les 20 min, réserve de 3, 3 offerts au départ (Isaac, décembre 2026)
+const PAQUET = {cartes: 5, delai: 30 * 60e3, max: 3, offerts: 3}; // 1 paquet toutes les 30 min (20 avant le 02/01/2027), réserve de 3, 3 offerts au départ (Isaac). Le serveur vérifie ce délai : changer aussi supabase/functions/des/index.ts
 // Chances de tirage par carte (sans doublon). Si une rareté est épuisée, son poids se répartit sur les autres.
 // Poids de tirage PAR CARTE selon son niveau (Isaac, Claude IA, décembre 2026) : une légendaire donnée sort
 // 5 fois moins souvent qu'une commune donnée, quel que soit le nombre de cartes de chaque niveau. Les chances

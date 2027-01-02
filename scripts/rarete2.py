@@ -93,6 +93,20 @@ def signaux(cartes, palm):
             for c in cartes}
 
 
+# Concept-cars (décision d'Isaac, 2 janvier 2027, écrite par Claude IA) : seule la notoriété compte, et la note
+# s'arrête à 75 sur 100, car un concept reste anecdotique à côté d'une vraie voiture. Ni la production, ni la
+# puissance, ni le prestige ne comptent. Un concept à l'intérêt historique réel mais mal noté se corrige à la
+# main, avec sa raison, dans data/rarete/ajustements.json.
+POIDS_CONCEPT = {"notoriete": 0.75}
+
+
+def note_carte(c, s, poids):
+    """Note sur 100 : poids réglés sur les étalons, sauf les concept-cars qui ont leurs propres poids."""
+    if c.get("cat") == "Concept":
+        return 100 * sum(w * s[k] for k, w in POIDS_CONCEPT.items())
+    return 100 * sum(w * s[k] for w, k in zip(poids, SIGNAUX))
+
+
 def niveau(score, seuils):
     for n, s in zip(["leg", "ultra", "rare", "peu"], seuils):
         if score >= s:
@@ -161,7 +175,7 @@ def regler(cartes, sig, etalons, mini):
         cout = sum((ORDRE.index(appliquer(c, s, seuils, mini, {})) - ORDRE.index(cible)) ** 2 for s, cible, c in notes)
         # Les étalons du catalogue sont peu nombreux : on évite qu'ils tirent tout le catalogue vers le haut
         # en pénalisant l'écart à la répartition visée (20 points de coût pour 100 % d'écart cumulé).
-        rep = Counter(appliquer(c, 100 * sum(wi * sg[k] for wi, k in zip(w, SIGNAUX)), seuils, mini, {}) for c, sg in tous)
+        rep = Counter(appliquer(c, note_carte(c, sg, w), seuils, mini, {}) for c, sg in tous)
         cout += 20 * sum(abs(rep[n] / len(tous) - VISE[n]) for n in ORDRE)
         if meilleur is None or cout < meilleur[0]:
             meilleur = (cout, w, seuils)
@@ -178,7 +192,7 @@ def main():
     ajust = json.loads(V1.AJUSTEMENTS.read_text(encoding="utf-8")) if V1.AJUSTEMENTS.exists() else {}
     sig, mini = signaux(cartes, palm), V1.planchers(cartes)
     (cout, poids, seuils), cibles = regler(cartes, sig, etalons, mini)
-    note = {c["id"]: 100 * sum(w * sig[c["id"]][k] for w, k in zip(poids, SIGNAUX)) for c in cartes}
+    note = {c["id"]: note_carte(c, sig[c["id"]], poids) for c in cartes}
     v2 = {c["id"]: appliquer(c, note[c["id"]], seuils, mini, ajust) for c in cartes}
     L = ["# Rareté version 2 : simulation", "",
          "Aucune carte n'est modifiée. Calcul : scripts/rarete2.py ; méthode : document « Bolidex – rareté : méthode et cartes étalons ».", "",

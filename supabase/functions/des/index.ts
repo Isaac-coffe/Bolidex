@@ -13,7 +13,7 @@ import './tirage.js';
 
 // deno-lint-ignore no-explicit-any
 const T = (globalThis as any).TIRAGE;
-const PAQUET = {delai: 20 * 60e3, max: 3};   // 1 paquet toutes les 20 minutes, réserve de 3 (comme l'appli)
+const PAQUET = {delai: 30 * 60e3, max: 3};   // 1 paquet toutes les 30 minutes, réserve de 3 (comme l'appli)
 const AVANCE = 40;                            // dés donnés d'avance (décision d'Isaac)
 const MARGE = 5 * 60e3;                       // tolérance sur les horloges (5 minutes)
 const CATALOGUE_EN_LIGNE = 'https://isaac-coffe.github.io/Bolidex/data/cartes.json';
